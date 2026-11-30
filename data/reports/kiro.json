@@ -29,7 +29,7 @@
       }
     ]
   },
-  "probedAt": "2026-11-29T13:30:13.511Z",
+  "probedAt": "2026-11-30T15:37:06.055Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -55,9 +55,9 @@
     "command": "${REPO_ROOT}/.cache/agents/kiro/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "a993eb66194d38653e05ef97718dd2867d6a0c63621dd34c3031043f544abee4",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/46267560444",
-    "revision": "71019cc8c746f57669f8e13ed371b8d9cc7cd088",
+    "recipeSha256": "fc0490479e3598bedf0a0ae56f799169416ea3651786051b2cbd0e47e5742106",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/46451913108",
+    "revision": "ba7c90f04a5e0fb670e84001939b1de40af35dae",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -79,7 +79,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · Kiro CLI Agent",
-          "latencyMs": 1
+          "latencyMs": 16
         }
       ]
     },
@@ -108,7 +108,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required. Not logged in. Set the KIRO_API_KEY environment variable or run `kiro-cli login` first. Then reconnect to start the Kiro agent.",
-          "latencyMs": 0
+          "latencyMs": 1
         }
       ]
     },
@@ -522,14 +522,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · Kiro CLI Agent",
-      "latencyMs": 1
+      "latencyMs": 16
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required. Not logged in. Set the KIRO_API_KEY environment variable or run `kiro-cli login` first. Then reconnect to start the Kiro agent.",
-      "latencyMs": 0
+      "latencyMs": 1
     },
     "set_mode": {
       "status": "blocked",
@@ -740,25 +740,25 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-11-29T13:30:13.451Z",
+      "at": "2026-11-30T15:37:05.991Z",
       "outcome": "success",
-      "latencyMs": 1
+      "latencyMs": 16
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-11-29T13:30:13.505Z",
+      "at": "2026-11-30T15:37:06.048Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-11-29T13:30:13.509Z",
+      "at": "2026-11-30T15:37:06.052Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 1
+      "latencyMs": 2
     }
   ],
   "scenarios": [],
@@ -790,10 +790,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 42615,
+      "port": 39607,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 1,
+      "relayed": 0,
       "drops": 0
     }
   }

@@ -54,7 +54,7 @@
       }
     ]
   },
-  "probedAt": "2026-11-29T13:29:57.231Z",
+  "probedAt": "2026-11-30T15:37:12.645Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -80,9 +80,9 @@
     "command": "npx -y @moonshot-ai/kimi-code@2.8.1 acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "9deab6d8bf56044b155a901e71cb3d5c47db20fc6c8d664e26a29734c56c9a23",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/46267560444",
-    "revision": "71019cc8c746f57669f8e13ed371b8d9cc7cd088",
+    "recipeSha256": "93c040c93be21f7e06b9a9bc76f9f8a32a936c8a424578279cd15169e4ee7f5f",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/46451913108",
+    "revision": "ba7c90f04a5e0fb670e84001939b1de40af35dae",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -104,7 +104,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · Kimi Code CLI",
-          "latencyMs": 904
+          "latencyMs": 1585
         }
       ]
     },
@@ -133,7 +133,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required",
-          "latencyMs": 8
+          "latencyMs": 5
         }
       ]
     },
@@ -195,7 +195,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 47
+          "latencyMs": 19
         },
         {
           "method": "session/resume",
@@ -546,14 +546,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · Kimi Code CLI",
-      "latencyMs": 904
+      "latencyMs": 1585
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required",
-      "latencyMs": 8
+      "latencyMs": 5
     },
     "set_mode": {
       "status": "blocked",
@@ -630,7 +630,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 47
+      "latencyMs": 19
     },
     "session/resume": {
       "status": "blocked",
@@ -764,32 +764,32 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-11-29T13:29:56.211Z",
+      "at": "2026-11-30T15:37:10.955Z",
       "outcome": "success",
-      "latencyMs": 904
+      "latencyMs": 1585
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-11-29T13:29:57.149Z",
+      "at": "2026-11-30T15:37:12.596Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 8
+      "latencyMs": 5
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-11-29T13:29:57.162Z",
+      "at": "2026-11-30T15:37:12.611Z",
       "outcome": "success",
-      "latencyMs": 47
+      "latencyMs": 19
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-11-29T13:29:57.217Z",
+      "at": "2026-11-30T15:37:12.643Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 13
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -823,7 +823,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 35573,
+      "port": 45523,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 1,
