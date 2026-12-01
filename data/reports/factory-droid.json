@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "factory-droid",
   "agentName": "@factory/cli",
-  "agentVersion": "1.23.0",
+  "agentVersion": "1.24.0",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -49,7 +49,7 @@
       }
     ]
   },
-  "probedAt": "2026-11-30T15:36:28.277Z",
+  "probedAt": "2026-12-01T22:46:21.132Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -72,12 +72,12 @@
     "client": "simulated",
     "platform": "linux-x64",
     "node": "v24.22.3",
-    "command": "npx -y droid@1.23.0 exec --output-format acp-daemon",
+    "command": "npx -y droid@1.24.0 exec --output-format acp-daemon",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "ed76c360f4863379f29f69a772bbe0b38f9326ac5f4c6cb305e5d029e05082fd",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/46451913108",
-    "revision": "ba7c90f04a5e0fb670e84001939b1de40af35dae",
+    "recipeSha256": "6627d8d5affd1ca3d7449343ffb5492ce2e94dc66ab5e9ab99074931e4872bde",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/46762898930",
+    "revision": "b1e332e7441671be5b90b9740f13033ae65eaac4",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -99,7 +99,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · @factory/cli",
-          "latencyMs": 935
+          "latencyMs": 789
         }
       ]
     },
@@ -128,7 +128,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: Authentication failed. Please log in using /login or set a valid FACTORY_API_KEY environment variable.",
-          "latencyMs": 226
+          "latencyMs": 154
         }
       ]
     },
@@ -190,7 +190,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 644
+          "latencyMs": 338
         },
         {
           "method": "session/resume",
@@ -541,14 +541,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · @factory/cli",
-      "latencyMs": 935
+      "latencyMs": 789
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: Authentication failed. Please log in using /login or set a valid FACTORY_API_KEY environment variable.",
-      "latencyMs": 226
+      "latencyMs": 154
     },
     "set_mode": {
       "status": "blocked",
@@ -625,7 +625,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 644
+      "latencyMs": 338
     },
     "session/resume": {
       "status": "blocked",
@@ -759,32 +759,32 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-11-30T15:36:26.408Z",
+      "at": "2026-12-01T22:46:19.770Z",
       "outcome": "success",
-      "latencyMs": 935
+      "latencyMs": 789
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-11-30T15:36:27.386Z",
+      "at": "2026-12-01T22:46:20.613Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 226
+      "latencyMs": 154
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-11-30T15:36:27.620Z",
+      "at": "2026-12-01T22:46:20.777Z",
       "outcome": "success",
-      "latencyMs": 644
+      "latencyMs": 338
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-11-30T15:36:28.275Z",
+      "at": "2026-12-01T22:46:21.127Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 4
     }
   ],
   "scenarios": [],
@@ -819,7 +819,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 36645,
+      "port": 44815,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 6,
