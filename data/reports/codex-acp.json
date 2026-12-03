@@ -9,7 +9,8 @@
   "advertised": {
     "capabilities": {
       "auth": {
-        "logout": {}
+        "logout": {},
+        "status": {}
       },
       "providers": {},
       "loadSession": true,
@@ -23,13 +24,13 @@
         "close": {},
         "delete": {},
         "fork": {},
+        "options": {},
         "title": {},
         "additionalDirectories": {},
-        "subagents": {},
         "systemPrompt": {}
       },
       "mcpCapabilities": {
-        "acp": false,
+        "acp": true,
         "http": true,
         "sse": false
       },
@@ -122,17 +123,17 @@
       }
     ]
   },
-  "probedAt": "2026-12-01T22:45:40.873Z",
+  "probedAt": "2026-12-03T03:54:43.116Z",
   "state": "blocked",
   "summary": {
-    "pass": 19,
+    "pass": 13,
     "observed": 2,
-    "blocked": 1,
+    "blocked": 12,
     "unsupported": 0,
     "fail": 0,
     "partial": 0,
     "error": 0,
-    "na": 13,
+    "na": 8,
     "mixed": 0,
     "legacy": 0,
     "total": 35
@@ -148,14 +149,14 @@
     "command": "node ${REPO_ROOT}/.cache/adapters/codex/dist/index.js",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "098475f0ae298f73071cbe93a2d3445e760160f42ad69eeb6ec22728e8d00cd0",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/46762898930",
-    "revision": "b1e332e7441671be5b90b9740f13033ae65eaac4",
+    "recipeSha256": "889831194e2ec7a822ef45898808358377304827d98f9c07b6961086b3b0d734",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47031113618",
+    "revision": "cfdc878c4f9e8b7c5cfcf659165a4f63bb2bd91f",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
     "mcpSdkVersion": "1.32.0",
-    "mockRequests": 12,
+    "mockRequests": 2,
     "modelEvidence": {
       "seenTools": [
         "exec_command",
@@ -165,23 +166,10 @@
         "multi_agent_v1",
         "get_goal",
         "create_goal",
-        "update_goal",
-        "list_mcp_resources",
-        "list_mcp_resource_templates",
-        "read_mcp_resource",
-        "mcp__acp_probe_mcp",
-        "mcp__acp_probe_http"
+        "update_goal"
       ],
-      "issuedTools": [
-        "exec_command",
-        "view_image",
-        "write_stdin"
-      ],
-      "skippedCalls": [
-        "plan: no matching tool offered",
-        "mcp: no matching tool offered",
-        "mcp: no matching tool offered"
-      ]
+      "issuedTools": [],
+      "skippedCalls": []
     }
   },
   "cells": [
@@ -194,7 +182,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · acp-extension-codex",
-          "latencyMs": 293
+          "latencyMs": 406
         }
       ]
     },
@@ -221,7 +209,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 41
+          "latencyMs": 61
         }
       ]
     },
@@ -234,19 +222,20 @@
           "method": "session/load",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 19
+          "latencyMs": 16
         }
       ]
     },
     {
       "key": "session/prompt",
       "scope": "core",
-      "status": "pass",
+      "status": "blocked",
       "items": [
         {
           "method": "session/prompt",
-          "status": "pass",
-          "note": "4 prompt responses received; content and tool choice are observed separately"
+          "status": "blocked",
+          "reason": "configuration-unconfirmed",
+          "note": "Configuration restoration unavailable"
         }
       ]
     },
@@ -278,50 +267,54 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 5
+          "latencyMs": 9
         },
         {
           "method": "session/resume",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 27
+          "latencyMs": 33
         },
         {
           "method": "session/close",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 3
+          "latencyMs": 5
         },
         {
           "method": "session/delete",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 20
+          "latencyMs": 26
         }
       ]
     },
     {
       "key": "fork",
       "scope": "optional",
-      "status": "pass",
+      "status": "observed",
       "items": [
         {
           "method": "session/fork",
-          "status": "pass",
+          "status": "observed",
+          "reason": "request-rejected",
+          "errorCode": -32603,
+          "note": "Internal error — no rollout found for thread id 01a23a0a-48d2-7170-9f88-e0b1389306bf",
           "advertised": true,
-          "latencyMs": 51
+          "latencyMs": 14
         }
       ]
     },
     {
       "key": "load:replay",
       "scope": "optional",
-      "status": "pass",
+      "status": "na",
       "items": [
         {
           "method": "load:replay",
-          "status": "pass",
-          "note": "Prior conversation text replayed for the same session"
+          "status": "na",
+          "reason": "not-triggered",
+          "note": "No conversation text observed during either of two load attempts"
         }
       ]
     },
@@ -335,33 +328,34 @@
           "status": "pass",
           "note": "Accepted mode selection agent → read-only",
           "advertised": true,
-          "latencyMs": 48
+          "latencyMs": 62
         }
       ]
     },
     {
       "key": "set_config",
       "scope": "optional",
-      "status": "pass",
+      "status": "observed",
       "items": [
         {
           "method": "set_config",
-          "status": "pass",
-          "note": "Changed mode to another offered value",
-          "advertised": true,
-          "latencyMs": 3
+          "status": "observed",
+          "reason": "restoration-unconfirmed",
+          "note": "Original configuration could not be confirmed; baseline prompts skipped"
         }
       ]
     },
     {
       "key": "cancel",
       "scope": "core",
-      "status": "pass",
+      "status": "blocked",
       "items": [
         {
           "method": "cancel",
-          "status": "pass",
-          "note": "In-flight prompt returned cancelled after 63ms"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "No successful prompt to establish cancellation conditions"
         }
       ]
     },
@@ -387,19 +381,21 @@
         {
           "method": "update:message",
           "status": "pass",
-          "note": "12 notification(s) observed"
+          "note": "2 notification(s) observed"
         }
       ]
     },
     {
       "key": "tool_call*",
       "scope": "observation",
-      "status": "pass",
+      "status": "blocked",
       "items": [
         {
           "method": "update:tool_call",
-          "status": "pass",
-          "note": "4 notification(s) observed"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "No matching notifications observed; see scenario stimuli"
         }
       ]
     },
@@ -411,32 +407,34 @@
         {
           "method": "update:usage",
           "status": "pass",
-          "note": "11 notification(s) observed"
+          "note": "2 notification(s) observed"
         }
       ]
     },
     {
       "key": "permission",
       "scope": "observation",
-      "status": "na",
+      "status": "blocked",
       "items": [
         {
           "method": "request_permission",
-          "status": "na",
-          "reason": "no-client-callback",
-          "note": "No client request observed; internal tools and policy choices are permitted"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "Not observed; prerequisite session/prompt unavailable"
         }
       ]
     },
     {
       "key": "plan",
       "scope": "observation",
-      "status": "na",
+      "status": "blocked",
       "items": [
         {
           "method": "update:plan",
-          "status": "na",
-          "reason": "not-triggered",
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
           "note": "No matching notifications observed; see scenario stimuli"
         }
       ]
@@ -449,52 +447,56 @@
         {
           "method": "update:commands",
           "status": "pass",
-          "note": "11 notification(s) observed"
+          "note": "9 notification(s) observed"
         }
       ]
     },
     {
       "key": "fs/*",
       "scope": "observation",
-      "status": "na",
+      "status": "blocked",
       "items": [
         {
           "method": "fs/read_text_file",
-          "status": "na",
-          "reason": "no-client-callback",
-          "note": "No client request observed; internal tools and policy choices are permitted"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "Not observed; prerequisite session/prompt unavailable"
         },
         {
           "method": "fs/write_text_file",
-          "status": "na",
-          "reason": "no-client-callback",
-          "note": "No client request observed; internal tools and policy choices are permitted"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "Not observed; prerequisite session/prompt unavailable"
         }
       ]
     },
     {
       "key": "terminal/*",
       "scope": "observation",
-      "status": "na",
+      "status": "blocked",
       "items": [
         {
           "method": "terminal/*",
-          "status": "na",
-          "reason": "no-client-callback",
-          "note": "No client request observed; internal tools and policy choices are permitted"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "Not observed; prerequisite session/prompt unavailable"
         }
       ]
     },
     {
       "key": "elicitation",
       "scope": "observation",
-      "status": "na",
+      "status": "blocked",
       "items": [
         {
           "method": "elicitation",
-          "status": "na",
-          "reason": "not-run",
-          "note": "No controlled elicitation scenario configured"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "Not observed; prerequisite session/prompt unavailable"
         }
       ]
     },
@@ -553,16 +555,17 @@
       "items": [
         {
           "method": "mcp:stdio",
-          "status": "observed",
-          "reason": "tool-not-called",
-          "note": "Fixture tool discovery completed; no fixture call received; 0/1 configured scenarios received a fixture call. See each scenario."
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "MCP scenario prerequisites unavailable"
         },
         {
           "method": "mcp:http",
-          "status": "observed",
-          "reason": "tool-not-called",
-          "note": "Fixture tool discovery completed; no fixture call received; 0/1 configured scenarios received a fixture call. See each scenario.",
-          "advertised": true
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "MCP scenario prerequisites unavailable"
         },
         {
           "method": "mcp:sse",
@@ -579,72 +582,78 @@
     "authenticate": "authenticate: Advertised: api-key, chat-gpt; login not attempted in unattended discovery",
     "session/new": "session/new: Created a session without additional MCP dependencies",
     "session/load": "session/load: pass",
-    "session/prompt": "session/prompt: 4 prompt responses received; content and tool choice are observed separately",
+    "session/prompt": "session/prompt: Configuration restoration unavailable",
     "prompt:content": "prompt:image: Typed prompt accepted and answered; model understanding and content preservation are not established · prompt:embedded-context: Typed prompt accepted and answered; model understanding and content preservation are not established",
     "sessions/*": "session/list: pass · session/resume: pass · session/close: pass · session/delete: pass",
-    "fork": "session/fork: pass",
-    "load:replay": "load:replay: Prior conversation text replayed for the same session",
+    "fork": "session/fork: Internal error — no rollout found for thread id 01a23a0a-48d2-7170-9f88-e0b1389306bf",
+    "load:replay": "load:replay: No conversation text observed during either of two load attempts",
     "set_mode": "set_mode: Accepted mode selection agent → read-only",
-    "set_config": "set_config: Changed mode to another offered value",
-    "cancel": "cancel: In-flight prompt returned cancelled after 63ms",
+    "set_config": "set_config: Original configuration could not be confirmed; baseline prompts skipped",
+    "cancel": "cancel: No successful prompt to establish cancellation conditions",
     "logout": "logout: No authentication established by this run; shared account state is not changed",
-    "message*": "update:message: 12 notification(s) observed",
-    "tool_call*": "update:tool_call: 4 notification(s) observed",
-    "usage": "update:usage: 11 notification(s) observed",
-    "permission": "request_permission: No client request observed; internal tools and policy choices are permitted",
+    "message*": "update:message: 2 notification(s) observed",
+    "tool_call*": "update:tool_call: No matching notifications observed; see scenario stimuli",
+    "usage": "update:usage: 2 notification(s) observed",
+    "permission": "request_permission: Not observed; prerequisite session/prompt unavailable",
     "plan": "update:plan: No matching notifications observed; see scenario stimuli",
-    "slash_cmds": "update:commands: 11 notification(s) observed",
-    "fs/*": "fs/read_text_file: No client request observed; internal tools and policy choices are permitted · fs/write_text_file: No client request observed; internal tools and policy choices are permitted",
-    "terminal/*": "terminal/*: No client request observed; internal tools and policy choices are permitted",
-    "elicitation": "elicitation: No controlled elicitation scenario configured",
+    "slash_cmds": "update:commands: 9 notification(s) observed",
+    "fs/*": "fs/read_text_file: Not observed; prerequisite session/prompt unavailable · fs/write_text_file: Not observed; prerequisite session/prompt unavailable",
+    "terminal/*": "terminal/*: Not observed; prerequisite session/prompt unavailable",
+    "elicitation": "elicitation: Not observed; prerequisite session/prompt unavailable",
     "providers": "providers/list: Not advertised; optional method not invoked · providers/set: Provider mutation not exercised in discovery · providers/disable: Provider mutation not exercised in discovery",
     "nes": "nes/start: Not advertised; optional method not invoked · nes/suggest: No controlled scenario exercised this check",
-    "mcp": "mcp:stdio: Fixture tool discovery completed; no fixture call received; 0/1 configured scenarios received a fixture call. See each scenario. · mcp:http: Fixture tool discovery completed; no fixture call received; 0/1 configured scenarios received a fixture call. See each scenario. · mcp:sse: Not advertised; optional method not invoked"
+    "mcp": "mcp:stdio: MCP scenario prerequisites unavailable · mcp:http: MCP scenario prerequisites unavailable · mcp:sse: Not advertised; optional method not invoked"
   },
   "methods": {
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · acp-extension-codex",
-      "latencyMs": 293
+      "latencyMs": 406
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 41
+      "latencyMs": 61
     },
     "set_mode": {
       "status": "pass",
       "note": "Accepted mode selection agent → read-only",
       "advertised": true,
-      "latencyMs": 48
+      "latencyMs": 62
     },
     "set_config": {
-      "status": "pass",
-      "note": "Changed mode to another offered value",
-      "advertised": true,
-      "latencyMs": 3
+      "status": "observed",
+      "reason": "restoration-unconfirmed",
+      "note": "Original configuration could not be confirmed; baseline prompts skipped"
     },
     "session/prompt": {
-      "status": "pass",
-      "note": "4 prompt responses received; content and tool choice are observed separately"
+      "status": "blocked",
+      "reason": "configuration-unconfirmed",
+      "note": "Configuration restoration unavailable"
     },
     "cancel": {
-      "status": "pass",
-      "note": "In-flight prompt returned cancelled after 63ms"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "No successful prompt to establish cancellation conditions"
     },
     "session/load": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 19
+      "latencyMs": 16
     },
     "load:replay": {
-      "status": "pass",
-      "note": "Prior conversation text replayed for the same session"
+      "status": "na",
+      "reason": "not-triggered",
+      "note": "No conversation text observed during either of two load attempts"
     },
     "session/fork": {
-      "status": "pass",
+      "status": "observed",
+      "reason": "request-rejected",
+      "errorCode": -32603,
+      "note": "Internal error — no rollout found for thread id 01a23a0a-48d2-7170-9f88-e0b1389306bf",
       "advertised": true,
-      "latencyMs": 51
+      "latencyMs": 14
     },
     "prompt:image": {
       "status": "pass",
@@ -683,33 +692,34 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 5
+      "latencyMs": 9
     },
     "session/resume": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 27
+      "latencyMs": 33
     },
     "session/close": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 3
+      "latencyMs": 5
     },
     "session/delete": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 20
+      "latencyMs": 26
     },
     "mcp:stdio": {
-      "status": "observed",
-      "reason": "tool-not-called",
-      "note": "Fixture tool discovery completed; no fixture call received; 0/1 configured scenarios received a fixture call. See each scenario."
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "MCP scenario prerequisites unavailable"
     },
     "mcp:http": {
-      "status": "observed",
-      "reason": "tool-not-called",
-      "note": "Fixture tool discovery completed; no fixture call received; 0/1 configured scenarios received a fixture call. See each scenario.",
-      "advertised": true
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "MCP scenario prerequisites unavailable"
     },
     "mcp:sse": {
       "status": "na",
@@ -718,54 +728,62 @@
       "note": "Not advertised; optional method not invoked"
     },
     "fs/read_text_file": {
-      "status": "na",
-      "reason": "no-client-callback",
-      "note": "No client request observed; internal tools and policy choices are permitted"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "Not observed; prerequisite session/prompt unavailable"
     },
     "fs/write_text_file": {
-      "status": "na",
-      "reason": "no-client-callback",
-      "note": "No client request observed; internal tools and policy choices are permitted"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "Not observed; prerequisite session/prompt unavailable"
     },
     "terminal/*": {
-      "status": "na",
-      "reason": "no-client-callback",
-      "note": "No client request observed; internal tools and policy choices are permitted"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "Not observed; prerequisite session/prompt unavailable"
     },
     "request_permission": {
-      "status": "na",
-      "reason": "no-client-callback",
-      "note": "No client request observed; internal tools and policy choices are permitted"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "Not observed; prerequisite session/prompt unavailable"
     },
     "elicitation": {
-      "status": "na",
-      "reason": "not-run",
-      "note": "No controlled elicitation scenario configured"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "Not observed; prerequisite session/prompt unavailable"
     },
     "update:message": {
       "status": "pass",
-      "note": "12 notification(s) observed"
+      "note": "2 notification(s) observed"
     },
     "update:tool_call": {
-      "status": "pass",
-      "note": "4 notification(s) observed"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "No matching notifications observed; see scenario stimuli"
     },
     "update:plan": {
-      "status": "na",
-      "reason": "not-triggered",
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
       "note": "No matching notifications observed; see scenario stimuli"
     },
     "update:commands": {
       "status": "pass",
-      "note": "11 notification(s) observed"
+      "note": "9 notification(s) observed"
     },
     "update:usage": {
       "status": "pass",
-      "note": "11 notification(s) observed"
+      "note": "2 notification(s) observed"
     },
     "lody": {
       "status": "observed",
-      "note": "14 feature(s) advertised: promptSuggestions v1, subagentEvents v1, usage v1, rateLimits v1, forkAtTurn v1, steering v1, tasks v1, subagents v1, goal v1, compaction v1, sessionHistory v1, sessionArchive v1, worktreeProject v1, mcpApps v1 · _lody/* answered: rate_limits/get, session/history/read · on wire: notice, usageScopeId, turnId, titleSource, goal"
+      "note": "14 feature(s) advertised: promptSuggestions v1, subagentEvents v1, usage v1, rateLimits v1, forkAtTurn v1, steering v1, tasks v1, subagents v1, goal v1, compaction v1, sessionHistory v1, sessionArchive v1, worktreeProject v1, mcpApps v1 · _lody/* answered: rate_limits/get, session/history/read · on wire: goal, notice, titleSource, turnId, usageScopeId"
     },
     "authenticate": {
       "status": "blocked",
@@ -791,203 +809,149 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-01T22:45:38.136Z",
+      "at": "2026-12-03T03:54:41.761Z",
       "outcome": "success",
-      "latencyMs": 293
+      "latencyMs": 406
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-01T22:45:38.473Z",
+      "at": "2026-12-03T03:54:42.230Z",
       "outcome": "success",
-      "latencyMs": 41
+      "latencyMs": 61
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-01T22:45:38.538Z",
+      "at": "2026-12-03T03:54:42.324Z",
       "outcome": "success",
-      "latencyMs": 48
+      "latencyMs": 62
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-01T22:45:38.593Z",
-      "outcome": "success",
-      "latencyMs": 2
-    },
-    {
-      "method": "session/set_config_option",
-      "scenario": "set_config",
-      "at": "2026-12-01T22:45:38.601Z",
+      "at": "2026-12-03T03:54:42.395Z",
       "outcome": "success",
       "latencyMs": 3
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-01T22:45:38.612Z",
+      "at": "2026-12-03T03:54:42.409Z",
       "outcome": "success",
-      "latencyMs": 1
+      "latencyMs": 4
     },
     {
-      "method": "session/prompt",
-      "scenario": "default:exec",
-      "at": "2026-12-01T22:45:38.629Z",
-      "outcome": "success",
-      "latencyMs": 143
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "default:read",
-      "at": "2026-12-01T22:45:38.780Z",
-      "outcome": "success",
-      "latencyMs": 65
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "default:write",
-      "at": "2026-12-01T22:45:38.845Z",
-      "outcome": "success",
-      "latencyMs": 56
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "default:plan",
-      "at": "2026-12-01T22:45:38.901Z",
-      "outcome": "success",
-      "latencyMs": 36
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "cancel",
-      "at": "2026-12-01T22:45:38.937Z",
-      "outcome": "success",
-      "latencyMs": 63
+      "method": "session/set_config_option",
+      "scenario": "set_config",
+      "at": "2026-12-03T03:54:42.426Z",
+      "outcome": "error",
+      "errorCode": -32602,
+      "latencyMs": 2
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-01T22:45:39.009Z",
+      "at": "2026-12-03T03:54:42.444Z",
       "outcome": "success",
-      "latencyMs": 19
+      "latencyMs": 24
+    },
+    {
+      "method": "session/load",
+      "scenario": "load:replay:2",
+      "at": "2026-12-03T03:54:42.484Z",
+      "outcome": "success",
+      "latencyMs": 16
     },
     {
       "method": "session/fork",
       "scenario": "session/fork",
-      "at": "2026-12-01T22:45:39.053Z",
-      "outcome": "success",
-      "latencyMs": 51
+      "at": "2026-12-03T03:54:42.513Z",
+      "outcome": "error",
+      "errorCode": -32603,
+      "latencyMs": 14
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-01T22:45:39.123Z",
+      "at": "2026-12-03T03:54:42.527Z",
       "outcome": "success",
-      "latencyMs": 22
+      "latencyMs": 32
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:image",
-      "at": "2026-12-01T22:45:39.145Z",
+      "at": "2026-12-03T03:54:42.587Z",
       "outcome": "success",
-      "latencyMs": 67
+      "latencyMs": 88
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-01T22:45:39.212Z",
+      "at": "2026-12-03T03:54:42.689Z",
       "outcome": "success",
-      "latencyMs": 25
+      "latencyMs": 33
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:embedded-context",
-      "at": "2026-12-01T22:45:39.237Z",
+      "at": "2026-12-03T03:54:42.722Z",
       "outcome": "success",
-      "latencyMs": 70
+      "latencyMs": 80
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-01T22:45:39.316Z",
+      "at": "2026-12-03T03:54:42.813Z",
+      "outcome": "success",
+      "latencyMs": 9
+    },
+    {
+      "method": "session/new",
+      "scenario": "session-mgmt",
+      "at": "2026-12-03T03:54:42.829Z",
+      "outcome": "success",
+      "latencyMs": 24
+    },
+    {
+      "method": "session/resume",
+      "scenario": "session-mgmt",
+      "at": "2026-12-03T03:54:42.872Z",
+      "outcome": "success",
+      "latencyMs": 33
+    },
+    {
+      "method": "session/new",
+      "scenario": "session-mgmt",
+      "at": "2026-12-03T03:54:42.926Z",
+      "outcome": "success",
+      "latencyMs": 30
+    },
+    {
+      "method": "session/close",
+      "scenario": "session-mgmt",
+      "at": "2026-12-03T03:54:42.971Z",
       "outcome": "success",
       "latencyMs": 5
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-01T22:45:39.328Z",
+      "at": "2026-12-03T03:54:42.990Z",
       "outcome": "success",
-      "latencyMs": 22
-    },
-    {
-      "method": "session/resume",
-      "scenario": "session-mgmt",
-      "at": "2026-12-01T22:45:39.362Z",
-      "outcome": "success",
-      "latencyMs": 27
-    },
-    {
-      "method": "session/new",
-      "scenario": "session-mgmt",
-      "at": "2026-12-01T22:45:39.403Z",
-      "outcome": "success",
-      "latencyMs": 23
-    },
-    {
-      "method": "session/close",
-      "scenario": "session-mgmt",
-      "at": "2026-12-01T22:45:39.436Z",
-      "outcome": "success",
-      "latencyMs": 3
-    },
-    {
-      "method": "session/new",
-      "scenario": "session-mgmt",
-      "at": "2026-12-01T22:45:39.445Z",
-      "outcome": "success",
-      "latencyMs": 26
+      "latencyMs": 43
     },
     {
       "method": "session/delete",
       "scenario": "session-mgmt",
-      "at": "2026-12-01T22:45:39.479Z",
+      "at": "2026-12-03T03:54:43.044Z",
       "outcome": "success",
-      "latencyMs": 20
-    },
-    {
-      "method": "session/new",
-      "scenario": "mcp:stdio:default",
-      "at": "2026-12-01T22:45:39.507Z",
-      "outcome": "success",
-      "latencyMs": 42
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "mcp:stdio:default",
-      "at": "2026-12-01T22:45:39.550Z",
-      "outcome": "success",
-      "latencyMs": 199
-    },
-    {
-      "method": "session/new",
-      "scenario": "mcp:http:default",
-      "at": "2026-12-01T22:45:40.252Z",
-      "outcome": "success",
-      "latencyMs": 49
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "mcp:http:default",
-      "at": "2026-12-01T22:45:40.302Z",
-      "outcome": "success",
-      "latencyMs": 57
+      "latencyMs": 26
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-01T22:45:40.862Z",
+      "at": "2026-12-03T03:54:43.082Z",
       "outcome": "error",
       "errorCode": -32603,
       "latencyMs": 2
@@ -995,7 +959,7 @@
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-01T22:45:40.864Z",
+      "at": "2026-12-03T03:54:43.084Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -1003,156 +967,17 @@
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-01T22:45:40.864Z",
-      "outcome": "success",
-      "latencyMs": 8
+      "at": "2026-12-03T03:54:43.084Z",
+      "outcome": "error",
+      "errorCode": -32603,
+      "latencyMs": 30
     }
   ],
   "scenarios": [
     {
-      "id": "default:exec",
-      "profile": "default",
-      "sessionId": "01a233c8-f839-7e02-8559-490fb86b5dfc",
-      "configuration": {
-        "mode": "agent",
-        "plan_mode": false,
-        "model": "gpt-5"
-      },
-      "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "session_info_update",
-        "tool_call",
-        "tool_call_update",
-        "usage_update",
-        "agent_message_chunk"
-      ],
-      "tools": [
-        {
-          "id": "call_probe_1",
-          "name": "Read file '/tmp/acp-probe-4Z3gEL/PROBE_CANARY.txt'",
-          "status": "completed"
-        }
-      ],
-      "model": {
-        "issuedTools": [
-          "exec_command"
-        ],
-        "skippedCalls": []
-      }
-    },
-    {
-      "id": "default:read",
-      "profile": "default",
-      "sessionId": "01a233c8-f839-7e02-8559-490fb86b5dfc",
-      "configuration": {
-        "mode": "agent",
-        "plan_mode": false,
-        "model": "gpt-5"
-      },
-      "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "session_info_update",
-        "usage_update",
-        "agent_message_chunk"
-      ],
-      "tools": [],
-      "model": {
-        "issuedTools": [
-          "view_image"
-        ],
-        "skippedCalls": []
-      }
-    },
-    {
-      "id": "default:write",
-      "profile": "default",
-      "sessionId": "01a233c8-f839-7e02-8559-490fb86b5dfc",
-      "configuration": {
-        "mode": "agent",
-        "plan_mode": false,
-        "model": "gpt-5"
-      },
-      "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "session_info_update",
-        "usage_update",
-        "agent_message_chunk"
-      ],
-      "tools": [],
-      "model": {
-        "issuedTools": [
-          "write_stdin"
-        ],
-        "skippedCalls": []
-      }
-    },
-    {
-      "id": "default:plan",
-      "profile": "default",
-      "sessionId": "01a233c8-f839-7e02-8559-490fb86b5dfc",
-      "configuration": {
-        "mode": "agent",
-        "plan_mode": false,
-        "model": "gpt-5"
-      },
-      "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "session_info_update",
-        "agent_message_chunk",
-        "usage_update"
-      ],
-      "tools": [],
-      "model": {
-        "issuedTools": [],
-        "skippedCalls": [
-          "plan: no matching tool offered"
-        ]
-      }
-    },
-    {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "01a233c8-faba-7961-900e-7d019f3bf0bc",
+      "sessionId": "01a23a0a-49e9-7cc3-b170-756ef150b650",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1180,7 +1005,7 @@
     {
       "id": "prompt:embedded-context",
       "profile": "default",
-      "sessionId": "01a233c8-fb15-7ae0-abde-07b6c0ca2cc1",
+      "sessionId": "01a23a0a-4a8c-78f0-9d4a-6c6f8d8568eb",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1204,113 +1029,14 @@
         "issuedTools": [],
         "skippedCalls": []
       }
-    },
-    {
-      "id": "mcp:stdio:default",
-      "profile": "default",
-      "sessionId": "01a233c8-fc46-79e0-b1ff-1b9ed996baac",
-      "configuration": {
-        "mode": "agent",
-        "plan_mode": false,
-        "model": "gpt-5"
-      },
-      "result": {
-        "status": "observed",
-        "reason": "tool-not-called",
-        "note": "Fixture tool discovery completed; no fixture call received"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "available_commands_update",
-        "session_info_update",
-        "agent_message_chunk",
-        "usage_update"
-      ],
-      "tools": [],
-      "model": {
-        "issuedTools": [],
-        "skippedCalls": [
-          "mcp: no matching tool offered"
-        ]
-      },
-      "diagnostics": [],
-      "mcpEvents": [
-        {
-          "event": "spawned",
-          "ts": 1796165139701
-        },
-        {
-          "event": "initialized",
-          "ts": 1796165139718
-        },
-        {
-          "event": "tools/list",
-          "ts": 1796165139718
-        }
-      ]
-    },
-    {
-      "id": "mcp:http:default",
-      "profile": "default",
-      "sessionId": "01a233c8-ff23-7ff0-9961-9585b2586560",
-      "configuration": {
-        "mode": "agent",
-        "plan_mode": false,
-        "model": "gpt-5"
-      },
-      "result": {
-        "status": "observed",
-        "reason": "tool-not-called",
-        "note": "Fixture tool discovery completed; no fixture call received"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "available_commands_update",
-        "session_info_update",
-        "agent_message_chunk",
-        "usage_update"
-      ],
-      "tools": [],
-      "model": {
-        "issuedTools": [],
-        "skippedCalls": [
-          "mcp: no matching tool offered"
-        ]
-      },
-      "diagnostics": [],
-      "mcpEvents": [
-        {
-          "event": "connected",
-          "ts": 1796165140322
-        },
-        {
-          "event": "initialized",
-          "ts": 1796165140328
-        },
-        {
-          "event": "tools/list",
-          "ts": 1796165140331
-        }
-      ]
     }
   ],
   "uncertaintyReasons": {
     "interactive-auth": 1,
-    "not-run": 5,
-    "no-client-callback": 4,
+    "configuration-unconfirmed": 1,
     "not-triggered": 1,
+    "prerequisite": 10,
+    "not-run": 4,
     "not-advertised": 3
   },
   "lody": {
@@ -1389,11 +1115,11 @@
       "_lody/subagents/list"
     ],
     "observed": [
+      "goal",
       "notice",
-      "usageScopeId",
-      "turnId",
       "titleSource",
-      "goal"
+      "turnId",
+      "usageScopeId"
     ],
     "endpoints": [
       {
@@ -1408,7 +1134,8 @@
       },
       {
         "method": "_lody/session/history/read",
-        "outcome": "unvalidated-result"
+        "outcome": "rejected",
+        "errorCode": -32603
       }
     ]
   },
@@ -1417,23 +1144,22 @@
       "auth:api-key",
       "authStatus",
       "lody",
+      "sessionRead",
       "steering"
     ],
     "observed": [
+      "lody.goal",
       "lody.notice",
       "codex.threadStatus",
-      "terminal_output_delta.data",
-      "terminal_output_delta.terminal_id",
-      "lody.usageScopeId",
-      "codex.usageTurnId",
-      "lody.turnId",
       "lody.titleSource",
-      "lody.goal"
+      "lody.turnId",
+      "lody.usageScopeId",
+      "codex.usageTurnId"
     ]
   },
   "transport": {
     "mitm": {
-      "port": 43045,
+      "port": 46299,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 2,
