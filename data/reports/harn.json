@@ -255,7 +255,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-03T03:56:00.445Z",
+  "probedAt": "2026-12-04T05:19:20.555Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -281,9 +281,9 @@
     "command": "${REPO_ROOT}/.cache/agents/harn/agent serve acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "69c3831ca25297bdf3b674a22e7419ed0d41e3bbaf866bb7b12f860de589cbdf",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47031113618",
-    "revision": "cfdc878c4f9e8b7c5cfcf659165a4f63bb2bd91f",
+    "recipeSha256": "b6480bb8d8786dac335e749836ee6369f46f5a8a32306a9cbced279f6d4002ce",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47272710366",
+    "revision": "1a36a78e7e44134796451c866f518686ae79ef56",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -305,7 +305,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · harn",
-          "latencyMs": 36
+          "latencyMs": 30
         }
       ]
     },
@@ -747,7 +747,7 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · harn",
-      "latencyMs": 36
+      "latencyMs": 30
     },
     "session/new": {
       "status": "observed",
@@ -965,14 +965,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-03T03:56:00.348Z",
+      "at": "2026-12-04T05:19:20.464Z",
       "outcome": "success",
-      "latencyMs": 36
+      "latencyMs": 30
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-03T03:56:00.425Z",
+      "at": "2026-12-04T05:19:20.534Z",
       "outcome": "error",
       "errorCode": -32602,
       "latencyMs": 1
@@ -980,17 +980,17 @@
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-03T03:56:00.436Z",
+      "at": "2026-12-04T05:19:20.545Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-03T03:56:00.444Z",
+      "at": "2026-12-04T05:19:20.553Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -1024,10 +1024,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 40593,
+      "port": 43217,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 1,
+      "relayed": 0,
       "drops": 0
     }
   }
