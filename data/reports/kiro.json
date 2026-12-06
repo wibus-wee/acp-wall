@@ -29,7 +29,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-05T13:28:15.609Z",
+  "probedAt": "2026-12-06T13:39:01.833Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -55,9 +55,9 @@
     "command": "${REPO_ROOT}/.cache/agents/kiro/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "8ce20ce9000d48d6186704d01f475c0ef3f9302de142968328c28c8cfdde1a06",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47524948963",
-    "revision": "4f6d9c71dee79b660c85cf176302baf2df54e4f3",
+    "recipeSha256": "e7c282ebb5f3c6ee2e9610c33801febc36e1851ff86c0c498e51bcacd7a5a88c",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47655943138",
+    "revision": "1720e050c6b4c0ef7df06e0d741bbb532a90dd01",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -79,7 +79,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · Kiro CLI Agent",
-          "latencyMs": 2
+          "latencyMs": 17
         }
       ]
     },
@@ -522,7 +522,7 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · Kiro CLI Agent",
-      "latencyMs": 2
+      "latencyMs": 17
     },
     "session/new": {
       "status": "blocked",
@@ -740,14 +740,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-05T13:28:15.552Z",
+      "at": "2026-12-06T13:39:01.770Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 17
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-05T13:28:15.603Z",
+      "at": "2026-12-06T13:39:01.827Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 0
@@ -755,10 +755,10 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-05T13:28:15.607Z",
+      "at": "2026-12-06T13:39:01.830Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 0
+      "latencyMs": 2
     }
   ],
   "scenarios": [],
@@ -790,7 +790,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 37939,
+      "port": 39681,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,

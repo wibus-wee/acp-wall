@@ -18,7 +18,7 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-05T13:26:20.119Z",
+  "probedAt": "2026-12-06T13:36:49.173Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -44,9 +44,9 @@
     "command": "npx -y @augmentcode/auggie@0.37.0 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "e56b5e6efd52191437cb11df63c2506c01a8ef1db2e5d6f7d2758b8369bc2ceb",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47524948963",
-    "revision": "4f6d9c71dee79b660c85cf176302baf2df54e4f3",
+    "recipeSha256": "a25ff45482dd2bdb536599dd6bfe9daca04b03cd4d1016a17a963a1adfc12629",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47655943138",
+    "revision": "1720e050c6b4c0ef7df06e0d741bbb532a90dd01",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -68,7 +68,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · auggie",
-          "latencyMs": 1679
+          "latencyMs": 1070
         }
       ]
     },
@@ -96,7 +96,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: Auggie does not currently support authenticating over ACP. Please run `auggie login` from your terminal then try again.",
-          "latencyMs": 2
+          "latencyMs": 3
         }
       ]
     },
@@ -509,14 +509,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · auggie",
-      "latencyMs": 1679
+      "latencyMs": 1070
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: Auggie does not currently support authenticating over ACP. Please run `auggie login` from your terminal then try again.",
-      "latencyMs": 2
+      "latencyMs": 3
     },
     "set_mode": {
       "status": "blocked",
@@ -726,29 +726,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-05T13:26:18.380Z",
+      "at": "2026-12-06T13:36:48.039Z",
       "outcome": "success",
-      "latencyMs": 1679
+      "latencyMs": 1070
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-05T13:26:20.096Z",
+      "at": "2026-12-06T13:36:49.148Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 2
+      "latencyMs": 3
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-05T13:26:20.108Z",
+      "at": "2026-12-06T13:36:49.161Z",
       "outcome": "success",
       "latencyMs": 3
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-05T13:26:20.118Z",
+      "at": "2026-12-06T13:36:49.171Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -782,10 +782,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 40473,
+      "port": 33069,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 2,
+      "relayed": 1,
       "drops": 0
     }
   }
