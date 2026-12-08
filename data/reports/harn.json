@@ -255,7 +255,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-07T15:32:52.235Z",
+  "probedAt": "2026-12-08T15:36:19.487Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -281,9 +281,9 @@
     "command": "${REPO_ROOT}/.cache/agents/harn/agent serve acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "07d52136235fc741cdb89c005ce3b16322a616ff831324ce00c388b4984e9586",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47854910588",
-    "revision": "46f39cff7a33fa2f063c2ce8459e7e469f19f0ce",
+    "recipeSha256": "df83b1fe0436baebdf56716ae27c3a36fb24b055d408c59a1da394ce5a9b6f9d",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48095093046",
+    "revision": "03c27f3a1c78162e64c9726b8e84c3fb4cf855ce",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -305,7 +305,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · harn",
-          "latencyMs": 82
+          "latencyMs": 192
         }
       ]
     },
@@ -334,7 +334,7 @@
           "reason": "request-rejected",
           "errorCode": -32602,
           "note": "[environment_policy.missing] runnable session admission requires `environmentPolicy`: state `kind` as one of inherited, isolated, granted. Omission is refused rather than defaulted, so that what a session's children can read never depends o",
-          "latencyMs": 1
+          "latencyMs": 0
         }
       ]
     },
@@ -747,14 +747,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · harn",
-      "latencyMs": 82
+      "latencyMs": 192
     },
     "session/new": {
       "status": "observed",
       "reason": "request-rejected",
       "errorCode": -32602,
       "note": "[environment_policy.missing] runnable session admission requires `environmentPolicy`: state `kind` as one of inherited, isolated, granted. Omission is refused rather than defaulted, so that what a session's children can read never depends o",
-      "latencyMs": 1
+      "latencyMs": 0
     },
     "set_mode": {
       "status": "blocked",
@@ -965,29 +965,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-07T15:32:52.091Z",
+      "at": "2026-12-08T15:36:19.234Z",
       "outcome": "success",
-      "latencyMs": 82
+      "latencyMs": 192
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-07T15:32:52.213Z",
+      "at": "2026-12-08T15:36:19.467Z",
       "outcome": "error",
       "errorCode": -32602,
-      "latencyMs": 1
+      "latencyMs": 0
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:32:52.224Z",
+      "at": "2026-12-08T15:36:19.477Z",
       "outcome": "success",
       "latencyMs": 2
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-07T15:32:52.234Z",
+      "at": "2026-12-08T15:36:19.486Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -1024,7 +1024,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 42843,
+      "port": 34841,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,

@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "mimi-alpha",
   "agentName": "sorbet-acp",
-  "agentVersion": "0.1.0-alpha.41",
+  "agentVersion": "0.1.0-alpha.42",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -120,17 +120,17 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-07T15:33:47.939Z",
+  "probedAt": "2026-12-08T15:37:21.603Z",
   "state": "measured",
   "summary": {
-    "pass": 22,
-    "observed": 4,
+    "pass": 18,
+    "observed": 3,
     "blocked": 0,
     "unsupported": 0,
     "fail": 0,
     "partial": 0,
     "error": 0,
-    "na": 9,
+    "na": 14,
     "mixed": 0,
     "legacy": 0,
     "total": 35
@@ -146,46 +146,31 @@
     "command": "npx -y @sorbetai/acp@alpha",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "2bbeefb5848aeb7af90192bec40600839176e8f3b978edd733b56621816fc4ac",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47854910588",
-    "revision": "46f39cff7a33fa2f063c2ce8459e7e469f19f0ce",
+    "recipeSha256": "11116c2830f00d353684a21e052b0e3707164a5de7ddd51de58e0bdb9a3d0b6f",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48095093046",
+    "revision": "03c27f3a1c78162e64c9726b8e84c3fb4cf855ce",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
     "mcpSdkVersion": "1.32.0",
-    "mockRequests": 32,
+    "mockRequests": 26,
     "modelEvidence": {
       "seenTools": [
-        "acp_fs_read_text_file",
-        "acp_fs_write_text_file",
-        "acp_terminal_create",
-        "acp_terminal_output",
-        "acp_terminal_wait",
-        "acp_terminal_kill",
-        "acp_terminal_release",
         "agent",
-        "artifact",
         "wait",
         "codemode",
-        "web_search",
-        "goal",
-        "write",
-        "tool_search",
-        "mcp_acp_probe_mcp_probe_noop",
-        "mcp_acp_probe_http_probe_noop",
-        "mcp_acp_probe_sse_probe_noop"
+        "goal"
       ],
-      "issuedTools": [
-        "acp_terminal_create",
-        "acp_fs_read_text_file",
-        "acp_fs_write_text_file",
-        "tool_search",
-        "tool_search",
-        "tool_search"
-      ],
+      "issuedTools": [],
       "skippedCalls": [
         "exec: configured tool acp_terminal_create not offered",
+        "exec: configured tool acp_terminal_create not offered",
+        "read: configured tool acp_fs_read_text_file not offered",
+        "write: configured tool acp_fs_write_text_file not offered",
         "plan: no matching tool offered",
+        "mcp: no matching tool offered",
+        "mcp: no matching tool offered",
+        "mcp: no matching tool offered",
         "mcp: no matching tool offered",
         "mcp: no matching tool offered",
         "mcp: no matching tool offered"
@@ -202,7 +187,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · sorbet-acp",
-          "latencyMs": 2637
+          "latencyMs": 2136
         }
       ]
     },
@@ -228,7 +213,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 552
+          "latencyMs": 615
         }
       ]
     },
@@ -241,7 +226,7 @@
           "method": "session/load",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 346
+          "latencyMs": 365
         }
       ]
     },
@@ -291,19 +276,19 @@
           "method": "session/resume",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 92
+          "latencyMs": 97
         },
         {
           "method": "session/close",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 23
+          "latencyMs": 16
         },
         {
           "method": "session/delete",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 27
+          "latencyMs": 25
         }
       ]
     },
@@ -316,7 +301,7 @@
           "method": "session/fork",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 111
+          "latencyMs": 105
         }
       ]
     },
@@ -342,7 +327,7 @@
           "status": "pass",
           "note": "Accepted selection of the sole advertised mode; no transition claimed",
           "advertised": true,
-          "latencyMs": 3
+          "latencyMs": 1
         }
       ]
     },
@@ -356,7 +341,7 @@
           "status": "pass",
           "note": "Changed behavior:prompt_suggestion to another offered value",
           "advertised": true,
-          "latencyMs": 167
+          "latencyMs": 187
         }
       ]
     },
@@ -401,12 +386,13 @@
     {
       "key": "tool_call*",
       "scope": "observation",
-      "status": "pass",
+      "status": "na",
       "items": [
         {
           "method": "update:tool_call",
-          "status": "pass",
-          "note": "24 notification(s) observed"
+          "status": "na",
+          "reason": "not-triggered",
+          "note": "No matching notifications observed; see scenario stimuli"
         }
       ]
     },
@@ -418,19 +404,20 @@
         {
           "method": "update:usage",
           "status": "pass",
-          "note": "43 notification(s) observed"
+          "note": "25 notification(s) observed"
         }
       ]
     },
     {
       "key": "permission",
       "scope": "observation",
-      "status": "pass",
+      "status": "na",
       "items": [
         {
           "method": "request_permission",
-          "status": "pass",
-          "note": "3 client request(s) observed with simulated client replies; see scenarios for conditions"
+          "status": "na",
+          "reason": "stimulus-unavailable",
+          "note": "No valid matching model tool stimulus could be issued"
         }
       ]
     },
@@ -462,29 +449,32 @@
     {
       "key": "fs/*",
       "scope": "observation",
-      "status": "pass",
+      "status": "na",
       "items": [
         {
           "method": "fs/read_text_file",
-          "status": "pass",
-          "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+          "status": "na",
+          "reason": "stimulus-unavailable",
+          "note": "No valid matching model tool stimulus could be issued"
         },
         {
           "method": "fs/write_text_file",
-          "status": "pass",
-          "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+          "status": "na",
+          "reason": "stimulus-unavailable",
+          "note": "No valid matching model tool stimulus could be issued"
         }
       ]
     },
     {
       "key": "terminal/*",
       "scope": "observation",
-      "status": "observed",
+      "status": "na",
       "items": [
         {
           "method": "terminal/*",
-          "status": "observed",
-          "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+          "status": "na",
+          "reason": "stimulus-unavailable",
+          "note": "No valid matching model tool stimulus could be issued"
         }
       ]
     },
@@ -592,13 +582,13 @@
     "cancel": "cancel: In-flight prompt returned cancelled after 114ms",
     "logout": "logout: No authentication established by this run; shared account state is not changed",
     "message*": "update:message: 13 notification(s) observed",
-    "tool_call*": "update:tool_call: 24 notification(s) observed",
-    "usage": "update:usage: 43 notification(s) observed",
-    "permission": "request_permission: 3 client request(s) observed with simulated client replies; see scenarios for conditions",
+    "tool_call*": "update:tool_call: No matching notifications observed; see scenario stimuli",
+    "usage": "update:usage: 25 notification(s) observed",
+    "permission": "request_permission: No valid matching model tool stimulus could be issued",
     "plan": "update:plan: No matching notifications observed; see scenario stimuli",
     "slash_cmds": "update:commands: 12 notification(s) observed",
-    "fs/*": "fs/read_text_file: 1 client request(s) observed with simulated client replies; see scenarios for conditions · fs/write_text_file: 1 client request(s) observed with simulated client replies; see scenarios for conditions",
-    "terminal/*": "terminal/*: 1 client request(s) observed with simulated client replies; see scenarios for conditions",
+    "fs/*": "fs/read_text_file: No valid matching model tool stimulus could be issued · fs/write_text_file: No valid matching model tool stimulus could be issued",
+    "terminal/*": "terminal/*: No valid matching model tool stimulus could be issued",
     "elicitation": "elicitation: No controlled elicitation scenario configured",
     "providers": "providers/list: Not advertised; optional method not invoked · providers/set: Provider mutation not exercised in discovery · providers/disable: Provider mutation not exercised in discovery",
     "nes": "nes/start: Not advertised; optional method not invoked · nes/suggest: No controlled scenario exercised this check",
@@ -608,24 +598,24 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · sorbet-acp",
-      "latencyMs": 2637
+      "latencyMs": 2136
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 552
+      "latencyMs": 615
     },
     "set_mode": {
       "status": "pass",
       "note": "Accepted selection of the sole advertised mode; no transition claimed",
       "advertised": true,
-      "latencyMs": 3
+      "latencyMs": 1
     },
     "set_config": {
       "status": "pass",
       "note": "Changed behavior:prompt_suggestion to another offered value",
       "advertised": true,
-      "latencyMs": 167
+      "latencyMs": 187
     },
     "session/prompt": {
       "status": "pass",
@@ -638,7 +628,7 @@
     "session/load": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 346
+      "latencyMs": 365
     },
     "load:replay": {
       "status": "pass",
@@ -647,7 +637,7 @@
     "session/fork": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 111
+      "latencyMs": 105
     },
     "prompt:image": {
       "status": "pass",
@@ -691,17 +681,17 @@
     "session/resume": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 92
+      "latencyMs": 97
     },
     "session/close": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 23
+      "latencyMs": 16
     },
     "session/delete": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 27
+      "latencyMs": 25
     },
     "mcp:stdio": {
       "status": "observed",
@@ -721,20 +711,24 @@
       "advertised": true
     },
     "fs/read_text_file": {
-      "status": "pass",
-      "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+      "status": "na",
+      "reason": "stimulus-unavailable",
+      "note": "No valid matching model tool stimulus could be issued"
     },
     "fs/write_text_file": {
-      "status": "pass",
-      "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+      "status": "na",
+      "reason": "stimulus-unavailable",
+      "note": "No valid matching model tool stimulus could be issued"
     },
     "terminal/*": {
-      "status": "observed",
-      "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+      "status": "na",
+      "reason": "stimulus-unavailable",
+      "note": "No valid matching model tool stimulus could be issued"
     },
     "request_permission": {
-      "status": "pass",
-      "note": "3 client request(s) observed with simulated client replies; see scenarios for conditions"
+      "status": "na",
+      "reason": "stimulus-unavailable",
+      "note": "No valid matching model tool stimulus could be issued"
     },
     "elicitation": {
       "status": "na",
@@ -746,8 +740,9 @@
       "note": "13 notification(s) observed"
     },
     "update:tool_call": {
-      "status": "pass",
-      "note": "24 notification(s) observed"
+      "status": "na",
+      "reason": "not-triggered",
+      "note": "No matching notifications observed; see scenario stimuli"
     },
     "update:plan": {
       "status": "na",
@@ -760,7 +755,7 @@
     },
     "update:usage": {
       "status": "pass",
-      "note": "43 notification(s) observed"
+      "note": "25 notification(s) observed"
     },
     "lody": {
       "status": "observed",
@@ -789,234 +784,234 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-07T15:33:39.492Z",
+      "at": "2026-12-08T15:37:13.980Z",
       "outcome": "success",
-      "latencyMs": 2637
+      "latencyMs": 2136
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-07T15:33:42.183Z",
+      "at": "2026-12-08T15:37:16.170Z",
       "outcome": "success",
-      "latencyMs": 552
+      "latencyMs": 615
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-07T15:33:42.764Z",
+      "at": "2026-12-08T15:37:16.816Z",
       "outcome": "success",
-      "latencyMs": 3
+      "latencyMs": 1
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-07T15:33:42.790Z",
+      "at": "2026-12-08T15:37:16.841Z",
       "outcome": "success",
-      "latencyMs": 167
+      "latencyMs": 187
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-07T15:33:42.967Z",
+      "at": "2026-12-08T15:37:17.044Z",
       "outcome": "success",
-      "latencyMs": 95
+      "latencyMs": 94
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-07T15:33:43.076Z",
+      "at": "2026-12-08T15:37:17.153Z",
       "outcome": "success",
-      "latencyMs": 325
+      "latencyMs": 245
     },
     {
       "method": "session/prompt",
       "scenario": "default:read",
-      "at": "2026-12-07T15:33:43.409Z",
+      "at": "2026-12-08T15:37:17.410Z",
       "outcome": "success",
-      "latencyMs": 133
+      "latencyMs": 69
     },
     {
       "method": "session/prompt",
       "scenario": "default:write",
-      "at": "2026-12-07T15:33:43.542Z",
+      "at": "2026-12-08T15:37:17.479Z",
       "outcome": "success",
-      "latencyMs": 128
+      "latencyMs": 59
     },
     {
       "method": "session/prompt",
       "scenario": "default:plan",
-      "at": "2026-12-07T15:33:43.670Z",
+      "at": "2026-12-08T15:37:17.539Z",
       "outcome": "success",
-      "latencyMs": 54
+      "latencyMs": 56
     },
     {
       "method": "session/prompt",
       "scenario": "cancel",
-      "at": "2026-12-07T15:33:43.725Z",
+      "at": "2026-12-08T15:37:17.596Z",
       "outcome": "success",
       "latencyMs": 114
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-07T15:33:43.850Z",
+      "at": "2026-12-08T15:37:17.722Z",
       "outcome": "success",
-      "latencyMs": 346
+      "latencyMs": 365
     },
     {
       "method": "session/fork",
       "scenario": "session/fork",
-      "at": "2026-12-07T15:33:44.217Z",
+      "at": "2026-12-08T15:37:18.112Z",
       "outcome": "success",
-      "latencyMs": 111
+      "latencyMs": 105
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-07T15:33:44.340Z",
+      "at": "2026-12-08T15:37:18.231Z",
       "outcome": "success",
-      "latencyMs": 94
+      "latencyMs": 89
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:image",
-      "at": "2026-12-07T15:33:44.434Z",
+      "at": "2026-12-08T15:37:18.321Z",
       "outcome": "success",
-      "latencyMs": 66
+      "latencyMs": 65
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-07T15:33:44.501Z",
-      "outcome": "success",
-      "latencyMs": 66
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "prompt:embedded-context",
-      "at": "2026-12-07T15:33:44.568Z",
+      "at": "2026-12-08T15:37:18.387Z",
       "outcome": "success",
       "latencyMs": 60
     },
     {
+      "method": "session/prompt",
+      "scenario": "prompt:embedded-context",
+      "at": "2026-12-08T15:37:18.448Z",
+      "outcome": "success",
+      "latencyMs": 59
+    },
+    {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:44.636Z",
+      "at": "2026-12-08T15:37:18.517Z",
       "outcome": "success",
       "latencyMs": 3
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:44.646Z",
+      "at": "2026-12-08T15:37:18.528Z",
       "outcome": "success",
-      "latencyMs": 71
+      "latencyMs": 70
     },
     {
       "method": "session/resume",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:44.727Z",
+      "at": "2026-12-08T15:37:18.610Z",
       "outcome": "success",
-      "latencyMs": 92
+      "latencyMs": 97
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:44.830Z",
+      "at": "2026-12-08T15:37:18.721Z",
       "outcome": "success",
-      "latencyMs": 95
+      "latencyMs": 91
     },
     {
       "method": "session/close",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:44.943Z",
+      "at": "2026-12-08T15:37:18.819Z",
       "outcome": "success",
-      "latencyMs": 23
+      "latencyMs": 16
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:44.972Z",
+      "at": "2026-12-08T15:37:18.841Z",
       "outcome": "success",
-      "latencyMs": 93
+      "latencyMs": 89
     },
     {
       "method": "session/delete",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:45.071Z",
+      "at": "2026-12-08T15:37:18.937Z",
       "outcome": "success",
-      "latencyMs": 27
+      "latencyMs": 25
     },
     {
       "method": "session/new",
       "scenario": "mcp:stdio:default",
-      "at": "2026-12-07T15:33:45.105Z",
+      "at": "2026-12-08T15:37:18.970Z",
       "outcome": "success",
-      "latencyMs": 405
+      "latencyMs": 517
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:stdio:default",
-      "at": "2026-12-07T15:33:45.510Z",
+      "at": "2026-12-08T15:37:19.487Z",
       "outcome": "success",
-      "latencyMs": 127
+      "latencyMs": 67
     },
     {
       "method": "session/new",
       "scenario": "mcp:http:default",
-      "at": "2026-12-07T15:33:46.139Z",
+      "at": "2026-12-08T15:37:20.056Z",
       "outcome": "success",
-      "latencyMs": 129
+      "latencyMs": 172
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:http:default",
-      "at": "2026-12-07T15:33:46.268Z",
+      "at": "2026-12-08T15:37:20.229Z",
       "outcome": "success",
-      "latencyMs": 330
+      "latencyMs": 60
     },
     {
       "method": "session/new",
       "scenario": "mcp:sse:default",
-      "at": "2026-12-07T15:33:47.099Z",
+      "at": "2026-12-08T15:37:20.792Z",
       "outcome": "success",
-      "latencyMs": 92
+      "latencyMs": 91
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:sse:default",
-      "at": "2026-12-07T15:33:47.192Z",
+      "at": "2026-12-08T15:37:20.883Z",
       "outcome": "success",
-      "latencyMs": 112
+      "latencyMs": 59
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-07T15:33:47.807Z",
+      "at": "2026-12-08T15:37:21.445Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 2
     },
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-07T15:33:47.809Z",
+      "at": "2026-12-08T15:37:21.447Z",
       "outcome": "success",
-      "latencyMs": 86
+      "latencyMs": 102
     },
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-07T15:33:47.895Z",
+      "at": "2026-12-08T15:37:21.549Z",
       "outcome": "success",
-      "latencyMs": 43
+      "latencyMs": 52
     }
   ],
   "scenarios": [
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "68755691-c11f-4c46-9a4b-822a7c04efc3",
+      "sessionId": "5b24fb85-f388-478f-a997-8cdb785af174",
       "configuration": {
         "behavior:prompt_suggestion": "on",
         "model": "wall-probe/probe-model",
@@ -1029,78 +1024,27 @@
       "callbacks": {
         "fs/read_text_file": 0,
         "fs/write_text_file": 0,
-        "terminal/*": 1,
-        "request_permission": 1,
-        "elicitation": 0
-      },
-      "notifications": [
-        "session_info_update",
-        "usage_update",
-        "tool_call",
-        "tool_call_update",
-        "agent_message_chunk"
-      ],
-      "tools": [
-        {
-          "id": "call_probe_1",
-          "name": "cat PROBE_CANARY.txt",
-          "status": "completed"
-        }
-      ],
-      "model": {
-        "issuedTools": [
-          "acp_terminal_create"
-        ],
-        "skippedCalls": []
-      }
-    },
-    {
-      "id": "default:read",
-      "profile": "default",
-      "sessionId": "68755691-c11f-4c46-9a4b-822a7c04efc3",
-      "configuration": {
-        "behavior:prompt_suggestion": "on",
-        "model": "wall-probe/probe-model",
-        "permission_mode": "ask"
-      },
-      "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
-      },
-      "callbacks": {
-        "fs/read_text_file": 1,
-        "fs/write_text_file": 0,
         "terminal/*": 0,
-        "request_permission": 1,
+        "request_permission": 0,
         "elicitation": 0
       },
       "notifications": [
         "session_info_update",
         "usage_update",
-        "tool_call",
-        "tool_call_update",
         "agent_message_chunk"
       ],
-      "tools": [
-        {
-          "id": "call_probe_2",
-          "name": "Read client file",
-          "status": "completed"
-        }
-      ],
+      "tools": [],
       "model": {
-        "issuedTools": [
-          "acp_fs_read_text_file"
-        ],
+        "issuedTools": [],
         "skippedCalls": [
           "exec: configured tool acp_terminal_create not offered"
         ]
       }
     },
     {
-      "id": "default:write",
+      "id": "default:read",
       "profile": "default",
-      "sessionId": "68755691-c11f-4c46-9a4b-822a7c04efc3",
+      "sessionId": "5b24fb85-f388-478f-a997-8cdb785af174",
       "configuration": {
         "behavior:prompt_suggestion": "on",
         "model": "wall-probe/probe-model",
@@ -1112,36 +1056,62 @@
       },
       "callbacks": {
         "fs/read_text_file": 0,
-        "fs/write_text_file": 1,
+        "fs/write_text_file": 0,
         "terminal/*": 0,
-        "request_permission": 1,
+        "request_permission": 0,
         "elicitation": 0
       },
       "notifications": [
         "session_info_update",
         "usage_update",
-        "tool_call",
-        "tool_call_update",
         "agent_message_chunk"
       ],
-      "tools": [
-        {
-          "id": "call_probe_3",
-          "name": "Write client file",
-          "status": "completed"
-        }
-      ],
+      "tools": [],
       "model": {
-        "issuedTools": [
-          "acp_fs_write_text_file"
-        ],
-        "skippedCalls": []
+        "issuedTools": [],
+        "skippedCalls": [
+          "exec: configured tool acp_terminal_create not offered",
+          "read: configured tool acp_fs_read_text_file not offered"
+        ]
+      }
+    },
+    {
+      "id": "default:write",
+      "profile": "default",
+      "sessionId": "5b24fb85-f388-478f-a997-8cdb785af174",
+      "configuration": {
+        "behavior:prompt_suggestion": "on",
+        "model": "wall-probe/probe-model",
+        "permission_mode": "ask"
+      },
+      "result": {
+        "status": "pass",
+        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
+      },
+      "callbacks": {
+        "fs/read_text_file": 0,
+        "fs/write_text_file": 0,
+        "terminal/*": 0,
+        "request_permission": 0,
+        "elicitation": 0
+      },
+      "notifications": [
+        "session_info_update",
+        "usage_update",
+        "agent_message_chunk"
+      ],
+      "tools": [],
+      "model": {
+        "issuedTools": [],
+        "skippedCalls": [
+          "write: configured tool acp_fs_write_text_file not offered"
+        ]
       }
     },
     {
       "id": "default:plan",
       "profile": "default",
-      "sessionId": "68755691-c11f-4c46-9a4b-822a7c04efc3",
+      "sessionId": "5b24fb85-f388-478f-a997-8cdb785af174",
       "configuration": {
         "behavior:prompt_suggestion": "on",
         "model": "wall-probe/probe-model",
@@ -1174,7 +1144,7 @@
     {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "b8415968-5359-41e1-aeac-4b357f61f722",
+      "sessionId": "0069d1d9-85d9-42c5-a68d-0061dca4ba73",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1201,7 +1171,7 @@
     {
       "id": "prompt:embedded-context",
       "profile": "default",
-      "sessionId": "4536c587-e098-4bdc-8c3e-dc178a10b1e9",
+      "sessionId": "1dbe3720-6c5e-42c1-bb01-147549fec34f",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1228,7 +1198,7 @@
     {
       "id": "mcp:stdio:default",
       "profile": "default",
-      "sessionId": "27b13ba1-f18e-4fa4-a1e6-fc348aebe318",
+      "sessionId": "bde7e17c-54f1-42e7-9c89-72b2020c6b17",
       "configuration": {
         "behavior:prompt_suggestion": "on",
         "model": "wall-probe/probe-model",
@@ -1249,47 +1219,39 @@
       "notifications": [
         "session_info_update",
         "usage_update",
-        "tool_call",
-        "tool_call_update",
         "agent_message_chunk"
       ],
-      "tools": [
-        {
-          "id": "call_probe_4",
-          "name": "tool_search",
-          "status": "completed"
-        }
-      ],
+      "tools": [],
       "model": {
-        "issuedTools": [
-          "tool_search"
-        ],
-        "skippedCalls": []
+        "issuedTools": [],
+        "skippedCalls": [
+          "mcp: no matching tool offered"
+        ]
       },
       "diagnostics": [],
       "mcpEvents": [
         {
           "event": "spawned",
-          "ts": 1796657625311
+          "ts": 1796744239222
         },
         {
           "event": "spawned",
-          "ts": 1796657625472
+          "ts": 1796744239440
         },
         {
           "event": "initialized",
-          "ts": 1796657625489
+          "ts": 1796744239463
         },
         {
           "event": "tools/list",
-          "ts": 1796657625490
+          "ts": 1796744239464
         }
       ]
     },
     {
       "id": "mcp:http:default",
       "profile": "default",
-      "sessionId": "a9362a58-2595-447f-8d10-a60275787fc2",
+      "sessionId": "a08684da-6dc6-4b47-afbd-0164a58a662e",
       "configuration": {
         "behavior:prompt_suggestion": "on",
         "model": "wall-probe/probe-model",
@@ -1310,43 +1272,35 @@
       "notifications": [
         "session_info_update",
         "usage_update",
-        "tool_call",
-        "tool_call_update",
         "agent_message_chunk"
       ],
-      "tools": [
-        {
-          "id": "call_probe_5",
-          "name": "tool_search",
-          "status": "completed"
-        }
-      ],
+      "tools": [],
       "model": {
-        "issuedTools": [
-          "tool_search"
-        ],
-        "skippedCalls": []
+        "issuedTools": [],
+        "skippedCalls": [
+          "mcp: no matching tool offered"
+        ]
       },
       "diagnostics": [],
       "mcpEvents": [
         {
           "event": "connected",
-          "ts": 1796657626220
+          "ts": 1796744240195
         },
         {
           "event": "initialized",
-          "ts": 1796657626226
+          "ts": 1796744240201
         },
         {
           "event": "tools/list",
-          "ts": 1796657626231
+          "ts": 1796744240206
         }
       ]
     },
     {
       "id": "mcp:sse:default",
       "profile": "default",
-      "sessionId": "7df5a391-d5af-413d-a901-d8953251271b",
+      "sessionId": "bf23abc5-81ed-43d3-b878-b469e780a0c6",
       "configuration": {
         "behavior:prompt_suggestion": "on",
         "model": "wall-probe/probe-model",
@@ -1367,36 +1321,28 @@
       "notifications": [
         "session_info_update",
         "usage_update",
-        "tool_call",
-        "tool_call_update",
         "agent_message_chunk"
       ],
-      "tools": [
-        {
-          "id": "call_probe_6",
-          "name": "tool_search",
-          "status": "completed"
-        }
-      ],
+      "tools": [],
       "model": {
-        "issuedTools": [
-          "tool_search"
-        ],
-        "skippedCalls": []
+        "issuedTools": [],
+        "skippedCalls": [
+          "mcp: no matching tool offered"
+        ]
       },
       "diagnostics": [],
       "mcpEvents": [
         {
           "event": "connected",
-          "ts": 1796657627156
+          "ts": 1796744240847
         },
         {
           "event": "initialized",
-          "ts": 1796657627167
+          "ts": 1796744240859
         },
         {
           "event": "tools/list",
-          "ts": 1796657627169
+          "ts": 1796744240861
         }
       ]
     }
@@ -1404,7 +1350,8 @@
   "uncertaintyReasons": {
     "not-advertised": 3,
     "not-run": 5,
-    "not-triggered": 1
+    "not-triggered": 2,
+    "stimulus-unavailable": 4
   },
   "lody": {
     "advertised": {
@@ -1522,7 +1469,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 34245,
+      "port": 46371,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 2,

@@ -43,7 +43,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-07T15:33:15.938Z",
+  "probedAt": "2026-12-08T15:36:32.141Z",
   "state": "blocked",
   "summary": {
     "pass": 9,
@@ -69,9 +69,9 @@
     "command": "${REPO_ROOT}/.cache/agents/junie/agent --acp=true",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "078e67c87ab91b5bf8e6653f5e1780baf80423c7f1c1cccd13696f391099daf4",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/47854910588",
-    "revision": "46f39cff7a33fa2f063c2ce8459e7e469f19f0ce",
+    "recipeSha256": "e61350162d7cef488de1574b81b03cb80b89a0905d590deb272d6f684a93d545",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48095093046",
+    "revision": "03c27f3a1c78162e64c9726b8e84c3fb4cf855ce",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -93,7 +93,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · @jetbrains/junie",
-          "latencyMs": 1321
+          "latencyMs": 1244
         }
       ]
     },
@@ -120,7 +120,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 700
+          "latencyMs": 707
         }
       ]
     },
@@ -133,7 +133,7 @@
           "method": "session/load",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 6
+          "latencyMs": 5
         }
       ]
     },
@@ -148,7 +148,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "1 earlier turn(s) succeeded; subsequent attempt: Authentication is required before this operation can be performed.",
-          "latencyMs": 1877
+          "latencyMs": 2202
         }
       ]
     },
@@ -184,28 +184,28 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 4
+          "latencyMs": 5
         },
         {
           "method": "session/resume",
           "status": "observed",
           "reason": "request-rejected",
           "errorCode": -32602,
-          "note": "Session is already loaded: session-261207-153315-k2fb — {\"reason\":\"session_already_loaded\"}",
+          "note": "Session is already loaded: session-261208-153631-1lm7 — {\"reason\":\"session_already_loaded\"}",
           "advertised": true,
-          "latencyMs": 5
+          "latencyMs": 2
         },
         {
           "method": "session/close",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 18
+          "latencyMs": 12
         },
         {
           "method": "session/delete",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 15
+          "latencyMs": 25
         }
       ]
     },
@@ -218,7 +218,7 @@
           "method": "session/fork",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 85
+          "latencyMs": 64
         }
       ]
     },
@@ -258,7 +258,7 @@
           "status": "pass",
           "note": "Changed mode to another offered value",
           "advertised": true,
-          "latencyMs": 120
+          "latencyMs": 100
         }
       ]
     },
@@ -505,7 +505,7 @@
     "session/load": "session/load: pass",
     "session/prompt": "session/prompt: 1 earlier turn(s) succeeded; subsequent attempt: Authentication is required before this operation can be performed.",
     "prompt:content": "prompt:image: Authentication is required before this operation can be performed. · prompt:embedded-context: Authentication is required before this operation can be performed.",
-    "sessions/*": "session/list: pass · session/resume: Session is already loaded: session-261207-153315-k2fb — {\"reason\":\"session_already_loaded\"} · session/close: pass · session/delete: pass",
+    "sessions/*": "session/list: pass · session/resume: Session is already loaded: session-261208-153631-1lm7 — {\"reason\":\"session_already_loaded\"} · session/close: pass · session/delete: pass",
     "fork": "session/fork: pass",
     "load:replay": "load:replay: No conversation text observed during either of two load attempts",
     "set_mode": "set_mode: No session modes offered",
@@ -529,12 +529,12 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · @jetbrains/junie",
-      "latencyMs": 1321
+      "latencyMs": 1244
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 700
+      "latencyMs": 707
     },
     "set_mode": {
       "status": "na",
@@ -545,14 +545,14 @@
       "status": "pass",
       "note": "Changed mode to another offered value",
       "advertised": true,
-      "latencyMs": 120
+      "latencyMs": 100
     },
     "session/prompt": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "1 earlier turn(s) succeeded; subsequent attempt: Authentication is required before this operation can be performed.",
-      "latencyMs": 1877
+      "latencyMs": 2202
     },
     "cancel": {
       "status": "blocked",
@@ -563,7 +563,7 @@
     "session/load": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     "load:replay": {
       "status": "na",
@@ -573,7 +573,7 @@
     "session/fork": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 85
+      "latencyMs": 64
     },
     "prompt:image": {
       "status": "blocked",
@@ -616,25 +616,25 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 4
+      "latencyMs": 5
     },
     "session/resume": {
       "status": "observed",
       "reason": "request-rejected",
       "errorCode": -32602,
-      "note": "Session is already loaded: session-261207-153315-k2fb — {\"reason\":\"session_already_loaded\"}",
+      "note": "Session is already loaded: session-261208-153631-1lm7 — {\"reason\":\"session_already_loaded\"}",
       "advertised": true,
-      "latencyMs": 5
+      "latencyMs": 2
     },
     "session/close": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 18
+      "latencyMs": 12
     },
     "session/delete": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 15
+      "latencyMs": 25
     },
     "mcp:stdio": {
       "status": "blocked",
@@ -741,159 +741,159 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-07T15:33:05.845Z",
+      "at": "2026-12-08T15:36:21.147Z",
       "outcome": "success",
-      "latencyMs": 1321
+      "latencyMs": 1244
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-07T15:33:07.268Z",
+      "at": "2026-12-08T15:36:22.478Z",
       "outcome": "success",
-      "latencyMs": 700
+      "latencyMs": 707
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-07T15:33:08.015Z",
+      "at": "2026-12-08T15:36:23.227Z",
       "outcome": "success",
-      "latencyMs": 120
+      "latencyMs": 100
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-07T15:33:08.161Z",
+      "at": "2026-12-08T15:36:23.345Z",
       "outcome": "success",
-      "latencyMs": 25
+      "latencyMs": 17
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-07T15:33:08.213Z",
+      "at": "2026-12-08T15:36:23.386Z",
       "outcome": "success",
-      "latencyMs": 1662
+      "latencyMs": 1927
     },
     {
       "method": "session/prompt",
       "scenario": "default:read",
-      "at": "2026-12-07T15:33:09.890Z",
+      "at": "2026-12-08T15:36:25.326Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 1877
+      "latencyMs": 2202
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-07T15:33:11.785Z",
+      "at": "2026-12-08T15:36:27.544Z",
       "outcome": "success",
-      "latencyMs": 9
+      "latencyMs": 8
     },
     {
       "method": "session/load",
       "scenario": "load:replay:2",
-      "at": "2026-12-07T15:33:11.808Z",
+      "at": "2026-12-08T15:36:27.566Z",
       "outcome": "success",
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "method": "session/fork",
       "scenario": "session/fork",
-      "at": "2026-12-07T15:33:11.829Z",
+      "at": "2026-12-08T15:36:27.584Z",
       "outcome": "success",
-      "latencyMs": 85
+      "latencyMs": 64
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-07T15:33:11.930Z",
+      "at": "2026-12-08T15:36:27.668Z",
       "outcome": "success",
-      "latencyMs": 49
+      "latencyMs": 32
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:image",
-      "at": "2026-12-07T15:33:11.980Z",
+      "at": "2026-12-08T15:36:27.700Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 1835
+      "latencyMs": 2097
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-07T15:33:13.816Z",
+      "at": "2026-12-08T15:36:29.797Z",
       "outcome": "success",
-      "latencyMs": 36
+      "latencyMs": 35
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:embedded-context",
-      "at": "2026-12-07T15:33:13.854Z",
+      "at": "2026-12-08T15:36:29.833Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 1819
+      "latencyMs": 2086
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:15.680Z",
+      "at": "2026-12-08T15:36:31.926Z",
       "outcome": "success",
-      "latencyMs": 4
-    },
-    {
-      "method": "session/new",
-      "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:15.690Z",
-      "outcome": "success",
-      "latencyMs": 37
-    },
-    {
-      "method": "session/resume",
-      "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:15.749Z",
-      "outcome": "error",
-      "errorCode": -32602,
       "latencyMs": 5
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:15.754Z",
+      "at": "2026-12-08T15:36:31.942Z",
       "outcome": "success",
-      "latencyMs": 49
+      "latencyMs": 32
     },
     {
-      "method": "session/close",
+      "method": "session/resume",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:15.815Z",
-      "outcome": "success",
-      "latencyMs": 18
+      "at": "2026-12-08T15:36:31.988Z",
+      "outcome": "error",
+      "errorCode": -32602,
+      "latencyMs": 2
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:15.843Z",
+      "at": "2026-12-08T15:36:31.991Z",
       "outcome": "success",
-      "latencyMs": 55
+      "latencyMs": 25
+    },
+    {
+      "method": "session/close",
+      "scenario": "session-mgmt",
+      "at": "2026-12-08T15:36:32.024Z",
+      "outcome": "success",
+      "latencyMs": 12
+    },
+    {
+      "method": "session/new",
+      "scenario": "session-mgmt",
+      "at": "2026-12-08T15:36:32.041Z",
+      "outcome": "success",
+      "latencyMs": 48
     },
     {
       "method": "session/delete",
       "scenario": "session-mgmt",
-      "at": "2026-12-07T15:33:15.908Z",
+      "at": "2026-12-08T15:36:32.100Z",
       "outcome": "success",
-      "latencyMs": 15
+      "latencyMs": 25
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-07T15:33:15.934Z",
+      "at": "2026-12-08T15:36:32.136Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 2
     },
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-07T15:33:15.935Z",
+      "at": "2026-12-08T15:36:32.138Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -901,7 +901,7 @@
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-07T15:33:15.936Z",
+      "at": "2026-12-08T15:36:32.139Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -911,11 +911,11 @@
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "session-261207-153307-3jt3",
+      "sessionId": "session-261208-153622-1l4x",
       "configuration": {
         "mode": "default",
-        "model": "v1:12:jetbrains-ai:gpt-6.1-terra",
-        "effort": "low",
+        "model": "mix.normal",
+        "effort": "high",
         "brave_mode": "brave-auto"
       },
       "result": {
@@ -939,11 +939,11 @@
     {
       "id": "default:read",
       "profile": "default",
-      "sessionId": "session-261207-153307-3jt3",
+      "sessionId": "session-261208-153622-1l4x",
       "configuration": {
         "mode": "default",
-        "model": "v1:12:jetbrains-ai:gpt-6.1-terra",
-        "effort": "low",
+        "model": "mix.normal",
+        "effort": "high",
         "brave_mode": "brave-auto"
       },
       "result": {
@@ -969,7 +969,7 @@
     {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "session-261207-153311-4y17",
+      "sessionId": "session-261208-153627-3roa",
       "configuration": {},
       "result": {
         "status": "blocked",
@@ -985,6 +985,7 @@
         "elicitation": 0
       },
       "notifications": [
+        "available_commands_update",
         "config_option_update"
       ],
       "tools": [],
@@ -996,7 +997,7 @@
     {
       "id": "prompt:embedded-context",
       "profile": "default",
-      "sessionId": "session-261207-153313-158s",
+      "sessionId": "session-261208-153629-1hmk",
       "configuration": {},
       "result": {
         "status": "blocked",
@@ -1012,6 +1013,7 @@
         "elicitation": 0
       },
       "notifications": [
+        "available_commands_update",
         "config_option_update"
       ],
       "tools": [],
@@ -1067,10 +1069,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 42977,
+      "port": 36985,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 13,
+      "relayed": 14,
       "drops": 0
     }
   }
