@@ -58,7 +58,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-08T15:34:33.194Z",
+  "probedAt": "2026-12-09T17:58:27.887Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -84,9 +84,9 @@
     "command": "${REPO_ROOT}/.cache/agents/antigravity-acp/agent --uid=",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "5def58a6bcfdc3ded270896f40f7fab9f545df5bda0ac7ab78f07c5e2056f629",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48095093046",
-    "revision": "03c27f3a1c78162e64c9726b8e84c3fb4cf855ce",
+    "recipeSha256": "3786af3fd9d7fc897e41073ed107924e84f81e9ba576fd737317da7a0d7d31c9",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48368013508",
+    "revision": "942ada72dae8af759ab79105c04d1a47b86e6da9",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -108,7 +108,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · antigravity-acp",
-          "latencyMs": 1111
+          "latencyMs": 1492
         }
       ]
     },
@@ -137,7 +137,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required — {\"message\":\"No authentication method selected. Either call the `authenticate` method (supports oauth-personal, gemini-ap…",
-          "latencyMs": 1
+          "latencyMs": 2
         }
       ]
     },
@@ -199,7 +199,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 2
+          "latencyMs": 3
         },
         {
           "method": "session/resume",
@@ -550,14 +550,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · antigravity-acp",
-      "latencyMs": 1111
+      "latencyMs": 1492
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required — {\"message\":\"No authentication method selected. Either call the `authenticate` method (supports oauth-personal, gemini-ap…",
-      "latencyMs": 1
+      "latencyMs": 2
     },
     "set_mode": {
       "status": "blocked",
@@ -634,7 +634,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 2
+      "latencyMs": 3
     },
     "session/resume": {
       "status": "blocked",
@@ -767,31 +767,31 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-08T15:34:32.035Z",
+      "at": "2026-12-09T17:58:26.331Z",
       "outcome": "success",
-      "latencyMs": 1111
+      "latencyMs": 1492
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-08T15:34:33.178Z",
+      "at": "2026-12-09T17:58:27.863Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 1
+      "latencyMs": 2
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-08T15:34:33.186Z",
+      "at": "2026-12-09T17:58:27.875Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 3
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-08T15:34:33.193Z",
+      "at": "2026-12-09T17:58:27.885Z",
       "outcome": "success",
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -824,7 +824,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 34837,
+      "port": 34347,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,

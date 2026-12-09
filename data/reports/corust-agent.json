@@ -28,7 +28,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-08T15:34:57.940Z",
+  "probedAt": "2026-12-09T17:58:54.490Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -54,9 +54,9 @@
     "command": "${REPO_ROOT}/.cache/agents/corust-agent/agent",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "218fc882f57edd84baf7e6b065302531af4208cb3e07e1d2a92b8faaec62ebff",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48095093046",
-    "revision": "03c27f3a1c78162e64c9726b8e84c3fb4cf855ce",
+    "recipeSha256": "4d659ab2d9547c187275d139fff2b91500db6b2995a5be9d946e7d64aeafef51",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48368013508",
+    "revision": "942ada72dae8af759ab79105c04d1a47b86e6da9",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -739,14 +739,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-08T15:34:57.901Z",
+      "at": "2026-12-09T17:58:54.441Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-08T15:34:57.936Z",
+      "at": "2026-12-09T17:58:54.481Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 1
@@ -754,9 +754,9 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-08T15:34:57.939Z",
+      "at": "2026-12-09T17:58:54.484Z",
       "outcome": "success",
-      "latencyMs": 0
+      "latencyMs": 5
     }
   ],
   "scenarios": [],
@@ -787,7 +787,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 35483,
+      "port": 43835,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
