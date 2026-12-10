@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "kiro",
   "agentName": "Kiro CLI Agent",
-  "agentVersion": "3.10.0",
+  "agentVersion": "3.10.1",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -29,7 +29,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-09T18:00:42.470Z",
+  "probedAt": "2026-12-10T19:49:01.464Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -55,9 +55,9 @@
     "command": "${REPO_ROOT}/.cache/agents/kiro/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "6bf148d204affcbc52a7a4c90608cc97ba2080d5ce9933e2879c543f624b4a59",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48368013508",
-    "revision": "942ada72dae8af759ab79105c04d1a47b86e6da9",
+    "recipeSha256": "ad3b46de9e48503913f2114d6033a6bdb193ab5fbe76b2180179efa2b4e0c3e8",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48632007811",
+    "revision": "7b8b1f37fce047289d8c2a3a48f7c60526cbb88e",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -79,7 +79,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · Kiro CLI Agent",
-          "latencyMs": 9
+          "latencyMs": 13
         }
       ]
     },
@@ -108,7 +108,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required. Not logged in. Set the KIRO_API_KEY environment variable or run `kiro-cli login` first. Then reconnect to start the Kiro agent.",
-          "latencyMs": 0
+          "latencyMs": 1
         }
       ]
     },
@@ -522,14 +522,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · Kiro CLI Agent",
-      "latencyMs": 9
+      "latencyMs": 13
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required. Not logged in. Set the KIRO_API_KEY environment variable or run `kiro-cli login` first. Then reconnect to start the Kiro agent.",
-      "latencyMs": 0
+      "latencyMs": 1
     },
     "set_mode": {
       "status": "blocked",
@@ -740,25 +740,25 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-09T18:00:42.416Z",
+      "at": "2026-12-10T19:49:01.400Z",
       "outcome": "success",
-      "latencyMs": 9
+      "latencyMs": 13
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-09T18:00:42.466Z",
+      "at": "2026-12-10T19:49:01.456Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-09T18:00:42.469Z",
+      "at": "2026-12-10T19:49:01.460Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 0
+      "latencyMs": 3
     }
   ],
   "scenarios": [],
@@ -790,7 +790,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 43959,
+      "port": 44841,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,

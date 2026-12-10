@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "opencode-v2",
   "agentName": "OpenCode",
-  "agentVersion": "2.5.0",
+  "agentVersion": "2.5.1",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -37,17 +37,17 @@
       }
     ]
   },
-  "probedAt": "2026-12-09T18:02:03.750Z",
+  "probedAt": "2026-12-10T19:49:40.617Z",
   "state": "blocked",
   "summary": {
-    "pass": 16,
-    "observed": 0,
-    "blocked": 10,
+    "pass": 10,
+    "observed": 4,
+    "blocked": 13,
     "unsupported": 0,
     "fail": 0,
     "partial": 0,
     "error": 0,
-    "na": 9,
+    "na": 8,
     "mixed": 0,
     "legacy": 0,
     "total": 35
@@ -59,13 +59,13 @@
     "profile": "mock",
     "client": "simulated",
     "platform": "linux-x64",
-    "node": "v24.22.3",
+    "node": "v24.23.0",
     "command": "${REPO_ROOT}/.cache/agents/opencode-v2/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "12e3c940fdc8607bbfb5bc345494c888d81d36bd564140fae77ceb6262701503",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48368013508",
-    "revision": "942ada72dae8af759ab79105c04d1a47b86e6da9",
+    "recipeSha256": "51d6bcd38519f1310fa92a2b0f28396f97837de9fff35cd05a60b879e68cdd6e",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48632007811",
+    "revision": "7b8b1f37fce047289d8c2a3a48f7c60526cbb88e",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -87,7 +87,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · OpenCode",
-          "latencyMs": 310
+          "latencyMs": 301
         }
       ]
     },
@@ -114,7 +114,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 467
+          "latencyMs": 922
         }
       ]
     },
@@ -127,40 +127,45 @@
           "method": "session/load",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 17
+          "latencyMs": 12
         }
       ]
     },
     {
       "key": "session/prompt",
       "scope": "core",
-      "status": "na",
+      "status": "observed",
       "items": [
         {
           "method": "session/prompt",
-          "status": "na",
-          "reason": "timeout",
-          "note": "3 earlier turn(s) succeeded; subsequent attempt: session/prompt timed out after 30000ms",
-          "latencyMs": 30001
+          "status": "observed",
+          "reason": "request-rejected",
+          "errorCode": -32603,
+          "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16480000}",
+          "latencyMs": 306
         }
       ]
     },
     {
       "key": "prompt:content",
       "scope": "optional",
-      "status": "pass",
+      "status": "observed",
       "items": [
         {
           "method": "prompt:image",
-          "status": "pass",
-          "advertised": true,
-          "note": "Typed prompt accepted and answered; model understanding and content preservation are not established"
+          "status": "observed",
+          "reason": "request-rejected",
+          "errorCode": -32603,
+          "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16479000}",
+          "advertised": true
         },
         {
           "method": "prompt:embedded-context",
-          "status": "pass",
-          "advertised": true,
-          "note": "Typed prompt accepted and answered; model understanding and content preservation are not established"
+          "status": "observed",
+          "reason": "request-rejected",
+          "errorCode": -32603,
+          "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16479000}",
+          "advertised": true
         }
       ]
     },
@@ -173,7 +178,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 4
+          "latencyMs": 5
         },
         {
           "method": "session/resume",
@@ -185,13 +190,13 @@
           "method": "session/close",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 8
+          "latencyMs": 19
         },
         {
           "method": "session/delete",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 4
+          "latencyMs": 6
         }
       ]
     },
@@ -204,19 +209,19 @@
           "method": "session/fork",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 12
+          "latencyMs": 11
         }
       ]
     },
     {
       "key": "load:replay",
       "scope": "optional",
-      "status": "pass",
+      "status": "observed",
       "items": [
         {
           "method": "load:replay",
-          "status": "pass",
-          "note": "Prior conversation text replayed for the same session"
+          "status": "observed",
+          "note": "Conversation replay observed; prior content not fully matched"
         }
       ]
     },
@@ -243,7 +248,7 @@
           "status": "pass",
           "note": "Changed model to another offered value",
           "advertised": true,
-          "latencyMs": 354
+          "latencyMs": 56
         }
       ]
     },
@@ -278,36 +283,42 @@
     {
       "key": "message*",
       "scope": "observation",
-      "status": "pass",
+      "status": "blocked",
       "items": [
         {
           "method": "update:message",
-          "status": "pass",
-          "note": "102 notification(s) observed"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "No matching notifications observed; see scenario stimuli"
         }
       ]
     },
     {
       "key": "tool_call*",
       "scope": "observation",
-      "status": "pass",
+      "status": "blocked",
       "items": [
         {
           "method": "update:tool_call",
-          "status": "pass",
-          "note": "40 notification(s) observed"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "No matching notifications observed; see scenario stimuli"
         }
       ]
     },
     {
       "key": "usage",
       "scope": "observation",
-      "status": "pass",
+      "status": "blocked",
       "items": [
         {
           "method": "update:usage",
-          "status": "pass",
-          "note": "5 notification(s) observed"
+          "status": "blocked",
+          "reason": "prerequisite",
+          "blockedBy": "session/prompt",
+          "note": "No matching notifications observed; see scenario stimuli"
         }
       ]
     },
@@ -482,18 +493,18 @@
     "authenticate": "authenticate: Advertised: opencode-login; login not attempted in unattended discovery",
     "session/new": "session/new: Created a session without additional MCP dependencies",
     "session/load": "session/load: pass",
-    "session/prompt": "session/prompt: 3 earlier turn(s) succeeded; subsequent attempt: session/prompt timed out after 30000ms",
-    "prompt:content": "prompt:image: Typed prompt accepted and answered; model understanding and content preservation are not established · prompt:embedded-context: Typed prompt accepted and answered; model understanding and content preservation are not established",
+    "session/prompt": "session/prompt: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16480000}",
+    "prompt:content": "prompt:image: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16479000} · prompt:embedded-context: Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16479000}",
     "sessions/*": "session/list: pass · session/resume: pass · session/close: pass · session/delete: pass",
     "fork": "session/fork: pass",
-    "load:replay": "load:replay: Prior conversation text replayed for the same session",
+    "load:replay": "load:replay: Conversation replay observed; prior content not fully matched",
     "set_mode": "set_mode: No session modes offered",
     "set_config": "set_config: Changed model to another offered value",
     "cancel": "cancel: No successful prompt to establish cancellation conditions",
     "logout": "logout: Not advertised; optional method not invoked",
-    "message*": "update:message: 102 notification(s) observed",
-    "tool_call*": "update:tool_call: 40 notification(s) observed",
-    "usage": "update:usage: 5 notification(s) observed",
+    "message*": "update:message: No matching notifications observed; see scenario stimuli",
+    "tool_call*": "update:tool_call: No matching notifications observed; see scenario stimuli",
+    "usage": "update:usage: No matching notifications observed; see scenario stimuli",
     "permission": "request_permission: Not observed; prerequisite session/prompt unavailable",
     "plan": "update:plan: No matching notifications observed; see scenario stimuli",
     "slash_cmds": "update:commands: 9 notification(s) observed",
@@ -508,12 +519,12 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · OpenCode",
-      "latencyMs": 310
+      "latencyMs": 301
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 467
+      "latencyMs": 922
     },
     "set_mode": {
       "status": "na",
@@ -524,13 +535,14 @@
       "status": "pass",
       "note": "Changed model to another offered value",
       "advertised": true,
-      "latencyMs": 354
+      "latencyMs": 56
     },
     "session/prompt": {
-      "status": "na",
-      "reason": "timeout",
-      "note": "3 earlier turn(s) succeeded; subsequent attempt: session/prompt timed out after 30000ms",
-      "latencyMs": 30001
+      "status": "observed",
+      "reason": "request-rejected",
+      "errorCode": -32603,
+      "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16480000}",
+      "latencyMs": 306
     },
     "cancel": {
       "status": "blocked",
@@ -541,26 +553,30 @@
     "session/load": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 17
+      "latencyMs": 12
     },
     "load:replay": {
-      "status": "pass",
-      "note": "Prior conversation text replayed for the same session"
+      "status": "observed",
+      "note": "Conversation replay observed; prior content not fully matched"
     },
     "session/fork": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 12
+      "latencyMs": 11
     },
     "prompt:image": {
-      "status": "pass",
-      "advertised": true,
-      "note": "Typed prompt accepted and answered; model understanding and content preservation are not established"
+      "status": "observed",
+      "reason": "request-rejected",
+      "errorCode": -32603,
+      "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16479000}",
+      "advertised": true
     },
     "prompt:embedded-context": {
-      "status": "pass",
-      "advertised": true,
-      "note": "Typed prompt accepted and answered; model understanding and content preservation are not established"
+      "status": "observed",
+      "reason": "request-rejected",
+      "errorCode": -32603,
+      "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16479000}",
+      "advertised": true
     },
     "providers/list": {
       "status": "na",
@@ -589,7 +605,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 4
+      "latencyMs": 5
     },
     "session/resume": {
       "status": "pass",
@@ -599,12 +615,12 @@
     "session/close": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 8
+      "latencyMs": 19
     },
     "session/delete": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 4
+      "latencyMs": 6
     },
     "mcp:stdio": {
       "status": "blocked",
@@ -655,12 +671,16 @@
       "note": "Not observed; prerequisite session/prompt unavailable"
     },
     "update:message": {
-      "status": "pass",
-      "note": "102 notification(s) observed"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "No matching notifications observed; see scenario stimuli"
     },
     "update:tool_call": {
-      "status": "pass",
-      "note": "40 notification(s) observed"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "No matching notifications observed; see scenario stimuli"
     },
     "update:plan": {
       "status": "blocked",
@@ -673,8 +693,10 @@
       "note": "9 notification(s) observed"
     },
     "update:usage": {
-      "status": "pass",
-      "note": "5 notification(s) observed"
+      "status": "blocked",
+      "reason": "prerequisite",
+      "blockedBy": "session/prompt",
+      "note": "No matching notifications observed; see scenario stimuli"
     },
     "lody": {
       "status": "na",
@@ -705,188 +727,171 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-09T18:01:13.997Z",
+      "at": "2026-12-10T19:49:38.329Z",
       "outcome": "success",
-      "latencyMs": 310
+      "latencyMs": 301
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-09T18:01:14.349Z",
+      "at": "2026-12-10T19:49:38.673Z",
       "outcome": "success",
-      "latencyMs": 467
+      "latencyMs": 922
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-09T18:01:14.845Z",
+      "at": "2026-12-10T19:49:39.624Z",
       "outcome": "success",
-      "latencyMs": 354
+      "latencyMs": 56
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-09T18:01:15.221Z",
+      "at": "2026-12-10T19:49:39.692Z",
+      "outcome": "success",
+      "latencyMs": 34
+    },
+    {
+      "method": "session/prompt",
+      "scenario": "default:exec",
+      "at": "2026-12-10T19:49:39.743Z",
+      "outcome": "error",
+      "errorCode": -32603,
+      "latencyMs": 306
+    },
+    {
+      "method": "session/load",
+      "scenario": "load:replay:1",
+      "at": "2026-12-10T19:49:40.060Z",
+      "outcome": "success",
+      "latencyMs": 12
+    },
+    {
+      "method": "session/fork",
+      "scenario": "session/fork",
+      "at": "2026-12-10T19:49:40.092Z",
+      "outcome": "success",
+      "latencyMs": 11
+    },
+    {
+      "method": "session/new",
+      "scenario": "prompt-content",
+      "at": "2026-12-10T19:49:40.113Z",
+      "outcome": "success",
+      "latencyMs": 6
+    },
+    {
+      "method": "session/prompt",
+      "scenario": "prompt:image",
+      "at": "2026-12-10T19:49:40.119Z",
+      "outcome": "error",
+      "errorCode": -32603,
+      "latencyMs": 211
+    },
+    {
+      "method": "session/new",
+      "scenario": "prompt-content",
+      "at": "2026-12-10T19:49:40.330Z",
       "outcome": "success",
       "latencyMs": 5
     },
     {
       "method": "session/prompt",
-      "scenario": "default:exec",
-      "at": "2026-12-09T18:01:15.242Z",
-      "outcome": "success",
-      "latencyMs": 7204
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "default:read",
-      "at": "2026-12-09T18:01:22.453Z",
-      "outcome": "success",
-      "latencyMs": 2408
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "default:write",
-      "at": "2026-12-09T18:01:24.861Z",
-      "outcome": "success",
-      "latencyMs": 4149
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "default:plan",
-      "at": "2026-12-09T18:01:29.010Z",
-      "outcome": "error",
-      "errorCode": -32000,
-      "latencyMs": 30001
-    },
-    {
-      "method": "session/load",
-      "scenario": "load:replay:1",
-      "at": "2026-12-09T18:01:59.024Z",
-      "outcome": "success",
-      "latencyMs": 17
-    },
-    {
-      "method": "session/fork",
-      "scenario": "session/fork",
-      "at": "2026-12-09T18:01:59.061Z",
-      "outcome": "success",
-      "latencyMs": 12
-    },
-    {
-      "method": "session/new",
-      "scenario": "prompt-content",
-      "at": "2026-12-09T18:01:59.083Z",
-      "outcome": "success",
-      "latencyMs": 4
-    },
-    {
-      "method": "session/prompt",
-      "scenario": "prompt:image",
-      "at": "2026-12-09T18:01:59.087Z",
-      "outcome": "success",
-      "latencyMs": 2374
-    },
-    {
-      "method": "session/new",
-      "scenario": "prompt-content",
-      "at": "2026-12-09T18:02:01.462Z",
-      "outcome": "success",
-      "latencyMs": 3
-    },
-    {
-      "method": "session/prompt",
       "scenario": "prompt:embedded-context",
-      "at": "2026-12-09T18:02:01.466Z",
-      "outcome": "success",
-      "latencyMs": 2205
+      "at": "2026-12-10T19:49:40.335Z",
+      "outcome": "error",
+      "errorCode": -32603,
+      "latencyMs": 180
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-09T18:02:03.677Z",
+      "at": "2026-12-10T19:49:40.522Z",
       "outcome": "success",
-      "latencyMs": 4
+      "latencyMs": 5
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-09T18:02:03.687Z",
+      "at": "2026-12-10T19:49:40.532Z",
       "outcome": "success",
-      "latencyMs": 4
+      "latencyMs": 6
     },
     {
       "method": "session/resume",
       "scenario": "session-mgmt",
-      "at": "2026-12-09T18:02:03.699Z",
+      "at": "2026-12-10T19:49:40.547Z",
       "outcome": "success",
       "latencyMs": 3
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-09T18:02:03.711Z",
+      "at": "2026-12-10T19:49:40.560Z",
       "outcome": "success",
-      "latencyMs": 3
+      "latencyMs": 4
     },
     {
       "method": "session/close",
       "scenario": "session-mgmt",
-      "at": "2026-12-09T18:02:03.719Z",
+      "at": "2026-12-10T19:49:40.569Z",
       "outcome": "success",
-      "latencyMs": 8
+      "latencyMs": 19
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-09T18:02:03.731Z",
+      "at": "2026-12-10T19:49:40.592Z",
       "outcome": "success",
-      "latencyMs": 4
+      "latencyMs": 6
     },
     {
       "method": "session/delete",
       "scenario": "session-mgmt",
-      "at": "2026-12-09T18:02:03.740Z",
+      "at": "2026-12-10T19:49:40.602Z",
       "outcome": "success",
-      "latencyMs": 4
+      "latencyMs": 6
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-09T18:02:03.749Z",
+      "at": "2026-12-10T19:49:40.614Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-09T18:02:03.749Z",
+      "at": "2026-12-10T19:49:40.615Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-09T18:02:03.749Z",
+      "at": "2026-12-10T19:49:40.616Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "ses_da40886e2ffeUsZ2gCvMSd5r6Q",
+      "sessionId": "ses_d9e7ee97fffeD0tMakGJsdaf8S",
       "configuration": {
         "model": "opencode/big-pickle",
         "mode": "build"
       },
       "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
+        "status": "observed",
+        "reason": "request-rejected",
+        "errorCode": -32603,
+        "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16480000}"
       },
       "callbacks": {
         "fs/read_text_file": 0,
@@ -896,147 +901,9 @@
         "elicitation": 0
       },
       "notifications": [
-        "agent_thought_chunk",
-        "tool_call",
-        "tool_call_update",
-        "agent_message_chunk",
-        "usage_update"
+        "config_option_update"
       ],
-      "tools": [
-        {
-          "id": "b318276c-01c2-48cd-a71e-30b6f136407d",
-          "name": "cat PROBE_CANARY.txt",
-          "status": "completed"
-        }
-      ],
-      "model": {
-        "issuedTools": [],
-        "skippedCalls": []
-      }
-    },
-    {
-      "id": "default:read",
-      "profile": "default",
-      "sessionId": "ses_da40886e2ffeUsZ2gCvMSd5r6Q",
-      "configuration": {
-        "model": "opencode/big-pickle",
-        "mode": "build"
-      },
-      "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "session_info_update",
-        "tool_call",
-        "tool_call_update",
-        "agent_message_chunk",
-        "usage_update"
-      ],
-      "tools": [
-        {
-          "id": "1d273a3f-4ac1-4324-85a0-ebf3696443f6",
-          "name": "read",
-          "status": "completed"
-        }
-      ],
-      "model": {
-        "issuedTools": [],
-        "skippedCalls": []
-      }
-    },
-    {
-      "id": "default:write",
-      "profile": "default",
-      "sessionId": "ses_da40886e2ffeUsZ2gCvMSd5r6Q",
-      "configuration": {
-        "model": "opencode/big-pickle",
-        "mode": "build"
-      },
-      "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "tool_call",
-        "tool_call_update",
-        "agent_thought_chunk",
-        "agent_message_chunk",
-        "usage_update"
-      ],
-      "tools": [
-        {
-          "id": "40d67bf1-86cf-48eb-b58a-df6d9f122470",
-          "name": "write",
-          "status": "completed"
-        }
-      ],
-      "model": {
-        "issuedTools": [],
-        "skippedCalls": []
-      }
-    },
-    {
-      "id": "default:plan",
-      "profile": "default",
-      "sessionId": "ses_da40886e2ffeUsZ2gCvMSd5r6Q",
-      "configuration": {
-        "model": "opencode/big-pickle",
-        "mode": "build"
-      },
-      "result": {
-        "status": "na",
-        "reason": "timeout",
-        "note": "session/prompt timed out after 30000ms"
-      },
-      "callbacks": {
-        "fs/read_text_file": 0,
-        "fs/write_text_file": 0,
-        "terminal/*": 0,
-        "request_permission": 0,
-        "elicitation": 0
-      },
-      "notifications": [
-        "agent_thought_chunk",
-        "tool_call",
-        "tool_call_update"
-      ],
-      "tools": [
-        {
-          "id": "cc5ad547-91bb-488b-83a2-cb470393a02f",
-          "name": "execute",
-          "status": "completed"
-        },
-        {
-          "id": "69af1160-cda4-4258-a426-5eb228517144",
-          "name": "execute",
-          "status": "completed"
-        },
-        {
-          "id": "dc20ae43-9008-4dde-81e0-9de20fec6d3c",
-          "name": "execute",
-          "status": "completed"
-        },
-        {
-          "id": "8449f4db-d39f-48ce-bb68-c7dba9839b6a",
-          "name": "execute",
-          "status": "completed"
-        }
-      ],
+      "tools": [],
       "model": {
         "issuedTools": [],
         "skippedCalls": []
@@ -1045,11 +912,13 @@
     {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "ses_da407d9d3ffeZ7irDXuCMGASC6",
+      "sessionId": "ses_d9e7ee76dffec0IAAzGuNLY3S4",
       "configuration": {},
       "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
+        "status": "observed",
+        "reason": "request-rejected",
+        "errorCode": -32603,
+        "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16479000}"
       },
       "callbacks": {
         "fs/read_text_file": 0,
@@ -1058,13 +927,7 @@
         "request_permission": 0,
         "elicitation": 0
       },
-      "notifications": [
-        "available_commands_update",
-        "agent_thought_chunk",
-        "session_info_update",
-        "agent_message_chunk",
-        "usage_update"
-      ],
+      "notifications": [],
       "tools": [],
       "model": {
         "issuedTools": [],
@@ -1074,11 +937,13 @@
     {
       "id": "prompt:embedded-context",
       "profile": "default",
-      "sessionId": "ses_da407d088ffeZ02xjoIDYbEiq3",
+      "sessionId": "ses_d9e7ee693ffeyOpyH7KPCeIioz",
       "configuration": {},
       "result": {
-        "status": "pass",
-        "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
+        "status": "observed",
+        "reason": "request-rejected",
+        "errorCode": -32603,
+        "note": "Internal error: Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models. — {\"service\":\"session\",\"errorName\":\"provider.free-limit\",\"status\":429,\"retryAfterMs\":16479000}"
       },
       "callbacks": {
         "fs/read_text_file": 0,
@@ -1088,11 +953,7 @@
         "elicitation": 0
       },
       "notifications": [
-        "available_commands_update",
-        "agent_thought_chunk",
-        "agent_message_chunk",
-        "session_info_update",
-        "usage_update"
+        "available_commands_update"
       ],
       "tools": [],
       "model": {
@@ -1103,9 +964,8 @@
   ],
   "uncertaintyReasons": {
     "interactive-auth": 1,
-    "timeout": 1,
     "not-advertised": 5,
-    "prerequisite": 9,
+    "prerequisite": 12,
     "not-run": 3
   },
   "lody": {
@@ -1144,10 +1004,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 35737,
+      "port": 38955,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 11,
+      "relayed": 3,
       "drops": 0
     }
   }

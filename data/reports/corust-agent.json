@@ -28,7 +28,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-09T17:58:54.490Z",
+  "probedAt": "2026-12-10T19:47:20.606Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -50,13 +50,13 @@
     "profile": "mock",
     "client": "simulated",
     "platform": "linux-x64",
-    "node": "v24.22.3",
+    "node": "v24.23.0",
     "command": "${REPO_ROOT}/.cache/agents/corust-agent/agent",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "4d659ab2d9547c187275d139fff2b91500db6b2995a5be9d946e7d64aeafef51",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48368013508",
-    "revision": "942ada72dae8af759ab79105c04d1a47b86e6da9",
+    "recipeSha256": "ec698f827756e53a7de57458bf685b09b5289b8861bc44b0b9b0dcfbddfc8c0f",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48632007811",
+    "revision": "7b8b1f37fce047289d8c2a3a48f7c60526cbb88e",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -739,14 +739,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-09T17:58:54.441Z",
+      "at": "2026-12-10T19:47:20.552Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-09T17:58:54.481Z",
+      "at": "2026-12-10T19:47:20.600Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 1
@@ -754,9 +754,9 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-09T17:58:54.484Z",
+      "at": "2026-12-10T19:47:20.604Z",
       "outcome": "success",
-      "latencyMs": 5
+      "latencyMs": 0
     }
   ],
   "scenarios": [],
@@ -787,7 +787,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 43835,
+      "port": 35179,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,

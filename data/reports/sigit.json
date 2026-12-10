@@ -32,7 +32,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-09T18:02:48.543Z",
+  "probedAt": "2026-12-10T19:51:11.237Z",
   "state": "blocked",
   "summary": {
     "pass": 4,
@@ -58,9 +58,9 @@
     "command": "npx -y @smbcloud/sigit@1.5.10 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "b1f1f9a2628b5ced0b6769563d030fb5d014dda908ac191e8f2997d802a9fdda",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48368013508",
-    "revision": "942ada72dae8af759ab79105c04d1a47b86e6da9",
+    "recipeSha256": "e0218ca6ca7c5b3dd329b2752dee4234d527d6c217342c048dc599915d4294b1",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48632007811",
+    "revision": "7b8b1f37fce047289d8c2a3a48f7c60526cbb88e",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -82,7 +82,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · sigit",
-          "latencyMs": 3535
+          "latencyMs": 3329
         }
       ]
     },
@@ -109,7 +109,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 69
+          "latencyMs": 88
         }
       ]
     },
@@ -252,7 +252,7 @@
           "errorCode": -32603,
           "note": "model loader thread crashed",
           "advertised": true,
-          "latencyMs": 55
+          "latencyMs": 65
         }
       ]
     },
@@ -306,7 +306,7 @@
         {
           "method": "update:tool_call",
           "status": "pass",
-          "note": "15 notification(s) observed"
+          "note": "31 notification(s) observed"
         }
       ]
     },
@@ -505,7 +505,7 @@
     "cancel": "cancel: No successful prompt to establish cancellation conditions",
     "logout": "logout: Not advertised; optional method not invoked",
     "message*": "update:message: No matching notifications observed; see scenario stimuli",
-    "tool_call*": "update:tool_call: 15 notification(s) observed",
+    "tool_call*": "update:tool_call: 31 notification(s) observed",
     "usage": "update:usage: No matching notifications observed; see scenario stimuli",
     "permission": "request_permission: Not observed; prerequisite session/prompt unavailable",
     "plan": "update:plan: No matching notifications observed; see scenario stimuli",
@@ -521,12 +521,12 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · sigit",
-      "latencyMs": 3535
+      "latencyMs": 3329
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 69
+      "latencyMs": 88
     },
     "set_mode": {
       "status": "na",
@@ -539,7 +539,7 @@
       "errorCode": -32603,
       "note": "model loader thread crashed",
       "advertised": true,
-      "latencyMs": 55
+      "latencyMs": 65
     },
     "session/prompt": {
       "status": "na",
@@ -689,7 +689,7 @@
     },
     "update:tool_call": {
       "status": "pass",
-      "note": "15 notification(s) observed"
+      "note": "31 notification(s) observed"
     },
     "update:plan": {
       "status": "blocked",
@@ -736,29 +736,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-09T18:01:44.760Z",
+      "at": "2026-12-10T19:50:07.588Z",
       "outcome": "success",
-      "latencyMs": 3535
+      "latencyMs": 3329
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-09T18:01:48.336Z",
+      "at": "2026-12-10T19:50:10.972Z",
       "outcome": "success",
-      "latencyMs": 69
+      "latencyMs": 88
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-09T18:01:48.425Z",
+      "at": "2026-12-10T19:50:11.089Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 55
+      "latencyMs": 65
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-09T18:01:48.500Z",
+      "at": "2026-12-10T19:50:11.176Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 30003
@@ -766,7 +766,7 @@
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-09T18:02:18.521Z",
+      "at": "2026-12-10T19:50:41.202Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 15001
@@ -774,7 +774,7 @@
     {
       "method": "session/fork",
       "scenario": "session/fork",
-      "at": "2026-12-09T18:02:33.536Z",
+      "at": "2026-12-10T19:50:56.231Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 15000
@@ -782,15 +782,15 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-09T18:02:48.539Z",
+      "at": "2026-12-10T19:51:11.234Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 2
+      "latencyMs": 1
     },
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-09T18:02:48.541Z",
+      "at": "2026-12-10T19:51:11.235Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -798,7 +798,7 @@
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-09T18:02:48.542Z",
+      "at": "2026-12-10T19:51:11.236Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -808,7 +808,7 @@
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "dd7d4764-b678-43a7-931d-04ab2379ae20",
+      "sessionId": "085bad2c-bf0c-4177-93a2-68d104e36729",
       "configuration": {
         "sigit-model": "bartowski/Qwen2.5-3B-Instruct-GGUF",
         "sigit-local-inference": "local-inference-on",
@@ -832,7 +832,7 @@
       ],
       "tools": [
         {
-          "id": "startup-load-9dc05884-a646-4b19-9efc-45b345e4f7c8",
+          "id": "startup-load-b17cc44b-5ebb-425a-8fdd-2093772dfa1e",
           "name": "✓ Qwen 2.5 3B downloaded and loaded",
           "status": "completed"
         }
@@ -885,7 +885,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 40499,
+      "port": 36551,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 10,
