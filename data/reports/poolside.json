@@ -39,7 +39,7 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-10T19:49:49.928Z",
+  "probedAt": "2026-12-11T21:01:55.835Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -65,9 +65,9 @@
     "command": "${REPO_ROOT}/.cache/agents/poolside/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "6b9d71f18ee6f2ab1dd0d23b4e6451e65a6c02013e8d6ffced93a0443ccc0898",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48632007811",
-    "revision": "7b8b1f37fce047289d8c2a3a48f7c60526cbb88e",
+    "recipeSha256": "33e618552e64efe0d1e7b7a3a9724c68ab079d110a670d060a470c6f3adf70fd",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48874316946",
+    "revision": "d8cc0a37fabcc028aa17753b6ed666c331cecd7a",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -117,7 +117,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required — {\"message\":\"Run `pool login` in a terminal to authenticate to Poolside.\"}",
-          "latencyMs": 1
+          "latencyMs": 0
         }
       ]
     },
@@ -179,7 +179,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 2
+          "latencyMs": 0
         },
         {
           "method": "session/resume",
@@ -537,7 +537,7 @@
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required — {\"message\":\"Run `pool login` in a terminal to authenticate to Poolside.\"}",
-      "latencyMs": 1
+      "latencyMs": 0
     },
     "set_mode": {
       "status": "blocked",
@@ -614,7 +614,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 2
+      "latencyMs": 0
     },
     "session/resume": {
       "status": "na",
@@ -747,32 +747,32 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-10T19:49:49.856Z",
+      "at": "2026-12-11T21:01:55.789Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-10T19:49:49.903Z",
+      "at": "2026-12-11T21:01:55.823Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 1
+      "latencyMs": 0
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-10T19:49:49.916Z",
+      "at": "2026-12-11T21:01:55.828Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 0
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-10T19:49:49.927Z",
+      "at": "2026-12-11T21:01:55.834Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -813,7 +813,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 35739,
+      "port": 34571,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,

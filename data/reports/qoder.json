@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "qoder",
   "agentName": "qoder-cli",
-  "agentVersion": "1.1.109",
+  "agentVersion": "1.1.111",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -39,7 +39,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-10T19:50:03.225Z",
+  "probedAt": "2026-12-11T21:02:08.270Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -61,13 +61,13 @@
     "profile": "mock",
     "client": "simulated",
     "platform": "linux-x64",
-    "node": "v24.23.0",
-    "command": "npx -y @qoder-ai/qodercli@1.1.109 --acp",
+    "node": "v24.22.3",
+    "command": "npx -y @qoder-ai/qodercli@1.1.111 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "c7032f0675ae6209b9bea5cd4e88931931997876c1dec7f55fcdc0e31a580844",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48632007811",
-    "revision": "7b8b1f37fce047289d8c2a3a48f7c60526cbb88e",
+    "recipeSha256": "16144b5997cdb829f776d0b5737da9772dcac8c0c586a037eeeee8532bed86d2",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48874316946",
+    "revision": "d8cc0a37fabcc028aa17753b6ed666c331cecd7a",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -89,7 +89,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · qoder-cli",
-          "latencyMs": 4239
+          "latencyMs": 5506
         }
       ]
     },
@@ -118,7 +118,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-          "latencyMs": 332
+          "latencyMs": 316
         }
       ]
     },
@@ -183,7 +183,7 @@
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
           "advertised": true,
-          "latencyMs": 324
+          "latencyMs": 262
         },
         {
           "method": "session/resume",
@@ -534,14 +534,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · qoder-cli",
-      "latencyMs": 4239
+      "latencyMs": 5506
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-      "latencyMs": 332
+      "latencyMs": 316
     },
     "set_mode": {
       "status": "blocked",
@@ -621,7 +621,7 @@
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
       "advertised": true,
-      "latencyMs": 324
+      "latencyMs": 262
     },
     "session/resume": {
       "status": "blocked",
@@ -755,33 +755,33 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-10T19:49:58.281Z",
+      "at": "2026-12-11T21:02:02.120Z",
       "outcome": "success",
-      "latencyMs": 4239
+      "latencyMs": 5506
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-10T19:50:02.559Z",
+      "at": "2026-12-11T21:02:07.679Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 332
+      "latencyMs": 316
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-10T19:50:02.898Z",
+      "at": "2026-12-11T21:02:08.005Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 324
+      "latencyMs": 262
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-10T19:50:03.223Z",
+      "at": "2026-12-11T21:02:08.269Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 0
     }
   ],
   "scenarios": [],
@@ -815,10 +815,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 46213,
+      "port": 42421,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 15,
+      "relayed": 13,
       "drops": 12
     }
   }

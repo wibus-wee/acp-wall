@@ -255,7 +255,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-10T19:48:38.501Z",
+  "probedAt": "2026-12-11T21:00:44.380Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -277,13 +277,13 @@
     "profile": "mock",
     "client": "simulated",
     "platform": "linux-x64",
-    "node": "v24.23.0",
+    "node": "v24.22.3",
     "command": "${REPO_ROOT}/.cache/agents/harn/agent serve acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "b17e7b9e19a6b991e9e911193fb447ac847a22d696b75452567607f82b9abd39",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48632007811",
-    "revision": "7b8b1f37fce047289d8c2a3a48f7c60526cbb88e",
+    "recipeSha256": "cc7274405a9dbf2c9611e809cf21043e606e686654184a84309d9c0954a694fe",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48874316946",
+    "revision": "d8cc0a37fabcc028aa17753b6ed666c331cecd7a",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -305,7 +305,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · harn",
-          "latencyMs": 15
+          "latencyMs": 29
         }
       ]
     },
@@ -747,7 +747,7 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · harn",
-      "latencyMs": 15
+      "latencyMs": 29
     },
     "session/new": {
       "status": "observed",
@@ -965,14 +965,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-10T19:48:38.430Z",
+      "at": "2026-12-11T21:00:44.287Z",
       "outcome": "success",
-      "latencyMs": 15
+      "latencyMs": 29
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-10T19:48:38.482Z",
+      "at": "2026-12-11T21:00:44.358Z",
       "outcome": "error",
       "errorCode": -32602,
       "latencyMs": 1
@@ -980,17 +980,17 @@
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-10T19:48:38.492Z",
+      "at": "2026-12-11T21:00:44.369Z",
       "outcome": "success",
       "latencyMs": 2
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-10T19:48:38.500Z",
+      "at": "2026-12-11T21:00:44.379Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 0
     }
   ],
   "scenarios": [],
@@ -1024,7 +1024,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 36001,
+      "port": 44335,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
