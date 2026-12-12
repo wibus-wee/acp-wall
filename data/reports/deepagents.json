@@ -53,7 +53,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-11T20:59:56.801Z",
+  "probedAt": "2026-12-12T19:45:22.644Z",
   "state": "blocked",
   "summary": {
     "pass": 5,
@@ -79,9 +79,9 @@
     "command": "npx -y deepagents-acp@0.1.7",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "bcf96a259f6276e179cad10cbb048ec1c1324c80ab93b27aae596019276619d0",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48874316946",
-    "revision": "d8cc0a37fabcc028aa17753b6ed666c331cecd7a",
+    "recipeSha256": "63ff49f72e72bef3dd973fef25e2ae70d297547ecd0e2c75287ed1c816c6d62d",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49017904719",
+    "revision": "24e18fa873b9e5b180b3612cb532b08a84e56bf4",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -103,7 +103,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · deepagents-acp",
-          "latencyMs": 588
+          "latencyMs": 790
         }
       ]
     },
@@ -130,7 +130,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 52
+          "latencyMs": 77
         }
       ]
     },
@@ -158,7 +158,7 @@
           "reason": "request-rejected",
           "errorCode": -32603,
           "note": "Internal error — Unable to import @langchain/anthropic. Please install with `npm install @langchain/anthropic` or `pnpm install @langchai…",
-          "latencyMs": 24
+          "latencyMs": 33
         }
       ]
     },
@@ -540,12 +540,12 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · deepagents-acp",
-      "latencyMs": 588
+      "latencyMs": 790
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 52
+      "latencyMs": 77
     },
     "set_mode": {
       "status": "pass",
@@ -563,7 +563,7 @@
       "reason": "request-rejected",
       "errorCode": -32603,
       "note": "Internal error — Unable to import @langchain/anthropic. Please install with `npm install @langchain/anthropic` or `pnpm install @langchai…",
-      "latencyMs": 24
+      "latencyMs": 33
     },
     "cancel": {
       "status": "blocked",
@@ -753,80 +753,80 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-11T20:59:56.009Z",
+      "at": "2026-12-12T19:45:21.578Z",
       "outcome": "success",
-      "latencyMs": 588
+      "latencyMs": 790
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-11T20:59:56.637Z",
+      "at": "2026-12-12T19:45:22.422Z",
       "outcome": "success",
-      "latencyMs": 52
+      "latencyMs": 77
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-11T20:59:56.706Z",
+      "at": "2026-12-12T19:45:22.519Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-11T20:59:56.714Z",
+      "at": "2026-12-12T19:45:22.528Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 1
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-11T20:59:56.731Z",
+      "at": "2026-12-12T19:45:22.552Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 24
+      "latencyMs": 33
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-11T20:59:56.766Z",
+      "at": "2026-12-12T19:45:22.600Z",
       "outcome": "success",
       "latencyMs": 3
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-11T20:59:56.780Z",
+      "at": "2026-12-12T19:45:22.617Z",
       "outcome": "success",
-      "latencyMs": 1
+      "latencyMs": 0
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:image",
-      "at": "2026-12-11T20:59:56.782Z",
+      "at": "2026-12-12T19:45:22.617Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 9
+      "latencyMs": 12
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-11T20:59:56.791Z",
+      "at": "2026-12-12T19:45:22.629Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:embedded-context",
-      "at": "2026-12-11T20:59:56.792Z",
+      "at": "2026-12-12T19:45:22.631Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 6
+      "latencyMs": 9
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-11T20:59:56.800Z",
+      "at": "2026-12-12T19:45:22.642Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -834,15 +834,15 @@
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-11T20:59:56.800Z",
+      "at": "2026-12-12T19:45:22.642Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-11T20:59:56.800Z",
+      "at": "2026-12-12T19:45:22.643Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -852,7 +852,7 @@
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "sess_c65a10944b884d92",
+      "sessionId": "sess_9561185e4b924208",
       "configuration": {},
       "result": {
         "status": "observed",
@@ -877,7 +877,7 @@
     {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "sess_5c7dd8badf6646cc",
+      "sessionId": "sess_726a3837e0c5438a",
       "configuration": {},
       "result": {
         "status": "observed",
@@ -902,7 +902,7 @@
     {
       "id": "prompt:embedded-context",
       "profile": "default",
-      "sessionId": "sess_3ef59d2762364678",
+      "sessionId": "sess_e6bb259a86554773",
       "configuration": {},
       "result": {
         "status": "observed",
@@ -965,10 +965,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 34165,
+      "port": 44855,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 2,
+      "relayed": 1,
       "drops": 0
     }
   }

@@ -18,7 +18,7 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-11T20:59:04.556Z",
+  "probedAt": "2026-12-12T19:44:26.485Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -44,9 +44,9 @@
     "command": "npx -y @augmentcode/auggie@0.37.0 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "174871074f0b7cb4b92650f3da5b6cbd61b937fd2cdde6376b16d917a6eba4c2",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/48874316946",
-    "revision": "d8cc0a37fabcc028aa17753b6ed666c331cecd7a",
+    "recipeSha256": "7d31426bf44a5cb81f7a76aa85d9a6b7f6d886cb18a3d67883ec1f1bb81b52a8",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49017904719",
+    "revision": "24e18fa873b9e5b180b3612cb532b08a84e56bf4",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -68,7 +68,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · auggie",
-          "latencyMs": 1351
+          "latencyMs": 1139
         }
       ]
     },
@@ -509,7 +509,7 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · auggie",
-      "latencyMs": 1351
+      "latencyMs": 1139
     },
     "session/new": {
       "status": "blocked",
@@ -726,14 +726,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-11T20:59:03.144Z",
+      "at": "2026-12-12T19:44:25.285Z",
       "outcome": "success",
-      "latencyMs": 1351
+      "latencyMs": 1139
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-11T20:59:04.534Z",
+      "at": "2026-12-12T19:44:26.463Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 2
@@ -741,17 +741,17 @@
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-11T20:59:04.546Z",
+      "at": "2026-12-12T19:44:26.474Z",
       "outcome": "success",
       "latencyMs": 2
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-11T20:59:04.555Z",
+      "at": "2026-12-12T19:44:26.483Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -782,7 +782,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 43799,
+      "port": 38593,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 1,
