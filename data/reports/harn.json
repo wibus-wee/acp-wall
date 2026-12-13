@@ -255,7 +255,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-12T19:46:11.337Z",
+  "probedAt": "2026-12-13T19:12:12.563Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -281,9 +281,9 @@
     "command": "${REPO_ROOT}/.cache/agents/harn/agent serve acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "c09d7f94131b56f52ad12681d0fc17bebc13348f101ce1e4e5ced774d16f6114",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49017904719",
-    "revision": "24e18fa873b9e5b180b3612cb532b08a84e56bf4",
+    "recipeSha256": "a6345aae01b5e0548cf4f845041be905b41fec91ec68f44afc74d24811a029cf",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49151416949",
+    "revision": "31270a2fec1a77326fd59cd88265bcd33c358888",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -305,7 +305,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · harn",
-          "latencyMs": 34
+          "latencyMs": 37
         }
       ]
     },
@@ -334,7 +334,7 @@
           "reason": "request-rejected",
           "errorCode": -32602,
           "note": "[environment_policy.missing] runnable session admission requires `environmentPolicy`: state `kind` as one of inherited, isolated, granted. Omission is refused rather than defaulted, so that what a session's children can read never depends o",
-          "latencyMs": 1
+          "latencyMs": 0
         }
       ]
     },
@@ -396,7 +396,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 3
+          "latencyMs": 2
         },
         {
           "method": "session/resume",
@@ -747,14 +747,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · harn",
-      "latencyMs": 34
+      "latencyMs": 37
     },
     "session/new": {
       "status": "observed",
       "reason": "request-rejected",
       "errorCode": -32602,
       "note": "[environment_policy.missing] runnable session admission requires `environmentPolicy`: state `kind` as one of inherited, isolated, granted. Omission is refused rather than defaulted, so that what a session's children can read never depends o",
-      "latencyMs": 1
+      "latencyMs": 0
     },
     "set_mode": {
       "status": "blocked",
@@ -831,7 +831,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 3
+      "latencyMs": 2
     },
     "session/resume": {
       "status": "blocked",
@@ -965,29 +965,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-12T19:46:11.232Z",
+      "at": "2026-12-13T19:12:12.479Z",
       "outcome": "success",
-      "latencyMs": 34
+      "latencyMs": 37
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-12T19:46:11.313Z",
+      "at": "2026-12-13T19:12:12.547Z",
       "outcome": "error",
       "errorCode": -32602,
-      "latencyMs": 1
+      "latencyMs": 0
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-12T19:46:11.325Z",
+      "at": "2026-12-13T19:12:12.555Z",
       "outcome": "success",
-      "latencyMs": 3
+      "latencyMs": 2
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-12T19:46:11.336Z",
+      "at": "2026-12-13T19:12:12.562Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -1024,7 +1024,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 42677,
+      "port": 37197,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
