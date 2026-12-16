@@ -39,7 +39,7 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-14T21:02:43.745Z",
+  "probedAt": "2026-12-16T00:30:06.423Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -65,9 +65,9 @@
     "command": "${REPO_ROOT}/.cache/agents/poolside/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "c473ab9797f47fb4eb597db0f87d7afc17a4715cab1c32209ebb1409b043d0c1",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49391325203",
-    "revision": "b8b8d718a6ff04d5e53ac2bea8d19e02017cc9fb",
+    "recipeSha256": "63b5503f63be38b3e57c735cbcc510dc0a961cb1c2d7223bf814bff1db106edc",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49683407471",
+    "revision": "df38425cac45ec96f239f574bfa3117595975e1f",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -747,14 +747,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-14T21:02:43.665Z",
+      "at": "2026-12-16T00:30:06.347Z",
       "outcome": "success",
       "latencyMs": 2
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-14T21:02:43.718Z",
+      "at": "2026-12-16T00:30:06.399Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 1
@@ -762,14 +762,14 @@
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-14T21:02:43.732Z",
+      "at": "2026-12-16T00:30:06.411Z",
       "outcome": "success",
       "latencyMs": 2
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-14T21:02:43.743Z",
+      "at": "2026-12-16T00:30:06.422Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -813,7 +813,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 33781,
+      "port": 39189,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
