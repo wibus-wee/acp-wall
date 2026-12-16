@@ -2,7 +2,7 @@
   "name": "grok-build",
   "display": "Grok Build",
   "vendor": "xAI",
-  "version": "1.0.113",
+  "version": "1.0.114",
   "description": "xAI's coding agent and CLI",
   "repo": null,
   "website": "https://x.ai/cli",
@@ -23,7 +23,7 @@
   },
   "dist": {
     "type": "npx",
-    "package": "@xai-official/grok@1.0.113",
+    "package": "@xai-official/grok@1.0.114",
     "args": [
       "agent",
       "stdio"

@@ -2,14 +2,14 @@
   "name": "qwen-code",
   "display": "Qwen Code",
   "vendor": "Alibaba Qwen Team",
-  "version": "0.30.0",
+  "version": "0.30.3",
   "description": "Alibaba's Qwen coding assistant",
   "repo": "QwenLM/qwen-code",
   "website": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
   "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qwen-code.svg",
   "license": "Apache-2.0",
   "install": "node tools/install-dist.mjs registry/agents/qwen-code.json",
-  "run": "npx -y @qwen-code/qwen-code@0.30.0 --acp --experimental-skills",
+  "run": "npx -y @qwen-code/qwen-code@0.30.3 --acp --experimental-skills",
   "setup": [],
   "probeProfiles": [],
   "env": {
@@ -31,7 +31,7 @@
   },
   "dist": {
     "type": "npx",
-    "package": "@qwen-code/qwen-code@0.30.0",
+    "package": "@qwen-code/qwen-code@0.30.3",
     "args": [
       "--acp",
       "--experimental-skills"

@@ -2,14 +2,14 @@
   "name": "qoder",
   "display": "Qoder CLI",
   "vendor": "Qoder AI",
-  "version": "1.1.112",
+  "version": "1.1.114",
   "description": "AI coding assistant with agentic capabilities",
   "repo": null,
   "website": "https://qoder.com",
   "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/qoder.svg",
   "license": "proprietary",
   "install": "node tools/install-dist.mjs registry/agents/qoder.json",
-  "run": "npx -y @qoder-ai/qodercli@1.1.112 --acp",
+  "run": "npx -y @qoder-ai/qodercli@1.1.114 --acp",
   "setup": [],
   "probeProfiles": [],
   "env": {
@@ -35,7 +35,7 @@
   },
   "dist": {
     "type": "npx",
-    "package": "@qoder-ai/qodercli@1.1.112",
+    "package": "@qoder-ai/qodercli@1.1.114",
     "args": [
       "--acp"
     ]

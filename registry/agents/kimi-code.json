@@ -2,21 +2,21 @@
   "name": "kimi-code",
   "display": "Kimi Code",
   "vendor": "Moonshot AI",
-  "version": "2.10.0",
+  "version": "2.10.1",
   "description": "Moonshot AI's next-gen coding agent",
   "repo": "MoonshotAI/kimi-code",
   "website": "https://moonshotai.github.io/kimi-code/",
   "icon": "https://cdn.agentclientprotocol.com/registry/v1/latest/kimi-code.svg",
   "license": "MIT",
   "install": "node tools/install-dist.mjs registry/agents/kimi-code.json",
-  "run": "npx -y @moonshot-ai/kimi-code@2.10.0 acp",
+  "run": "npx -y @moonshot-ai/kimi-code@2.10.1 acp",
   "setup": [],
   "probeProfiles": [],
   "env": {},
   "sessionFiles": null,
   "dist": {
     "type": "npx",
-    "package": "@moonshot-ai/kimi-code@2.10.0",
+    "package": "@moonshot-ai/kimi-code@2.10.1",
     "args": [
       "acp"
     ]

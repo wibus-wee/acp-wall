@@ -2,7 +2,7 @@
   "name": "codex-acp",
   "display": "Codex",
   "vendor": "OpenAI, JetBrains s.r.o, Zed Industries",
-  "version": "2.16.0",
+  "version": "2.16.1",
   "description": "ACP adapter for OpenAI's coding assistant",
   "repo": "agentclientprotocol/codex-acp",
   "website": null,
@@ -25,7 +25,7 @@
   },
   "dist": {
     "type": "npx",
-    "package": "@agentclientprotocol/codex-acp@2.16.0",
+    "package": "@agentclientprotocol/codex-acp@2.16.1",
     "args": []
   },
   "disabled": false,
