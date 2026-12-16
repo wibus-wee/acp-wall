@@ -43,7 +43,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-16T00:29:46.677Z",
+  "probedAt": "2026-12-16T15:30:19.702Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -70,8 +70,8 @@
     "discovery": false,
     "authenticationAttempted": false,
     "recipeSha256": "eb5f2adb4929f58a7e3c3deb5da17d6ff1c41be81d8b5b432df86f3f60f8192e",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49683407471",
-    "revision": "df38425cac45ec96f239f574bfa3117595975e1f",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49832600497",
+    "revision": "513b08db79f5d414e1731ab8f485fccac893c8bb",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -93,7 +93,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · kore-cli",
-          "latencyMs": 13570
+          "latencyMs": 20782
         }
       ]
     },
@@ -122,7 +122,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Click Nova Setup to configure your API keys — {\"authMethods\":[{\"id\":\"kore-terminal-auth\",\"type\":\"terminal\",\"name\":\"Nova Setup\",\"description\":\"Complete interactive set…",
-          "latencyMs": 222
+          "latencyMs": 336
         }
       ]
     },
@@ -184,7 +184,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 2
+          "latencyMs": 3
         },
         {
           "method": "session/resume",
@@ -535,14 +535,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · kore-cli",
-      "latencyMs": 13570
+      "latencyMs": 20782
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Click Nova Setup to configure your API keys — {\"authMethods\":[{\"id\":\"kore-terminal-auth\",\"type\":\"terminal\",\"name\":\"Nova Setup\",\"description\":\"Complete interactive set…",
-      "latencyMs": 222
+      "latencyMs": 336
     },
     "set_mode": {
       "status": "blocked",
@@ -619,7 +619,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 2
+      "latencyMs": 3
     },
     "session/resume": {
       "status": "blocked",
@@ -753,32 +753,32 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-16T00:29:32.827Z",
+      "at": "2026-12-16T15:29:58.494Z",
       "outcome": "success",
-      "latencyMs": 13570
+      "latencyMs": 20782
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-16T00:29:46.437Z",
+      "at": "2026-12-16T15:30:19.338Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 222
+      "latencyMs": 336
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-16T00:29:46.667Z",
+      "at": "2026-12-16T15:30:19.685Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 3
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-16T00:29:46.676Z",
+      "at": "2026-12-16T15:30:19.699Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -810,10 +810,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 46699,
+      "port": 43353,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 19,
+      "relayed": 20,
       "drops": 0
     }
   }

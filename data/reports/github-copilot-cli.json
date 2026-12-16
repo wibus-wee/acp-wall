@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "github-copilot-cli",
   "agentName": "Copilot",
-  "agentVersion": "1.0.126",
+  "agentVersion": "1.0.127",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -33,7 +33,7 @@
         "description": "Run `copilot login` in the terminal",
         "_meta": {
           "terminal-auth": {
-            "command": "/home/runner/.npm/_npx/6df3f8ccc764005d/node_modules/@github/copilot-linux-x64/copilot",
+            "command": "/home/runner/.npm/_npx/7062f87ecb8cb898/node_modules/@github/copilot-linux-x64/copilot",
             "args": [
               "login"
             ],
@@ -43,7 +43,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-16T00:28:32.653Z",
+  "probedAt": "2026-12-16T15:28:55.479Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -66,12 +66,12 @@
     "client": "simulated",
     "platform": "linux-x64",
     "node": "v24.22.3",
-    "command": "npx -y @github/copilot@1.0.126 --acp",
+    "command": "npx -y @github/copilot@1.0.127 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "e6be0b6d49e8af5220becadaf79d02da43143dfa9aa8e8fe546cc3890aada790",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49683407471",
-    "revision": "df38425cac45ec96f239f574bfa3117595975e1f",
+    "recipeSha256": "de4da603556442280836fa0bdf75f57550ce835f82a5f73a26e702e2119df659",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49832600497",
+    "revision": "513b08db79f5d414e1731ab8f485fccac893c8bb",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -93,7 +93,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · Copilot",
-          "latencyMs": 1384
+          "latencyMs": 1642
         }
       ]
     },
@@ -122,7 +122,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required",
-          "latencyMs": 14
+          "latencyMs": 103
         }
       ]
     },
@@ -184,7 +184,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 0
+          "latencyMs": 1
         },
         {
           "method": "session/resume",
@@ -535,14 +535,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · Copilot",
-      "latencyMs": 1384
+      "latencyMs": 1642
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required",
-      "latencyMs": 14
+      "latencyMs": 103
     },
     "set_mode": {
       "status": "blocked",
@@ -619,7 +619,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 0
+      "latencyMs": 1
     },
     "session/resume": {
       "status": "na",
@@ -753,32 +753,32 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-16T00:28:31.204Z",
+      "at": "2026-12-16T15:28:53.683Z",
       "outcome": "success",
-      "latencyMs": 1384
+      "latencyMs": 1642
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-16T00:28:32.625Z",
+      "at": "2026-12-16T15:28:55.362Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 14
+      "latencyMs": 103
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-16T00:28:32.644Z",
+      "at": "2026-12-16T15:28:55.471Z",
       "outcome": "success",
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-16T00:28:32.651Z",
+      "at": "2026-12-16T15:28:55.478Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 0
     }
   ],
   "scenarios": [],
@@ -807,13 +807,14 @@
   "ext": {
     "advertised": [
       "auth:terminal-auth",
+      "github.com/copilot",
       "steering"
     ],
     "observed": []
   },
   "transport": {
     "mitm": {
-      "port": 32945,
+      "port": 37275,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 4,

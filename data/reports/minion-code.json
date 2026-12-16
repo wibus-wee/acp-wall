@@ -19,7 +19,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-16T00:29:33.742Z",
+  "probedAt": "2026-12-16T15:29:55.903Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -46,8 +46,8 @@
     "discovery": false,
     "authenticationAttempted": false,
     "recipeSha256": "333aa24560af2ae22fc4ce656365ad12484a8cb084cc2cd241602d72670f1f8c",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49683407471",
-    "revision": "df38425cac45ec96f239f574bfa3117595975e1f",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49832600497",
+    "revision": "513b08db79f5d414e1731ab8f485fccac893c8bb",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -69,7 +69,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · minion-code",
-          "latencyMs": 966
+          "latencyMs": 720
         }
       ]
     },
@@ -512,7 +512,7 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · minion-code",
-      "latencyMs": 966
+      "latencyMs": 720
     },
     "session/new": {
       "status": "blocked",
@@ -730,14 +730,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-16T00:29:32.715Z",
+      "at": "2026-12-16T15:29:55.141Z",
       "outcome": "success",
-      "latencyMs": 966
+      "latencyMs": 720
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-16T00:29:33.735Z",
+      "at": "2026-12-16T15:29:55.898Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 1
@@ -745,7 +745,7 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-16T00:29:33.740Z",
+      "at": "2026-12-16T15:29:55.901Z",
       "outcome": "success",
       "latencyMs": 1
     }
@@ -780,7 +780,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 37005,
+      "port": 45665,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
