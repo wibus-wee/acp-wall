@@ -39,7 +39,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-16T15:30:44.115Z",
+  "probedAt": "2026-12-17T11:03:44.158Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -65,9 +65,9 @@
     "command": "npx -y @qoder-ai/qodercli@1.1.114 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "e318927f9f4b68c18c244f6dd0a35ac44a4d71753c3388679a1f7ed2ee709e3d",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49832600497",
-    "revision": "513b08db79f5d414e1731ab8f485fccac893c8bb",
+    "recipeSha256": "5a2669decc00d94feb47144be4e15f1069dd450eda5eceea432a329348cfe967",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50037174514",
+    "revision": "97b18de58e890601aedd7e3a4558a69d2694ebf0",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -89,7 +89,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · qoder-cli",
-          "latencyMs": 5048
+          "latencyMs": 4926
         }
       ]
     },
@@ -118,7 +118,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-          "latencyMs": 211
+          "latencyMs": 329
         }
       ]
     },
@@ -183,7 +183,7 @@
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
           "advertised": true,
-          "latencyMs": 224
+          "latencyMs": 545
         },
         {
           "method": "session/resume",
@@ -534,14 +534,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · qoder-cli",
-      "latencyMs": 5048
+      "latencyMs": 4926
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-      "latencyMs": 211
+      "latencyMs": 329
     },
     "set_mode": {
       "status": "blocked",
@@ -621,7 +621,7 @@
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
       "advertised": true,
-      "latencyMs": 224
+      "latencyMs": 545
     },
     "session/resume": {
       "status": "blocked",
@@ -755,30 +755,30 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-16T15:30:38.583Z",
+      "at": "2026-12-17T11:03:38.309Z",
       "outcome": "success",
-      "latencyMs": 5048
+      "latencyMs": 4926
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-16T15:30:43.670Z",
+      "at": "2026-12-17T11:03:43.275Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 211
+      "latencyMs": 329
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-16T15:30:43.888Z",
+      "at": "2026-12-17T11:03:43.611Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 224
+      "latencyMs": 545
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-16T15:30:44.113Z",
+      "at": "2026-12-17T11:03:44.157Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -815,11 +815,11 @@
   },
   "transport": {
     "mitm": {
-      "port": 44147,
+      "port": 39131,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 18,
-      "drops": 6
+      "drops": 12
     }
   }
 }

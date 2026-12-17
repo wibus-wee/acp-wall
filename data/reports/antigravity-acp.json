@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "antigravity-acp",
   "agentName": "Antigravity ACP Server",
-  "agentVersion": "1.5.29",
+  "agentVersion": "1.5.32",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -46,7 +46,8 @@
           "systemPrompt": {
             "append": true
           },
-          "autoReview": true
+          "autoReview": true,
+          "turnUsage": true
         }
       }
     },
@@ -68,7 +69,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-16T15:27:19.070Z",
+  "probedAt": "2026-12-17T11:00:18.972Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -94,9 +95,9 @@
     "command": "${REPO_ROOT}/.cache/agents/antigravity-acp/agent acp --process-per-session",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "5eb723748d47ae63db2b32084460695b9111479d9cc2e0110718256c9309e0bf",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/49832600497",
-    "revision": "513b08db79f5d414e1731ab8f485fccac893c8bb",
+    "recipeSha256": "a7c36184158241e2116f1b922395b552b630b2551d160b7a32c806df1f88e2ae",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50037174514",
+    "revision": "97b18de58e890601aedd7e3a4558a69d2694ebf0",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -118,7 +119,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · Antigravity ACP Server",
-          "latencyMs": 82
+          "latencyMs": 76
         }
       ]
     },
@@ -147,7 +148,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required",
-          "latencyMs": 285
+          "latencyMs": 240
         }
       ]
     },
@@ -212,7 +213,7 @@
           "errorCode": -32000,
           "note": "Authentication required",
           "advertised": true,
-          "latencyMs": 180
+          "latencyMs": 164
         },
         {
           "method": "session/resume",
@@ -563,14 +564,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · Antigravity ACP Server",
-      "latencyMs": 82
+      "latencyMs": 76
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required",
-      "latencyMs": 285
+      "latencyMs": 240
     },
     "set_mode": {
       "status": "blocked",
@@ -650,7 +651,7 @@
       "errorCode": -32000,
       "note": "Authentication required",
       "advertised": true,
-      "latencyMs": 180
+      "latencyMs": 164
     },
     "session/resume": {
       "status": "blocked",
@@ -784,33 +785,33 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-16T15:27:18.461Z",
+      "at": "2026-12-17T11:00:18.439Z",
       "outcome": "success",
-      "latencyMs": 82
+      "latencyMs": 76
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-16T15:27:18.591Z",
+      "at": "2026-12-17T11:00:18.555Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 285
+      "latencyMs": 240
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-16T15:27:18.887Z",
+      "at": "2026-12-17T11:00:18.806Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 180
+      "latencyMs": 164
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-16T15:27:19.068Z",
+      "at": "2026-12-17T11:00:18.971Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 0
     }
   ],
   "scenarios": [],
@@ -844,10 +845,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 43819,
+      "port": 37949,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 2,
+      "relayed": 1,
       "drops": 0
     }
   }
