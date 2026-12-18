@@ -32,7 +32,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-17T11:04:38.725Z",
+  "probedAt": "2026-12-18T10:42:24.616Z",
   "state": "blocked",
   "summary": {
     "pass": 4,
@@ -54,13 +54,13 @@
     "profile": "mock",
     "client": "simulated",
     "platform": "linux-x64",
-    "node": "v24.22.3",
+    "node": "v24.24.0",
     "command": "npx -y @smbcloud/sigit@1.5.10 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "da01db761d3b53ede952d8e30a7e52c4f6f9b371f603e1094eef94536ec0a209",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50037174514",
-    "revision": "97b18de58e890601aedd7e3a4558a69d2694ebf0",
+    "recipeSha256": "7e8fd3f2ac3cde449b49da6d3591baf299bfe5d821963cc93e9b8e7344d114e3",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50277613104",
+    "revision": "2cb4d55d6385e6a428468bbc03f90a45df260d2c",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -82,7 +82,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · sigit",
-          "latencyMs": 3276
+          "latencyMs": 3247
         }
       ]
     },
@@ -109,7 +109,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 68
+          "latencyMs": 73
         }
       ]
     },
@@ -124,7 +124,7 @@
           "reason": "timeout",
           "note": "session/load timed out after 15000ms",
           "advertised": true,
-          "latencyMs": 15001
+          "latencyMs": 15017
         }
       ]
     },
@@ -138,7 +138,7 @@
           "status": "na",
           "reason": "timeout",
           "note": "session/prompt timed out after 30000ms",
-          "latencyMs": 30003
+          "latencyMs": 30005
         }
       ]
     },
@@ -209,7 +209,7 @@
           "reason": "timeout",
           "note": "session/fork timed out after 15000ms",
           "advertised": true,
-          "latencyMs": 15001
+          "latencyMs": 15004
         }
       ]
     },
@@ -252,7 +252,7 @@
           "errorCode": -32603,
           "note": "model loader thread crashed",
           "advertised": true,
-          "latencyMs": 115
+          "latencyMs": 58
         }
       ]
     },
@@ -306,7 +306,7 @@
         {
           "method": "update:tool_call",
           "status": "pass",
-          "note": "15 notification(s) observed"
+          "note": "16 notification(s) observed"
         }
       ]
     },
@@ -505,7 +505,7 @@
     "cancel": "cancel: No successful prompt to establish cancellation conditions",
     "logout": "logout: Not advertised; optional method not invoked",
     "message*": "update:message: No matching notifications observed; see scenario stimuli",
-    "tool_call*": "update:tool_call: 15 notification(s) observed",
+    "tool_call*": "update:tool_call: 16 notification(s) observed",
     "usage": "update:usage: No matching notifications observed; see scenario stimuli",
     "permission": "request_permission: Not observed; prerequisite session/prompt unavailable",
     "plan": "update:plan: No matching notifications observed; see scenario stimuli",
@@ -521,12 +521,12 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · sigit",
-      "latencyMs": 3276
+      "latencyMs": 3247
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 68
+      "latencyMs": 73
     },
     "set_mode": {
       "status": "na",
@@ -539,13 +539,13 @@
       "errorCode": -32603,
       "note": "model loader thread crashed",
       "advertised": true,
-      "latencyMs": 115
+      "latencyMs": 58
     },
     "session/prompt": {
       "status": "na",
       "reason": "timeout",
       "note": "session/prompt timed out after 30000ms",
-      "latencyMs": 30003
+      "latencyMs": 30005
     },
     "cancel": {
       "status": "blocked",
@@ -558,7 +558,7 @@
       "reason": "timeout",
       "note": "session/load timed out after 15000ms",
       "advertised": true,
-      "latencyMs": 15001
+      "latencyMs": 15017
     },
     "load:replay": {
       "status": "blocked",
@@ -571,7 +571,7 @@
       "reason": "timeout",
       "note": "session/fork timed out after 15000ms",
       "advertised": true,
-      "latencyMs": 15001
+      "latencyMs": 15004
     },
     "prompt:image": {
       "status": "na",
@@ -689,7 +689,7 @@
     },
     "update:tool_call": {
       "status": "pass",
-      "note": "15 notification(s) observed"
+      "note": "16 notification(s) observed"
     },
     "update:plan": {
       "status": "blocked",
@@ -736,79 +736,79 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-17T11:03:35.142Z",
+      "at": "2026-12-18T10:41:21.081Z",
       "outcome": "success",
-      "latencyMs": 3276
+      "latencyMs": 3247
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-17T11:03:38.459Z",
+      "at": "2026-12-18T10:41:24.367Z",
       "outcome": "success",
-      "latencyMs": 68
+      "latencyMs": 73
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-17T11:03:38.546Z",
+      "at": "2026-12-18T10:41:24.459Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 115
+      "latencyMs": 58
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-17T11:03:38.680Z",
+      "at": "2026-12-18T10:41:24.534Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 30003
+      "latencyMs": 30005
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-17T11:04:08.702Z",
+      "at": "2026-12-18T10:41:54.563Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 15001
+      "latencyMs": 15017
     },
     {
       "method": "session/fork",
       "scenario": "session/fork",
-      "at": "2026-12-17T11:04:23.720Z",
+      "at": "2026-12-18T10:42:09.607Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 15001
+      "latencyMs": 15004
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-17T11:04:38.722Z",
-      "outcome": "error",
-      "errorCode": -32601,
-      "latencyMs": 1
-    },
-    {
-      "method": "_lody/subagents/list",
-      "scenario": "lody",
-      "at": "2026-12-17T11:04:38.723Z",
+      "at": "2026-12-18T10:42:24.614Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
     },
     {
-      "method": "_lody/session/history/read",
+      "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-17T11:04:38.723Z",
+      "at": "2026-12-18T10:42:24.614Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
+    },
+    {
+      "method": "_lody/session/history/read",
+      "scenario": "lody",
+      "at": "2026-12-18T10:42:24.615Z",
+      "outcome": "error",
+      "errorCode": -32601,
+      "latencyMs": 0
     }
   ],
   "scenarios": [
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "4b01a097-593d-4149-a167-13c2b7fd159a",
+      "sessionId": "91119810-1fc1-4d57-8164-f04e5709b5eb",
       "configuration": {
         "sigit-model": "bartowski/Qwen2.5-3B-Instruct-GGUF",
         "sigit-local-inference": "local-inference-on",
@@ -832,7 +832,7 @@
       ],
       "tools": [
         {
-          "id": "startup-load-20322b23-b7ec-4301-a684-4865d8c9a329",
+          "id": "startup-load-0613379b-9d0f-4feb-9bf1-52e5cffd1f4f",
           "name": "✓ Qwen 2.5 3B downloaded and loaded",
           "status": "completed"
         }
@@ -885,10 +885,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 41671,
+      "port": 44939,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 10,
+      "relayed": 9,
       "drops": 0
     }
   }

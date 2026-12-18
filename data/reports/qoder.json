@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "qoder",
   "agentName": "qoder-cli",
-  "agentVersion": "1.1.114",
+  "agentVersion": "1.2.0",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -39,7 +39,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-17T11:03:44.158Z",
+  "probedAt": "2026-12-18T10:41:07.050Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -61,13 +61,13 @@
     "profile": "mock",
     "client": "simulated",
     "platform": "linux-x64",
-    "node": "v24.22.3",
-    "command": "npx -y @qoder-ai/qodercli@1.1.114 --acp",
+    "node": "v24.24.0",
+    "command": "npx -y @qoder-ai/qodercli@1.2.0 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "5a2669decc00d94feb47144be4e15f1069dd450eda5eceea432a329348cfe967",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50037174514",
-    "revision": "97b18de58e890601aedd7e3a4558a69d2694ebf0",
+    "recipeSha256": "b5d93daa4351850436e7e57227bb4eb6abd186825528fc8166b4ce2f3f3a95fe",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50277613104",
+    "revision": "2cb4d55d6385e6a428468bbc03f90a45df260d2c",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -89,7 +89,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · qoder-cli",
-          "latencyMs": 4926
+          "latencyMs": 5218
         }
       ]
     },
@@ -118,7 +118,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-          "latencyMs": 329
+          "latencyMs": 318
         }
       ]
     },
@@ -183,7 +183,7 @@
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
           "advertised": true,
-          "latencyMs": 545
+          "latencyMs": 315
         },
         {
           "method": "session/resume",
@@ -534,14 +534,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · qoder-cli",
-      "latencyMs": 4926
+      "latencyMs": 5218
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-      "latencyMs": 329
+      "latencyMs": 318
     },
     "set_mode": {
       "status": "blocked",
@@ -621,7 +621,7 @@
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
       "advertised": true,
-      "latencyMs": 545
+      "latencyMs": 315
     },
     "session/resume": {
       "status": "blocked",
@@ -755,30 +755,30 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-17T11:03:38.309Z",
+      "at": "2026-12-18T10:41:01.146Z",
       "outcome": "success",
-      "latencyMs": 4926
+      "latencyMs": 5218
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-17T11:03:43.275Z",
+      "at": "2026-12-18T10:41:06.407Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 329
+      "latencyMs": 318
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-17T11:03:43.611Z",
+      "at": "2026-12-18T10:41:06.733Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 545
+      "latencyMs": 315
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-17T11:03:44.157Z",
+      "at": "2026-12-18T10:41:07.049Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -815,10 +815,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 39131,
+      "port": 36781,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 18,
+      "relayed": 17,
       "drops": 12
     }
   }

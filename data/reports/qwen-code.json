@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "qwen-code",
   "agentName": "qwen-code",
-  "agentVersion": "0.30.5",
+  "agentVersion": "0.30.6",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -47,7 +47,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-17T11:03:43.896Z",
+  "probedAt": "2026-12-18T10:41:32.453Z",
   "state": "blocked",
   "summary": {
     "pass": 14,
@@ -69,13 +69,13 @@
     "profile": "mock",
     "client": "simulated",
     "platform": "linux-x64",
-    "node": "v24.22.3",
-    "command": "npx -y @qwen-code/qwen-code@0.30.5 --acp --experimental-skills",
+    "node": "v24.24.0",
+    "command": "npx -y @qwen-code/qwen-code@0.30.6 --acp --experimental-skills",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "8387786926b0e933b2d02b1994ca2c131fe954930bb87b7c7c49e541f358f9d9",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50037174514",
-    "revision": "97b18de58e890601aedd7e3a4558a69d2694ebf0",
+    "recipeSha256": "4030b96ee889d58b45d974965ff79054191d976fd203f93447071bd209661e61",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50277613104",
+    "revision": "2cb4d55d6385e6a428468bbc03f90a45df260d2c",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -122,7 +122,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · qwen-code",
-          "latencyMs": 2316
+          "latencyMs": 2350
         }
       ]
     },
@@ -149,7 +149,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 85
+          "latencyMs": 198
         }
       ]
     },
@@ -215,7 +215,7 @@
           "errorCode": -32023,
           "note": "Session write ownership could not be verified. — {\"errorKind\":\"session_writer_unavailable\"}",
           "advertised": true,
-          "latencyMs": 2
+          "latencyMs": 3
         },
         {
           "method": "session/close",
@@ -269,7 +269,7 @@
           "status": "pass",
           "note": "Accepted mode selection auto → plan",
           "advertised": true,
-          "latencyMs": 16
+          "latencyMs": 15
         }
       ]
     },
@@ -283,7 +283,7 @@
           "status": "pass",
           "note": "Changed mode to another offered value",
           "advertised": true,
-          "latencyMs": 87
+          "latencyMs": 3
         }
       ]
     },
@@ -295,7 +295,7 @@
         {
           "method": "cancel",
           "status": "pass",
-          "note": "In-flight prompt returned cancelled after 63ms"
+          "note": "In-flight prompt returned cancelled after 65ms"
         }
       ]
     },
@@ -521,7 +521,7 @@
     "load:replay": "load:replay: Prior conversation text replayed for the same session",
     "set_mode": "set_mode: Accepted mode selection auto → plan",
     "set_config": "set_config: Changed mode to another offered value",
-    "cancel": "cancel: In-flight prompt returned cancelled after 63ms",
+    "cancel": "cancel: In-flight prompt returned cancelled after 65ms",
     "logout": "logout: Not advertised; optional method not invoked",
     "message*": "update:message: 66 notification(s) observed",
     "tool_call*": "update:tool_call: 32 notification(s) observed",
@@ -540,24 +540,24 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · qwen-code",
-      "latencyMs": 2316
+      "latencyMs": 2350
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 85
+      "latencyMs": 198
     },
     "set_mode": {
       "status": "pass",
       "note": "Accepted mode selection auto → plan",
       "advertised": true,
-      "latencyMs": 16
+      "latencyMs": 15
     },
     "set_config": {
       "status": "pass",
       "note": "Changed mode to another offered value",
       "advertised": true,
-      "latencyMs": 87
+      "latencyMs": 3
     },
     "session/prompt": {
       "status": "pass",
@@ -565,7 +565,7 @@
     },
     "cancel": {
       "status": "pass",
-      "note": "In-flight prompt returned cancelled after 63ms"
+      "note": "In-flight prompt returned cancelled after 65ms"
     },
     "session/load": {
       "status": "pass",
@@ -627,7 +627,7 @@
       "errorCode": -32023,
       "note": "Session write ownership could not be verified. — {\"errorKind\":\"session_writer_unavailable\"}",
       "advertised": true,
-      "latencyMs": 2
+      "latencyMs": 3
     },
     "session/close": {
       "status": "na",
@@ -734,191 +734,191 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-17T11:03:35.598Z",
+      "at": "2026-12-18T10:41:23.968Z",
       "outcome": "success",
-      "latencyMs": 2316
+      "latencyMs": 2350
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-17T11:03:37.966Z",
+      "at": "2026-12-18T10:41:26.394Z",
       "outcome": "success",
-      "latencyMs": 85
+      "latencyMs": 198
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-17T11:03:38.079Z",
+      "at": "2026-12-18T10:41:26.618Z",
       "outcome": "success",
-      "latencyMs": 16
+      "latencyMs": 15
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-17T11:03:38.104Z",
+      "at": "2026-12-18T10:41:26.640Z",
       "outcome": "success",
-      "latencyMs": 77
+      "latencyMs": 67
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-17T11:03:38.191Z",
+      "at": "2026-12-18T10:41:26.716Z",
       "outcome": "success",
-      "latencyMs": 87
+      "latencyMs": 3
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-17T11:03:38.294Z",
+      "at": "2026-12-18T10:41:26.738Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 4
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-17T11:03:38.317Z",
+      "at": "2026-12-18T10:41:26.762Z",
       "outcome": "success",
-      "latencyMs": 777
+      "latencyMs": 803
     },
     {
       "method": "session/prompt",
       "scenario": "default:read",
-      "at": "2026-12-17T11:03:39.111Z",
+      "at": "2026-12-18T10:41:27.584Z",
       "outcome": "success",
-      "latencyMs": 500
+      "latencyMs": 495
     },
     {
       "method": "session/prompt",
       "scenario": "default:write",
-      "at": "2026-12-17T11:03:39.611Z",
+      "at": "2026-12-18T10:41:28.079Z",
       "outcome": "success",
-      "latencyMs": 603
+      "latencyMs": 617
     },
     {
       "method": "session/prompt",
       "scenario": "default:plan",
-      "at": "2026-12-17T11:03:40.215Z",
+      "at": "2026-12-18T10:41:28.697Z",
       "outcome": "success",
-      "latencyMs": 224
+      "latencyMs": 237
     },
     {
       "method": "session/prompt",
       "scenario": "cancel",
-      "at": "2026-12-17T11:03:40.440Z",
+      "at": "2026-12-18T10:41:28.935Z",
       "outcome": "success",
-      "latencyMs": 63
+      "latencyMs": 65
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-17T11:03:40.515Z",
+      "at": "2026-12-18T10:41:29.016Z",
       "outcome": "success",
       "latencyMs": 29
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-17T11:03:40.560Z",
+      "at": "2026-12-18T10:41:29.060Z",
       "outcome": "success",
-      "latencyMs": 25
+      "latencyMs": 30
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:image",
-      "at": "2026-12-17T11:03:40.586Z",
+      "at": "2026-12-18T10:41:29.090Z",
       "outcome": "success",
-      "latencyMs": 191
+      "latencyMs": 195
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-17T11:03:40.778Z",
+      "at": "2026-12-18T10:41:29.285Z",
       "outcome": "success",
-      "latencyMs": 21
+      "latencyMs": 24
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:embedded-context",
-      "at": "2026-12-17T11:03:40.800Z",
+      "at": "2026-12-18T10:41:29.310Z",
       "outcome": "success",
-      "latencyMs": 188
+      "latencyMs": 197
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-17T11:03:40.995Z",
+      "at": "2026-12-18T10:41:29.514Z",
       "outcome": "success",
       "latencyMs": 7
     },
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-17T11:03:41.009Z",
+      "at": "2026-12-18T10:41:29.528Z",
       "outcome": "success",
-      "latencyMs": 20
+      "latencyMs": 23
     },
     {
       "method": "session/resume",
       "scenario": "session-mgmt",
-      "at": "2026-12-17T11:03:41.042Z",
+      "at": "2026-12-18T10:41:29.566Z",
       "outcome": "error",
       "errorCode": -32023,
-      "latencyMs": 2
+      "latencyMs": 3
     },
     {
       "method": "session/new",
       "scenario": "mcp:stdio:default",
-      "at": "2026-12-17T11:03:41.046Z",
+      "at": "2026-12-18T10:41:29.570Z",
       "outcome": "success",
       "latencyMs": 46
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:stdio:default",
-      "at": "2026-12-17T11:03:41.092Z",
+      "at": "2026-12-18T10:41:29.617Z",
       "outcome": "success",
-      "latencyMs": 445
+      "latencyMs": 438
     },
     {
       "method": "session/new",
       "scenario": "mcp:http:default",
-      "at": "2026-12-17T11:03:42.039Z",
+      "at": "2026-12-18T10:41:30.556Z",
       "outcome": "success",
-      "latencyMs": 56
+      "latencyMs": 59
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:http:default",
-      "at": "2026-12-17T11:03:42.095Z",
+      "at": "2026-12-18T10:41:30.615Z",
       "outcome": "success",
-      "latencyMs": 352
+      "latencyMs": 347
     },
     {
       "method": "session/new",
       "scenario": "mcp:sse:default",
-      "at": "2026-12-17T11:03:42.949Z",
+      "at": "2026-12-18T10:41:31.464Z",
       "outcome": "success",
-      "latencyMs": 28
+      "latencyMs": 32
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:sse:default",
-      "at": "2026-12-17T11:03:42.977Z",
+      "at": "2026-12-18T10:41:31.496Z",
       "outcome": "success",
-      "latencyMs": 405
+      "latencyMs": 442
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-17T11:03:43.884Z",
+      "at": "2026-12-18T10:41:32.440Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 9
+      "latencyMs": 10
     },
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-17T11:03:43.893Z",
+      "at": "2026-12-18T10:41:32.450Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -926,7 +926,7 @@
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-17T11:03:43.894Z",
+      "at": "2026-12-18T10:41:32.451Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -936,7 +936,7 @@
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "35280106-0c74-4485-93ac-2f7691f9ba9b",
+      "sessionId": "f4be3511-0ba3-4c5e-8154-eff56ba957a6",
       "configuration": {
         "mode": "auto",
         "model": "$runtime|openai|probe-model(openai)",
@@ -975,7 +975,7 @@
     {
       "id": "default:read",
       "profile": "default",
-      "sessionId": "35280106-0c74-4485-93ac-2f7691f9ba9b",
+      "sessionId": "f4be3511-0ba3-4c5e-8154-eff56ba957a6",
       "configuration": {
         "mode": "auto",
         "model": "$runtime|openai|probe-model(openai)",
@@ -1015,7 +1015,7 @@
     {
       "id": "default:write",
       "profile": "default",
-      "sessionId": "35280106-0c74-4485-93ac-2f7691f9ba9b",
+      "sessionId": "f4be3511-0ba3-4c5e-8154-eff56ba957a6",
       "configuration": {
         "mode": "auto",
         "model": "$runtime|openai|probe-model(openai)",
@@ -1055,7 +1055,7 @@
     {
       "id": "default:plan",
       "profile": "default",
-      "sessionId": "35280106-0c74-4485-93ac-2f7691f9ba9b",
+      "sessionId": "f4be3511-0ba3-4c5e-8154-eff56ba957a6",
       "configuration": {
         "mode": "auto",
         "model": "$runtime|openai|probe-model(openai)",
@@ -1086,7 +1086,7 @@
     {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "70b27bd8-a96a-4233-95e3-9ba67e387d02",
+      "sessionId": "e767d28b-0c8e-424c-bca3-9cb8d7521974",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1112,7 +1112,7 @@
     {
       "id": "prompt:embedded-context",
       "profile": "default",
-      "sessionId": "af412a8f-a197-4400-aad2-fcb9d586a0e4",
+      "sessionId": "388fa402-f650-43b9-80f1-5725c438538c",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1138,7 +1138,7 @@
     {
       "id": "mcp:stdio:default",
       "profile": "default",
-      "sessionId": "46d4e339-7db8-4aa6-a760-bfbcc829b11a",
+      "sessionId": "079c865f-9f46-4d75-bf11-946323edf388",
       "configuration": {
         "mode": "auto",
         "model": "$runtime|openai|probe-model(openai)",
@@ -1181,22 +1181,22 @@
       "mcpEvents": [
         {
           "event": "spawned",
-          "ts": 1797505421330
+          "ts": 1797590489865
         },
         {
           "event": "initialized",
-          "ts": 1797505421364
+          "ts": 1797590489890
         },
         {
           "event": "tools/list",
-          "ts": 1797505421398
+          "ts": 1797590489925
         }
       ]
     },
     {
       "id": "mcp:http:default",
       "profile": "default",
-      "sessionId": "b9594fd9-39db-4bf2-851f-5c87d92b0123",
+      "sessionId": "ccaaa45c-7419-4a68-ad55-f3d5d45bf406",
       "configuration": {
         "mode": "auto",
         "model": "$runtime|openai|probe-model(openai)",
@@ -1239,22 +1239,22 @@
       "mcpEvents": [
         {
           "event": "connected",
-          "ts": 1797505422084
+          "ts": 1797590490604
         },
         {
           "event": "initialized",
-          "ts": 1797505422098
+          "ts": 1797590490619
         },
         {
           "event": "tools/list",
-          "ts": 1797505422135
+          "ts": 1797590490650
         }
       ]
     },
     {
       "id": "mcp:sse:default",
       "profile": "default",
-      "sessionId": "b4fbc1e1-b3dd-4ad6-bbdc-04dfbf8be9fc",
+      "sessionId": "9c83fc33-0a14-461d-a5c1-79abce6a1a3d",
       "configuration": {
         "mode": "auto",
         "model": "$runtime|openai|probe-model(openai)",
@@ -1297,15 +1297,15 @@
       "mcpEvents": [
         {
           "event": "connected",
-          "ts": 1797505422971
+          "ts": 1797590491490
         },
         {
           "event": "initialized",
-          "ts": 1797505423004
+          "ts": 1797590491525
         },
         {
           "event": "tools/list",
-          "ts": 1797505423098
+          "ts": 1797590491631
         }
       ]
     }
@@ -1398,7 +1398,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 43817,
+      "port": 35751,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 3,

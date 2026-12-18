@@ -43,7 +43,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-17T11:01:44.708Z",
+  "probedAt": "2026-12-18T10:39:12.029Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -65,13 +65,13 @@
     "profile": "mock",
     "client": "simulated",
     "platform": "linux-x64",
-    "node": "v24.22.3",
+    "node": "v24.24.0",
     "command": "npx -y @github/copilot@1.0.128 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "e25a4809aab50157d7d89414c8a0496068e5c636ef07094b1733d50e7fdad70b",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50037174514",
-    "revision": "97b18de58e890601aedd7e3a4558a69d2694ebf0",
+    "recipeSha256": "4c1a6a3bbb8678bcc8d9eab9db3b40d2faca57db2a4ec9fca85fe18d749cea6b",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50277613104",
+    "revision": "2cb4d55d6385e6a428468bbc03f90a45df260d2c",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -93,7 +93,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · Copilot",
-          "latencyMs": 1866
+          "latencyMs": 1487
         }
       ]
     },
@@ -122,7 +122,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required",
-          "latencyMs": 40
+          "latencyMs": 59
         }
       ]
     },
@@ -184,7 +184,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 1
+          "latencyMs": 0
         },
         {
           "method": "session/resume",
@@ -535,14 +535,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · Copilot",
-      "latencyMs": 1866
+      "latencyMs": 1487
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required",
-      "latencyMs": 40
+      "latencyMs": 59
     },
     "set_mode": {
       "status": "blocked",
@@ -619,7 +619,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 1
+      "latencyMs": 0
     },
     "session/resume": {
       "status": "na",
@@ -753,32 +753,32 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-17T11:01:42.731Z",
+      "at": "2026-12-18T10:39:10.427Z",
       "outcome": "success",
-      "latencyMs": 1866
+      "latencyMs": 1487
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-17T11:01:44.648Z",
+      "at": "2026-12-18T10:39:11.954Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 40
+      "latencyMs": 59
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-17T11:01:44.697Z",
+      "at": "2026-12-18T10:39:12.020Z",
       "outcome": "success",
-      "latencyMs": 1
+      "latencyMs": 0
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-17T11:01:44.707Z",
+      "at": "2026-12-18T10:39:12.027Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -814,10 +814,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 43089,
+      "port": 43055,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 4,
+      "relayed": 5,
       "drops": 0
     }
   }
