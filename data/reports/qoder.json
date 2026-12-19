@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "qoder",
   "agentName": "qoder-cli",
-  "agentVersion": "1.2.0",
+  "agentVersion": "1.2.1",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -39,7 +39,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-18T10:41:07.050Z",
+  "probedAt": "2026-12-19T10:10:08.651Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -62,12 +62,12 @@
     "client": "simulated",
     "platform": "linux-x64",
     "node": "v24.24.0",
-    "command": "npx -y @qoder-ai/qodercli@1.2.0 --acp",
+    "command": "npx -y @qoder-ai/qodercli@1.2.1 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "b5d93daa4351850436e7e57227bb4eb6abd186825528fc8166b4ce2f3f3a95fe",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50277613104",
-    "revision": "2cb4d55d6385e6a428468bbc03f90a45df260d2c",
+    "recipeSha256": "a7e3d92a7ceed13bc752ed20b2e167acb4fb2f33d49165f17120ea635dfffe73",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50474237613",
+    "revision": "e75581276a99e62c6c69f3c32f646a56a3f3b99e",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -89,7 +89,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · qoder-cli",
-          "latencyMs": 5218
+          "latencyMs": 4584
         }
       ]
     },
@@ -118,7 +118,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-          "latencyMs": 318
+          "latencyMs": 298
         }
       ]
     },
@@ -183,7 +183,7 @@
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
           "advertised": true,
-          "latencyMs": 315
+          "latencyMs": 261
         },
         {
           "method": "session/resume",
@@ -534,14 +534,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · qoder-cli",
-      "latencyMs": 5218
+      "latencyMs": 4584
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-      "latencyMs": 318
+      "latencyMs": 298
     },
     "set_mode": {
       "status": "blocked",
@@ -621,7 +621,7 @@
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
       "advertised": true,
-      "latencyMs": 315
+      "latencyMs": 261
     },
     "session/resume": {
       "status": "blocked",
@@ -755,30 +755,30 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-18T10:41:01.146Z",
+      "at": "2026-12-19T10:10:03.456Z",
       "outcome": "success",
-      "latencyMs": 5218
+      "latencyMs": 4584
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-18T10:41:06.407Z",
+      "at": "2026-12-19T10:10:08.084Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 318
+      "latencyMs": 298
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-18T10:41:06.733Z",
+      "at": "2026-12-19T10:10:08.388Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 315
+      "latencyMs": 261
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-18T10:41:07.049Z",
+      "at": "2026-12-19T10:10:08.650Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -815,7 +815,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 36781,
+      "port": 44135,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 17,
