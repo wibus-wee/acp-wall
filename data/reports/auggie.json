@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "auggie",
   "agentName": "auggie",
-  "agentVersion": "1.3.0",
+  "agentVersion": "1.3.1",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -28,7 +28,7 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-19T10:06:41.844Z",
+  "probedAt": "2026-12-20T10:12:01.914Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -51,12 +51,12 @@
     "client": "simulated",
     "platform": "linux-x64",
     "node": "v24.24.0",
-    "command": "npx -y @augmentcode/auggie@1.3.0 --acp",
+    "command": "npx -y @augmentcode/auggie@1.3.1 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "2a2b9b1f7e4bd4c8d27c0c27429632878c8066e39c56f66e0028cc5dc40f0a68",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50474237613",
-    "revision": "e75581276a99e62c6c69f3c32f646a56a3f3b99e",
+    "recipeSha256": "ccc79842e443a1d43fc89726f8c33f1f53f17aab474a113eebda9562eddd203e",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50611779478",
+    "revision": "18ef7642577ba811d15937bbef95a1e8ad90c822",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -78,7 +78,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · auggie",
-          "latencyMs": 3962
+          "latencyMs": 2692
         }
       ]
     },
@@ -106,7 +106,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: Run `auggie auth login` in your terminal, then retry.",
-          "latencyMs": 119
+          "latencyMs": 49
         }
       ]
     },
@@ -168,7 +168,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 2
+          "latencyMs": 1
         },
         {
           "method": "session/resume",
@@ -519,14 +519,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · auggie",
-      "latencyMs": 3962
+      "latencyMs": 2692
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: Run `auggie auth login` in your terminal, then retry.",
-      "latencyMs": 119
+      "latencyMs": 49
     },
     "set_mode": {
       "status": "blocked",
@@ -603,7 +603,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 2
+      "latencyMs": 1
     },
     "session/resume": {
       "status": "blocked",
@@ -736,32 +736,32 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-19T10:06:37.685Z",
+      "at": "2026-12-20T10:11:59.126Z",
       "outcome": "success",
-      "latencyMs": 3962
+      "latencyMs": 2692
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-19T10:06:41.701Z",
+      "at": "2026-12-20T10:12:01.850Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 119
+      "latencyMs": 49
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-19T10:06:41.830Z",
+      "at": "2026-12-20T10:12:01.906Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 1
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-19T10:06:41.842Z",
+      "at": "2026-12-20T10:12:01.912Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -794,10 +794,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 46243,
+      "port": 35441,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 2,
+      "relayed": 1,
       "drops": 0
     }
   }

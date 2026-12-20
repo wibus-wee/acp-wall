@@ -28,7 +28,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-19T10:07:35.348Z",
+  "probedAt": "2026-12-20T10:12:53.424Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -54,9 +54,9 @@
     "command": "${REPO_ROOT}/.cache/agents/cursor/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "51ecbef5cc55d0c45332ac8a2c7e45c11d1510cee14e2914e34f0bb941115e0a",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50474237613",
-    "revision": "e75581276a99e62c6c69f3c32f646a56a3f3b99e",
+    "recipeSha256": "d83af28919bb6d1808a9b622ce8e007dfab1bc3780bc86342d7f41db92dafaf2",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50611779478",
+    "revision": "18ef7642577ba811d15937bbef95a1e8ad90c822",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -78,7 +78,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · unnamed agent",
-          "latencyMs": 720
+          "latencyMs": 715
         }
       ]
     },
@@ -107,7 +107,7 @@
           "reason": "request-rejected",
           "errorCode": -32603,
           "note": "Internal error — {\"message\":\"Failed to initialize session services\"}",
-          "latencyMs": 520
+          "latencyMs": 198
         }
       ]
     },
@@ -520,14 +520,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · unnamed agent",
-      "latencyMs": 720
+      "latencyMs": 715
     },
     "session/new": {
       "status": "observed",
       "reason": "request-rejected",
       "errorCode": -32603,
       "note": "Internal error — {\"message\":\"Failed to initialize session services\"}",
-      "latencyMs": 520
+      "latencyMs": 198
     },
     "set_mode": {
       "status": "blocked",
@@ -738,29 +738,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-19T10:07:34.046Z",
+      "at": "2026-12-20T10:12:52.445Z",
       "outcome": "success",
-      "latencyMs": 720
+      "latencyMs": 715
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-19T10:07:34.809Z",
+      "at": "2026-12-20T10:12:53.210Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 520
+      "latencyMs": 198
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-19T10:07:35.336Z",
+      "at": "2026-12-20T10:12:53.415Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-19T10:07:35.344Z",
+      "at": "2026-12-20T10:12:53.423Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -794,7 +794,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 44007,
+      "port": 40797,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 4,
