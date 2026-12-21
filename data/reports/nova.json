@@ -43,7 +43,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-20T10:15:10.205Z",
+  "probedAt": "2026-12-21T11:58:06.486Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -69,9 +69,9 @@
     "command": "npx -y @compass-ai/nova@1.1.43 models register --name probe --api openai --base-url ${MOCK_LLM_URL} --api-key probe-mock-key --model probe-model --default ; npx -y @compass-ai/nova@1.1.43 acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "10ffd37261cd6c85746dbc269b0344581d8c92c1adfc68de892a48f5fde02475",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50611779478",
-    "revision": "18ef7642577ba811d15937bbef95a1e8ad90c822",
+    "recipeSha256": "6c7b34f5d60f824b523a6c6ac9ff9da4270558c7107abbc74f34f22bef954554",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50794829500",
+    "revision": "f19269bf081c6b811ddd146ab6bbfca1e5353841",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -93,7 +93,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · kore-cli",
-          "latencyMs": 17218
+          "latencyMs": 20820
         }
       ]
     },
@@ -122,7 +122,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Click Nova Setup to configure your API keys — {\"authMethods\":[{\"id\":\"kore-terminal-auth\",\"type\":\"terminal\",\"name\":\"Nova Setup\",\"description\":\"Complete interactive set…",
-          "latencyMs": 299
+          "latencyMs": 301
         }
       ]
     },
@@ -184,7 +184,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 2
+          "latencyMs": 3
         },
         {
           "method": "session/resume",
@@ -535,14 +535,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · kore-cli",
-      "latencyMs": 17218
+      "latencyMs": 20820
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Click Nova Setup to configure your API keys — {\"authMethods\":[{\"id\":\"kore-terminal-auth\",\"type\":\"terminal\",\"name\":\"Nova Setup\",\"description\":\"Complete interactive set…",
-      "latencyMs": 299
+      "latencyMs": 301
     },
     "set_mode": {
       "status": "blocked",
@@ -619,7 +619,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 2
+      "latencyMs": 3
     },
     "session/resume": {
       "status": "blocked",
@@ -753,29 +753,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-20T10:14:52.604Z",
+      "at": "2026-12-21T11:57:45.284Z",
       "outcome": "success",
-      "latencyMs": 17218
+      "latencyMs": 20820
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-20T10:15:09.882Z",
+      "at": "2026-12-21T11:58:06.162Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 299
+      "latencyMs": 301
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-20T10:15:10.192Z",
+      "at": "2026-12-21T11:58:06.472Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 3
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-20T10:15:10.203Z",
+      "at": "2026-12-21T11:58:06.484Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -810,10 +810,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 46077,
+      "port": 46465,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 20,
+      "relayed": 19,
       "drops": 0
     }
   }

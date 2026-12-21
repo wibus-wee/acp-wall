@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "kiro",
   "agentName": "Kiro CLI Agent",
-  "agentVersion": "3.11.0",
+  "agentVersion": "3.13.0",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -29,7 +29,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-20T10:14:27.692Z",
+  "probedAt": "2026-12-21T11:57:26.982Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -55,9 +55,9 @@
     "command": "${REPO_ROOT}/.cache/agents/kiro/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "9e85dee83af9df03bc56a3c24d4fd762ae854c788588e7d504afb946c6ddaee6",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50611779478",
-    "revision": "18ef7642577ba811d15937bbef95a1e8ad90c822",
+    "recipeSha256": "c5a4673796ef2490ed9060c67dd82e75387a18ac68e88d37ea7aea97e94c2d3f",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50794829500",
+    "revision": "f19269bf081c6b811ddd146ab6bbfca1e5353841",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -740,14 +740,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-20T10:14:27.647Z",
+      "at": "2026-12-21T11:57:26.923Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-20T10:14:27.687Z",
+      "at": "2026-12-21T11:57:26.976Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 1
@@ -755,10 +755,10 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-20T10:14:27.691Z",
+      "at": "2026-12-21T11:57:26.980Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 0
+      "latencyMs": 1
     }
   ],
   "scenarios": [],
@@ -790,7 +790,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 43339,
+      "port": 38127,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
