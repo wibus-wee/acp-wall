@@ -28,7 +28,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-21T11:55:39.215Z",
+  "probedAt": "2026-12-22T11:42:56.696Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -54,9 +54,9 @@
     "command": "${REPO_ROOT}/.cache/agents/corust-agent/agent",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "09efdec6b26160af52cb46263fe946b0eea5345c521b33c378aee1ffb3054a44",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/50794829500",
-    "revision": "f19269bf081c6b811ddd146ab6bbfca1e5353841",
+    "recipeSha256": "50aeb44a6c4781aaaadecdf292cb8cc010c3ba17b7031ca3d7ffe8af2de1c59e",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51048414065",
+    "revision": "63515919e637c66df7de607458f4b6ee472e2dec",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -107,7 +107,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required — authentication required",
-          "latencyMs": 8
+          "latencyMs": 0
         }
       ]
     },
@@ -528,7 +528,7 @@
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required — authentication required",
-      "latencyMs": 8
+      "latencyMs": 0
     },
     "set_mode": {
       "status": "blocked",
@@ -739,22 +739,22 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-21T11:55:39.168Z",
+      "at": "2026-12-22T11:42:56.631Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-21T11:55:39.204Z",
+      "at": "2026-12-22T11:42:56.690Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 8
+      "latencyMs": 0
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-21T11:55:39.214Z",
+      "at": "2026-12-22T11:42:56.694Z",
       "outcome": "success",
       "latencyMs": 0
     }
@@ -787,7 +787,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 36203,
+      "port": 41079,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
