@@ -28,7 +28,7 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-22T11:42:24.256Z",
+  "probedAt": "2026-12-23T11:33:28.761Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -54,9 +54,9 @@
     "command": "npx -y @augmentcode/auggie@1.3.1 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "93b6d4a4dc67c8840e787c79928c29c46cf52a60e136f467b4fd860e276645e5",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51048414065",
-    "revision": "63515919e637c66df7de607458f4b6ee472e2dec",
+    "recipeSha256": "e57e87a56a3c5e6786cc49bb28faf6b702b44d490e626a3a55d3f9e127549793",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51321806964",
+    "revision": "f6d1538c80eabfab9357d6767bba1bd5add43c33",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -78,7 +78,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · auggie",
-          "latencyMs": 3282
+          "latencyMs": 4089
         }
       ]
     },
@@ -106,7 +106,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: Run `auggie auth login` in your terminal, then retry.",
-          "latencyMs": 58
+          "latencyMs": 129
         }
       ]
     },
@@ -168,7 +168,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 1
+          "latencyMs": 2
         },
         {
           "method": "session/resume",
@@ -519,14 +519,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · auggie",
-      "latencyMs": 3282
+      "latencyMs": 4089
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: Run `auggie auth login` in your terminal, then retry.",
-      "latencyMs": 58
+      "latencyMs": 129
     },
     "set_mode": {
       "status": "blocked",
@@ -603,7 +603,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 1
+      "latencyMs": 2
     },
     "session/resume": {
       "status": "blocked",
@@ -736,29 +736,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-22T11:42:20.859Z",
+      "at": "2026-12-23T11:33:24.463Z",
       "outcome": "success",
-      "latencyMs": 3282
+      "latencyMs": 4089
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-22T11:42:24.181Z",
+      "at": "2026-12-23T11:33:28.609Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 58
+      "latencyMs": 129
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-22T11:42:24.247Z",
+      "at": "2026-12-23T11:33:28.747Z",
       "outcome": "success",
-      "latencyMs": 1
+      "latencyMs": 2
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-22T11:42:24.254Z",
+      "at": "2026-12-23T11:33:28.758Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -794,7 +794,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 34365,
+      "port": 43601,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 1,
