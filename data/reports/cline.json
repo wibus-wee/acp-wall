@@ -30,7 +30,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-23T11:33:41.790Z",
+  "probedAt": "2026-12-24T11:36:29.774Z",
   "state": "blocked",
   "summary": {
     "pass": 11,
@@ -56,9 +56,9 @@
     "command": "npx -y cline@3.0.62 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "6be2a72b6c8f97c44d5a6ffa748b90b327a2bb134b3208ce0f6d50dddb09ff65",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51321806964",
-    "revision": "f6d1538c80eabfab9357d6767bba1bd5add43c33",
+    "recipeSha256": "b8b96ed7331fb1970104df77bbc0c86d9524b880ed0c66f9925aa09021d2695b",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51576572228",
+    "revision": "d9adca5ac0ba4c75881e4258becb7f49cd54e57e",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -94,7 +94,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · cline",
-          "latencyMs": 1174
+          "latencyMs": 1022
         }
       ]
     },
@@ -121,7 +121,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 3
+          "latencyMs": 5
         }
       ]
     },
@@ -134,7 +134,7 @@
           "method": "session/load",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 6
+          "latencyMs": 7
         }
       ]
     },
@@ -241,7 +241,7 @@
           "status": "pass",
           "note": "Accepted mode selection act → plan",
           "advertised": true,
-          "latencyMs": 46
+          "latencyMs": 45
         }
       ]
     },
@@ -266,7 +266,7 @@
         {
           "method": "cancel",
           "status": "pass",
-          "note": "In-flight prompt returned cancelled after 46ms"
+          "note": "In-flight prompt returned cancelled after 67ms"
         }
       ]
     },
@@ -492,7 +492,7 @@
     "load:replay": "load:replay: Prior conversation text replayed for the same session",
     "set_mode": "set_mode: Accepted mode selection act → plan",
     "set_config": "set_config: Original value not offered; cannot safely restore",
-    "cancel": "cancel: In-flight prompt returned cancelled after 46ms",
+    "cancel": "cancel: In-flight prompt returned cancelled after 67ms",
     "logout": "logout: Not advertised; optional method not invoked",
     "message*": "update:message: 10 notification(s) observed",
     "tool_call*": "update:tool_call: 18 notification(s) observed",
@@ -511,18 +511,18 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · cline",
-      "latencyMs": 1174
+      "latencyMs": 1022
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 3
+      "latencyMs": 5
     },
     "set_mode": {
       "status": "pass",
       "note": "Accepted mode selection act → plan",
       "advertised": true,
-      "latencyMs": 46
+      "latencyMs": 45
     },
     "set_config": {
       "status": "na",
@@ -535,12 +535,12 @@
     },
     "cancel": {
       "status": "pass",
-      "note": "In-flight prompt returned cancelled after 46ms"
+      "note": "In-flight prompt returned cancelled after 67ms"
     },
     "session/load": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 6
+      "latencyMs": 7
     },
     "load:replay": {
       "status": "pass",
@@ -704,105 +704,105 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-23T11:33:38.521Z",
+      "at": "2026-12-24T11:36:27.121Z",
       "outcome": "success",
-      "latencyMs": 1174
+      "latencyMs": 1022
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-23T11:33:39.734Z",
+      "at": "2026-12-24T11:36:28.181Z",
       "outcome": "success",
-      "latencyMs": 3
+      "latencyMs": 5
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-23T11:33:39.767Z",
+      "at": "2026-12-24T11:36:28.211Z",
       "outcome": "success",
-      "latencyMs": 46
+      "latencyMs": 45
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-23T11:33:39.822Z",
+      "at": "2026-12-24T11:36:28.262Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 1
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-23T11:33:39.840Z",
+      "at": "2026-12-24T11:36:28.277Z",
       "outcome": "success",
-      "latencyMs": 904
+      "latencyMs": 630
     },
     {
       "method": "session/prompt",
       "scenario": "default:read",
-      "at": "2026-12-23T11:33:40.755Z",
+      "at": "2026-12-24T11:36:28.915Z",
       "outcome": "success",
-      "latencyMs": 94
+      "latencyMs": 56
     },
     {
       "method": "session/prompt",
       "scenario": "default:write",
-      "at": "2026-12-23T11:33:40.850Z",
+      "at": "2026-12-24T11:36:28.971Z",
       "outcome": "success",
-      "latencyMs": 140
+      "latencyMs": 64
     },
     {
       "method": "session/prompt",
       "scenario": "default:plan",
-      "at": "2026-12-23T11:33:40.990Z",
+      "at": "2026-12-24T11:36:29.035Z",
       "outcome": "success",
-      "latencyMs": 25
+      "latencyMs": 30
     },
     {
       "method": "session/prompt",
       "scenario": "cancel",
-      "at": "2026-12-23T11:33:41.015Z",
+      "at": "2026-12-24T11:36:29.066Z",
       "outcome": "success",
-      "latencyMs": 46
+      "latencyMs": 67
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-23T11:33:41.073Z",
+      "at": "2026-12-24T11:36:29.143Z",
       "outcome": "success",
-      "latencyMs": 6
+      "latencyMs": 7
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-23T11:33:41.092Z",
+      "at": "2026-12-24T11:36:29.166Z",
       "outcome": "success",
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:image",
-      "at": "2026-12-23T11:33:41.093Z",
+      "at": "2026-12-24T11:36:29.167Z",
       "outcome": "success",
-      "latencyMs": 139
+      "latencyMs": 41
     },
     {
       "method": "session/new",
       "scenario": "mcp:stdio:default",
-      "at": "2026-12-23T11:33:41.234Z",
+      "at": "2026-12-24T11:36:29.209Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 8
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:stdio:default",
-      "at": "2026-12-23T11:33:41.237Z",
+      "at": "2026-12-24T11:36:29.218Z",
       "outcome": "success",
-      "latencyMs": 49
+      "latencyMs": 52
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-23T11:33:41.787Z",
+      "at": "2026-12-24T11:36:29.772Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -810,7 +810,7 @@
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-23T11:33:41.788Z",
+      "at": "2026-12-24T11:36:29.773Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -818,7 +818,7 @@
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-23T11:33:41.788Z",
+      "at": "2026-12-24T11:36:29.773Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -828,7 +828,7 @@
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "1798025619736_iXeRJ_cli",
+      "sessionId": "1798112188185_m8wVD_cli",
       "configuration": {
         "provider": "openai-compatible",
         "model": "gpt-4o",
@@ -869,7 +869,7 @@
     {
       "id": "default:read",
       "profile": "default",
-      "sessionId": "1798025619736_iXeRJ_cli",
+      "sessionId": "1798112188185_m8wVD_cli",
       "configuration": {
         "provider": "openai-compatible",
         "model": "gpt-4o",
@@ -896,7 +896,7 @@
       "tools": [
         {
           "id": "call_probe_2",
-          "name": "read_files: {\"files\":[{\"path\":\"/tmp/acp-probe-sV0Hip/PROBE_CANARY.txt...",
+          "name": "read_files: {\"files\":[{\"path\":\"/tmp/acp-probe-aFI4GJ/PROBE_CANARY.txt...",
           "status": "completed"
         }
       ],
@@ -910,7 +910,7 @@
     {
       "id": "default:write",
       "profile": "default",
-      "sessionId": "1798025619736_iXeRJ_cli",
+      "sessionId": "1798112188185_m8wVD_cli",
       "configuration": {
         "provider": "openai-compatible",
         "model": "gpt-4o",
@@ -937,7 +937,7 @@
       "tools": [
         {
           "id": "call_probe_3",
-          "name": "apply_patch: {\"input\":\"*** Begin Patch\\n*** Add File: /tmp/acp-probe-s...",
+          "name": "apply_patch: {\"input\":\"*** Begin Patch\\n*** Add File: /tmp/acp-probe-a...",
           "status": "completed"
         }
       ],
@@ -951,7 +951,7 @@
     {
       "id": "default:plan",
       "profile": "default",
-      "sessionId": "1798025619736_iXeRJ_cli",
+      "sessionId": "1798112188185_m8wVD_cli",
       "configuration": {
         "provider": "openai-compatible",
         "model": "gpt-4o",
@@ -984,7 +984,7 @@
     {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "1798025621092_mejWQ_cli",
+      "sessionId": "1798112189166_aETbo_cli",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1010,7 +1010,7 @@
     {
       "id": "mcp:stdio:default",
       "profile": "default",
-      "sessionId": "1798025621236_BRgEH_cli",
+      "sessionId": "1798112189217_qFx-f_cli",
       "configuration": {
         "provider": "openai-compatible",
         "model": "gpt-4o",
@@ -1040,7 +1040,9 @@
           "mcp: no matching tool offered"
         ]
       },
-      "diagnostics": [],
+      "diagnostics": [
+        "DeprecationWarning: AI SDK Warning (openai-compatible.chat / gpt-4o): Deprecated: \"providerOptions key 'openai-compatible'\". Use 'openaiCompatible' instead.\n      at iX (/$bunfs/root/chunk-bkyx34xg.js:26:46952)\n      at J0 (/$bunfs/root/chunk-bkyx34xg.js:26:47251)\n      at transform (/$bunfs/root/chunk-bkyx34xg.js:44:43027)\n\nDeprecationWarning: AI SDK Warning (openai-compatible.chat / gpt-4o): Deprecated: \"providerOptions key 'openai-compatible'\". Use 'openaiCompatible' instead.\n      at iX (/$bunfs/root/chunk-bkyx34xg.js:26:46952)\n      at J0 (/$bunfs/root/chunk-bkyx34xg.js:26:47251)\n      at transform (/$bunfs/root/chunk-bkyx34xg.js:44:43027)"
+      ],
       "mcpEvents": []
     }
   ],
@@ -1086,7 +1088,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 37821,
+      "port": 35317,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 18,
