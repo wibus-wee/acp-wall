@@ -32,7 +32,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-25T11:41:02.319Z",
+  "probedAt": "2026-12-26T11:06:12.316Z",
   "state": "blocked",
   "summary": {
     "pass": 4,
@@ -58,9 +58,9 @@
     "command": "npx -y @smbcloud/sigit@1.5.10 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "cda413c560f6d0bbb97453335ee54e993c3129f1a158a588a43d3574bdcea443",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51778770676",
-    "revision": "3126091566a6bb8def4e9990e1386fec416eee46",
+    "recipeSha256": "4eb2c01fba79340711cc48f6a63c158b91585449ca0348e84007d367d3854d9a",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51938186288",
+    "revision": "5185e04128842eba28c22b95ebd966fe6caf55ae",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -82,7 +82,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · sigit",
-          "latencyMs": 3327
+          "latencyMs": 3177
         }
       ]
     },
@@ -109,7 +109,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 54
+          "latencyMs": 70
         }
       ]
     },
@@ -124,7 +124,7 @@
           "reason": "timeout",
           "note": "session/load timed out after 15000ms",
           "advertised": true,
-          "latencyMs": 15015
+          "latencyMs": 15016
         }
       ]
     },
@@ -209,7 +209,7 @@
           "reason": "timeout",
           "note": "session/fork timed out after 15000ms",
           "advertised": true,
-          "latencyMs": 15005
+          "latencyMs": 15004
         }
       ]
     },
@@ -252,7 +252,7 @@
           "errorCode": -32603,
           "note": "model loader thread crashed",
           "advertised": true,
-          "latencyMs": 111
+          "latencyMs": 87
         }
       ]
     },
@@ -521,12 +521,12 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · sigit",
-      "latencyMs": 3327
+      "latencyMs": 3177
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 54
+      "latencyMs": 70
     },
     "set_mode": {
       "status": "na",
@@ -539,7 +539,7 @@
       "errorCode": -32603,
       "note": "model loader thread crashed",
       "advertised": true,
-      "latencyMs": 111
+      "latencyMs": 87
     },
     "session/prompt": {
       "status": "na",
@@ -558,7 +558,7 @@
       "reason": "timeout",
       "note": "session/load timed out after 15000ms",
       "advertised": true,
-      "latencyMs": 15015
+      "latencyMs": 15016
     },
     "load:replay": {
       "status": "blocked",
@@ -571,7 +571,7 @@
       "reason": "timeout",
       "note": "session/fork timed out after 15000ms",
       "advertised": true,
-      "latencyMs": 15005
+      "latencyMs": 15004
     },
     "prompt:image": {
       "status": "na",
@@ -736,29 +736,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-25T11:39:58.674Z",
+      "at": "2026-12-26T11:05:08.838Z",
       "outcome": "success",
-      "latencyMs": 3327
+      "latencyMs": 3177
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-25T11:40:02.042Z",
+      "at": "2026-12-26T11:05:12.055Z",
       "outcome": "success",
-      "latencyMs": 54
+      "latencyMs": 70
     },
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-25T11:40:02.114Z",
+      "at": "2026-12-26T11:05:12.143Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 111
+      "latencyMs": 87
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-25T11:40:02.244Z",
+      "at": "2026-12-26T11:05:12.248Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 30005
@@ -766,23 +766,23 @@
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-25T11:40:32.277Z",
+      "at": "2026-12-26T11:05:42.274Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 15015
+      "latencyMs": 15016
     },
     {
       "method": "session/fork",
       "scenario": "session/fork",
-      "at": "2026-12-25T11:40:47.309Z",
+      "at": "2026-12-26T11:05:57.308Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 15005
+      "latencyMs": 15004
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-25T11:41:02.316Z",
+      "at": "2026-12-26T11:06:12.314Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -790,7 +790,7 @@
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-25T11:41:02.317Z",
+      "at": "2026-12-26T11:06:12.315Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -798,7 +798,7 @@
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-25T11:41:02.317Z",
+      "at": "2026-12-26T11:06:12.315Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -808,7 +808,7 @@
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "e71dd21f-21e0-4e6b-bd3c-4e02e0e8f3d5",
+      "sessionId": "ba0859a3-2841-4349-aa97-cd4a785669c5",
       "configuration": {
         "sigit-model": "bartowski/Qwen2.5-3B-Instruct-GGUF",
         "sigit-local-inference": "local-inference-on",
@@ -832,7 +832,7 @@
       ],
       "tools": [
         {
-          "id": "startup-load-163acdd7-5e05-4745-ae7a-4778425884dc",
+          "id": "startup-load-d2ad3ed8-841f-4d7e-816f-02c26cede61e",
           "name": "✓ Qwen 2.5 3B downloaded and loaded",
           "status": "completed"
         }
@@ -885,10 +885,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 34877,
+      "port": 34963,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 9,
+      "relayed": 10,
       "drops": 0
     }
   }
