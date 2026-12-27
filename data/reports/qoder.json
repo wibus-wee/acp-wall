@@ -39,7 +39,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-26T11:05:18.646Z",
+  "probedAt": "2026-12-27T11:16:45.664Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -65,9 +65,9 @@
     "command": "npx -y @qoder-ai/qodercli@1.2.6 --acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "982a8e4816ba39f7e09b0efb0501c0992405348288f35d8a0d3da0039f205427",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51938186288",
-    "revision": "5185e04128842eba28c22b95ebd966fe6caf55ae",
+    "recipeSha256": "ce331383d5fdf57931761d8747a421361b99c38582b4b081eeafcde7b6f4e33e",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52099820102",
+    "revision": "03cab0c0d6de5b261a44592b9b2eb3aee557fd82",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -89,7 +89,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · qoder-cli",
-          "latencyMs": 3841
+          "latencyMs": 4497
         }
       ]
     },
@@ -118,7 +118,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-          "latencyMs": 363
+          "latencyMs": 297
         }
       ]
     },
@@ -534,14 +534,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · qoder-cli",
-      "latencyMs": 3841
+      "latencyMs": 4497
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: identity.job.exchange failed: HTTP 400",
-      "latencyMs": 363
+      "latencyMs": 297
     },
     "set_mode": {
       "status": "blocked",
@@ -755,22 +755,22 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-26T11:05:14.180Z",
+      "at": "2026-12-27T11:16:40.600Z",
       "outcome": "success",
-      "latencyMs": 3841
+      "latencyMs": 4497
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-26T11:05:18.061Z",
+      "at": "2026-12-27T11:16:45.147Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 363
+      "latencyMs": 297
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-26T11:05:18.431Z",
+      "at": "2026-12-27T11:16:45.450Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 211
@@ -778,10 +778,10 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-26T11:05:18.644Z",
+      "at": "2026-12-27T11:16:45.663Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 0
     }
   ],
   "scenarios": [],
@@ -815,10 +815,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 38685,
+      "port": 41609,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 15,
+      "relayed": 12,
       "drops": 12
     }
   }

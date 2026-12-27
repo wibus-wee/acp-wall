@@ -22,17 +22,17 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-26T11:05:26.560Z",
+  "probedAt": "2026-12-27T11:16:58.354Z",
   "state": "measured",
   "summary": {
-    "pass": 11,
+    "pass": 10,
     "observed": 0,
     "blocked": 0,
     "unsupported": 0,
     "fail": 0,
     "partial": 0,
     "error": 0,
-    "na": 24,
+    "na": 25,
     "mixed": 0,
     "legacy": 0,
     "total": 35
@@ -48,9 +48,9 @@
     "command": "${REPO_ROOT}/.cache/agents/stakpak/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "c5b9165f06c4a7f446eaf93258e955484df4b090a1362c21b8d2b6d0d1f3d4df",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/51938186288",
-    "revision": "5185e04128842eba28c22b95ebd966fe6caf55ae",
+    "recipeSha256": "1b03ae3dfa581e5db96756c00f07ece72d49100042cf4b66b7798cbf8928f7fe",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52099820102",
+    "revision": "03cab0c0d6de5b261a44592b9b2eb3aee557fd82",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -58,29 +58,29 @@
     "mockRequests": 12,
     "modelEvidence": {
       "seenTools": [
-        "stakpak__view",
-        "stakpak__wait_for_tasks",
-        "stakpak__run_command",
-        "stakpak__search_docs",
-        "stakpak__view_web_page",
-        "stakpak__get_task_details",
-        "stakpak__dynamic_subagent_task",
-        "stakpak__ask_user",
-        "stakpak__generate_password",
+        "stakpak__create",
         "stakpak__run_remote_command",
-        "stakpak__run_remote_command_task",
-        "stakpak__cancel_task",
+        "stakpak__get_task_details",
         "stakpak__get_all_tasks",
         "stakpak__remove",
+        "stakpak__wait_for_tasks",
+        "stakpak__view_web_page",
         "stakpak__load_skill",
-        "stakpak__create",
-        "stakpak__str_replace",
+        "stakpak__run_remote_command_task",
         "stakpak__run_command_task",
+        "stakpak__cancel_task",
+        "stakpak__generate_password",
+        "stakpak__search_docs",
+        "stakpak__dynamic_subagent_task",
+        "stakpak__str_replace",
+        "stakpak__run_command",
+        "stakpak__ask_user",
+        "stakpak__view",
         "stakpak__resume_subagent_task"
       ],
       "issuedTools": [
-        "stakpak__run_command",
-        "stakpak__view"
+        "stakpak__run_remote_command",
+        "stakpak__view_web_page"
       ],
       "skippedCalls": [
         "write: no matching tool offered",
@@ -101,7 +101,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · stakpak",
-          "latencyMs": 2069
+          "latencyMs": 2264
         }
       ]
     },
@@ -127,7 +127,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 8
+          "latencyMs": 9
         }
       ]
     },
@@ -334,7 +334,7 @@
         {
           "method": "request_permission",
           "status": "pass",
-          "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+          "note": "2 client request(s) observed with simulated client replies; see scenarios for conditions"
         }
       ]
     },
@@ -367,12 +367,13 @@
     {
       "key": "fs/*",
       "scope": "observation",
-      "status": "mixed",
+      "status": "na",
       "items": [
         {
           "method": "fs/read_text_file",
-          "status": "pass",
-          "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+          "status": "na",
+          "reason": "no-client-callback",
+          "note": "No client request observed; internal tools and policy choices are permitted"
         },
         {
           "method": "fs/write_text_file",
@@ -501,10 +502,10 @@
     "message*": "update:message: 9 notification(s) observed",
     "tool_call*": "update:tool_call: 6 notification(s) observed",
     "usage": "update:usage: No matching notifications observed; see scenario stimuli",
-    "permission": "request_permission: 1 client request(s) observed with simulated client replies; see scenarios for conditions",
+    "permission": "request_permission: 2 client request(s) observed with simulated client replies; see scenarios for conditions",
     "plan": "update:plan: No matching notifications observed; see scenario stimuli",
     "slash_cmds": "update:commands: No matching notifications observed; see scenario stimuli",
-    "fs/*": "fs/read_text_file: 1 client request(s) observed with simulated client replies; see scenarios for conditions · fs/write_text_file: No valid matching model tool stimulus could be issued",
+    "fs/*": "fs/read_text_file: No client request observed; internal tools and policy choices are permitted · fs/write_text_file: No valid matching model tool stimulus could be issued",
     "terminal/*": "terminal/*: No client request observed; internal tools and policy choices are permitted",
     "elicitation": "elicitation: No controlled elicitation scenario configured",
     "providers": "providers/list: Not advertised; optional method not invoked · providers/set: Provider mutation not exercised in discovery · providers/disable: Provider mutation not exercised in discovery",
@@ -515,12 +516,12 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · stakpak",
-      "latencyMs": 2069
+      "latencyMs": 2264
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 8
+      "latencyMs": 9
     },
     "set_mode": {
       "status": "na",
@@ -632,8 +633,9 @@
       "advertised": true
     },
     "fs/read_text_file": {
-      "status": "pass",
-      "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+      "status": "na",
+      "reason": "no-client-callback",
+      "note": "No client request observed; internal tools and policy choices are permitted"
     },
     "fs/write_text_file": {
       "status": "na",
@@ -647,7 +649,7 @@
     },
     "request_permission": {
       "status": "pass",
-      "note": "1 client request(s) observed with simulated client replies; see scenarios for conditions"
+      "note": "2 client request(s) observed with simulated client replies; see scenarios for conditions"
     },
     "elicitation": {
       "status": "na",
@@ -704,154 +706,154 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-26T11:05:20.819Z",
+      "at": "2026-12-27T11:16:51.480Z",
       "outcome": "success",
-      "latencyMs": 2069
+      "latencyMs": 2264
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-26T11:05:22.925Z",
+      "at": "2026-12-27T11:16:53.792Z",
       "outcome": "success",
-      "latencyMs": 8
+      "latencyMs": 9
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-26T11:05:22.958Z",
+      "at": "2026-12-27T11:16:53.835Z",
       "outcome": "success",
-      "latencyMs": 1951
+      "latencyMs": 2495
     },
     {
       "method": "session/prompt",
       "scenario": "default:read",
-      "at": "2026-12-26T11:05:24.915Z",
+      "at": "2026-12-27T11:16:56.338Z",
       "outcome": "success",
-      "latencyMs": 29
+      "latencyMs": 377
     },
     {
       "method": "session/prompt",
       "scenario": "default:write",
-      "at": "2026-12-26T11:05:24.944Z",
+      "at": "2026-12-27T11:16:56.715Z",
       "outcome": "success",
-      "latencyMs": 5
+      "latencyMs": 22
     },
     {
       "method": "session/prompt",
       "scenario": "default:plan",
-      "at": "2026-12-26T11:05:24.950Z",
+      "at": "2026-12-27T11:16:56.737Z",
       "outcome": "success",
-      "latencyMs": 4
+      "latencyMs": 7
     },
     {
       "method": "session/prompt",
       "scenario": "cancel",
-      "at": "2026-12-26T11:05:24.955Z",
+      "at": "2026-12-27T11:16:56.744Z",
       "outcome": "success",
       "latencyMs": 31
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-26T11:05:24.995Z",
+      "at": "2026-12-27T11:16:56.787Z",
       "outcome": "success",
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "session/load",
       "scenario": "load:replay:2",
-      "at": "2026-12-26T11:05:25.003Z",
+      "at": "2026-12-27T11:16:56.799Z",
       "outcome": "success",
       "latencyMs": 0
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-26T11:05:25.003Z",
+      "at": "2026-12-27T11:16:56.800Z",
       "outcome": "success",
       "latencyMs": 3
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:image",
-      "at": "2026-12-26T11:05:25.006Z",
+      "at": "2026-12-27T11:16:56.803Z",
       "outcome": "success",
-      "latencyMs": 8
+      "latencyMs": 7
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-26T11:05:25.014Z",
+      "at": "2026-12-27T11:16:56.810Z",
       "outcome": "success",
-      "latencyMs": 2
+      "latencyMs": 3
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:embedded-context",
-      "at": "2026-12-26T11:05:25.017Z",
+      "at": "2026-12-27T11:16:56.813Z",
       "outcome": "success",
-      "latencyMs": 4
+      "latencyMs": 6
     },
     {
       "method": "session/new",
       "scenario": "mcp:stdio:default",
-      "at": "2026-12-26T11:05:25.023Z",
+      "at": "2026-12-27T11:16:56.821Z",
       "outcome": "success",
       "latencyMs": 2
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:stdio:default",
-      "at": "2026-12-26T11:05:25.025Z",
+      "at": "2026-12-27T11:16:56.823Z",
       "outcome": "success",
-      "latencyMs": 5
+      "latencyMs": 6
     },
     {
       "method": "session/new",
       "scenario": "mcp:http:default",
-      "at": "2026-12-26T11:05:25.532Z",
+      "at": "2026-12-27T11:16:57.330Z",
       "outcome": "success",
       "latencyMs": 3
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:http:default",
-      "at": "2026-12-26T11:05:25.535Z",
+      "at": "2026-12-27T11:16:57.334Z",
       "outcome": "success",
-      "latencyMs": 11
+      "latencyMs": 6
     },
     {
       "method": "session/new",
       "scenario": "mcp:sse:default",
-      "at": "2026-12-26T11:05:26.047Z",
+      "at": "2026-12-27T11:16:57.841Z",
       "outcome": "success",
-      "latencyMs": 4
+      "latencyMs": 3
     },
     {
       "method": "session/prompt",
       "scenario": "mcp:sse:default",
-      "at": "2026-12-26T11:05:26.051Z",
+      "at": "2026-12-27T11:16:57.845Z",
       "outcome": "success",
       "latencyMs": 6
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-26T11:05:26.559Z",
+      "at": "2026-12-27T11:16:58.352Z",
       "outcome": "success",
       "latencyMs": 0
     },
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-26T11:05:26.559Z",
+      "at": "2026-12-27T11:16:58.352Z",
       "outcome": "success",
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-26T11:05:26.559Z",
+      "at": "2026-12-27T11:16:58.353Z",
       "outcome": "success",
       "latencyMs": 0
     }
@@ -860,7 +862,7 @@
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "7df97558-6add-44b0-9098-60883861a26b",
+      "sessionId": "429ec369-5093-4b9c-8792-ffb75f127fd5",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -880,14 +882,14 @@
       ],
       "tools": [
         {
-          "id": "toolu_359527e97b17426da3585c5dd6610cd0",
-          "name": "Run command cat PROBE_CANARY.txt",
+          "id": "toolu_a04440b7c46e4a5d84fe36d7c52cfd40",
+          "name": "Run remote command on acp-probe: cat PROBE_CANARY.txt",
           "status": "completed"
         }
       ],
       "model": {
         "issuedTools": [
-          "stakpak__run_command"
+          "stakpak__run_remote_command"
         ],
         "skippedCalls": []
       }
@@ -895,17 +897,17 @@
     {
       "id": "default:read",
       "profile": "default",
-      "sessionId": "7df97558-6add-44b0-9098-60883861a26b",
+      "sessionId": "429ec369-5093-4b9c-8792-ffb75f127fd5",
       "configuration": {},
       "result": {
         "status": "pass",
         "note": "Prompt response received; tool outcomes and callbacks are recorded separately"
       },
       "callbacks": {
-        "fs/read_text_file": 1,
+        "fs/read_text_file": 0,
         "fs/write_text_file": 0,
         "terminal/*": 0,
-        "request_permission": 0,
+        "request_permission": 1,
         "elicitation": 0
       },
       "notifications": [
@@ -915,14 +917,14 @@
       ],
       "tools": [
         {
-          "id": "toolu_dbd97aa839da4c7e9d19899cdecee7f7",
-          "name": "Read ./PROBE_CANARY.txt",
+          "id": "toolu_7c33fcdf4b884933b2c9e1b3046f1c28",
+          "name": "View Web Page",
           "status": "completed"
         }
       ],
       "model": {
         "issuedTools": [
-          "stakpak__view"
+          "stakpak__view_web_page"
         ],
         "skippedCalls": []
       }
@@ -930,7 +932,7 @@
     {
       "id": "default:write",
       "profile": "default",
-      "sessionId": "7df97558-6add-44b0-9098-60883861a26b",
+      "sessionId": "429ec369-5093-4b9c-8792-ffb75f127fd5",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -957,7 +959,7 @@
     {
       "id": "default:plan",
       "profile": "default",
-      "sessionId": "7df97558-6add-44b0-9098-60883861a26b",
+      "sessionId": "429ec369-5093-4b9c-8792-ffb75f127fd5",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -984,7 +986,7 @@
     {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "0f2112ab-cc1d-4948-8553-a0d4f24d4cc4",
+      "sessionId": "3fad34ce-620b-47f7-9ae2-cdfec33878b2",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1009,7 +1011,7 @@
     {
       "id": "prompt:embedded-context",
       "profile": "default",
-      "sessionId": "8e7167cb-34f5-4367-923c-806a1c883c56",
+      "sessionId": "91208450-5679-4395-b7f0-b70cd6d73e4b",
       "configuration": {},
       "result": {
         "status": "pass",
@@ -1034,7 +1036,7 @@
     {
       "id": "mcp:stdio:default",
       "profile": "default",
-      "sessionId": "aa668432-149b-410a-bf12-5af9a9af8771",
+      "sessionId": "b077bb5f-3737-4024-9fe1-9eacbca284ad",
       "configuration": {},
       "result": {
         "status": "na",
@@ -1064,7 +1066,7 @@
     {
       "id": "mcp:http:default",
       "profile": "default",
-      "sessionId": "26a08bae-5e14-4d82-9320-eddd7e8e09fa",
+      "sessionId": "9782aedd-7ecd-4cc0-bf8b-283e7e23b80d",
       "configuration": {},
       "result": {
         "status": "na",
@@ -1094,7 +1096,7 @@
     {
       "id": "mcp:sse:default",
       "profile": "default",
-      "sessionId": "51226988-da6a-47a2-95eb-e18da81ca9c3",
+      "sessionId": "85825345-8f93-49cd-a7b5-dc6d462cdf12",
       "configuration": {},
       "result": {
         "status": "na",
@@ -1126,8 +1128,8 @@
     "not-advertised": 10,
     "not-triggered": 4,
     "no-alternative": 1,
+    "no-client-callback": 2,
     "stimulus-unavailable": 1,
-    "no-client-callback": 1,
     "not-run": 4,
     "fixture-not-contacted": 3
   },
@@ -1161,10 +1163,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 40049,
+      "port": 34623,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 5,
+      "relayed": 6,
       "drops": 0
     }
   }
