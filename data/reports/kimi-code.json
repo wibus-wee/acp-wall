@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "kimi-code",
   "agentName": "Kimi Code CLI",
-  "agentVersion": "2.11.0",
+  "agentVersion": "2.11.1",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -44,7 +44,7 @@
           "terminal-auth": {
             "type": "terminal",
             "label": "Login with Kimi account",
-            "command": "/home/runner/.npm/_npx/f3302f981f0e10b9/node_modules/.bin/kimi",
+            "command": "/home/runner/.npm/_npx/0c4460c3bd9a0ae7/node_modules/.bin/kimi",
             "args": [
               "login"
             ],
@@ -54,7 +54,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-27T11:15:42.848Z",
+  "probedAt": "2026-12-28T13:18:05.876Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -77,12 +77,12 @@
     "client": "simulated",
     "platform": "linux-x64",
     "node": "v24.24.0",
-    "command": "npx -y @moonshot-ai/kimi-code@2.11.0 acp",
+    "command": "npx -y @moonshot-ai/kimi-code@2.11.1 acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "2405b0688ae6fdf6e15956afe8906387a92d550c83f1784b2cfe55156ffd94cd",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52099820102",
-    "revision": "03cab0c0d6de5b261a44592b9b2eb3aee557fd82",
+    "recipeSha256": "026bc3c137195f15e09415cedc7693f7730e577ff34f2defe3ee91745a25bc85",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52302645087",
+    "revision": "fe77a7d47991d8c8a9fd4b2a89b0765a9caea038",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -104,7 +104,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · Kimi Code CLI",
-          "latencyMs": 1360
+          "latencyMs": 1661
         }
       ]
     },
@@ -133,7 +133,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required",
-          "latencyMs": 4
+          "latencyMs": 5
         }
       ]
     },
@@ -195,7 +195,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 92
+          "latencyMs": 25
         },
         {
           "method": "session/resume",
@@ -546,14 +546,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · Kimi Code CLI",
-      "latencyMs": 1360
+      "latencyMs": 1661
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required",
-      "latencyMs": 4
+      "latencyMs": 5
     },
     "set_mode": {
       "status": "blocked",
@@ -630,7 +630,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 92
+      "latencyMs": 25
     },
     "session/resume": {
       "status": "blocked",
@@ -764,29 +764,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-27T11:15:41.338Z",
+      "at": "2026-12-28T13:18:04.106Z",
       "outcome": "success",
-      "latencyMs": 1360
+      "latencyMs": 1661
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-27T11:15:42.738Z",
+      "at": "2026-12-28T13:18:05.822Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 4
+      "latencyMs": 5
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-27T11:15:42.747Z",
+      "at": "2026-12-28T13:18:05.839Z",
       "outcome": "success",
-      "latencyMs": 92
+      "latencyMs": 25
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-27T11:15:42.846Z",
+      "at": "2026-12-28T13:18:05.874Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -824,10 +824,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 33209,
+      "port": 40281,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 1,
+      "relayed": 2,
       "drops": 0
     }
   }
