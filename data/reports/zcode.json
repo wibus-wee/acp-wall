@@ -53,7 +53,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-28T13:19:37.625Z",
+  "probedAt": "2026-12-29T12:44:15.762Z",
   "state": "blocked",
   "summary": {
     "pass": 3,
@@ -79,9 +79,9 @@
     "command": "npx -y acp-extension-zcode@0.38.0",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "205a637e1bea8b5a1ed0398e113a412de033cae09a3872f8280a1c51a8d2353f",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52302645087",
-    "revision": "fe77a7d47991d8c8a9fd4b2a89b0765a9caea038",
+    "recipeSha256": "794d8c220577a92cb77d70da15b106f6ea151295727322dfa45722f6d731fb0d",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52522524850",
+    "revision": "e62d982c456cee687c94cf255e8e15e7ea5929d3",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -103,7 +103,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · acp-extension-zcode",
-          "latencyMs": 325
+          "latencyMs": 329
         }
       ]
     },
@@ -130,7 +130,7 @@
           "method": "session/new",
           "status": "pass",
           "note": "Created a session without additional MCP dependencies",
-          "latencyMs": 3
+          "latencyMs": 4
         }
       ]
     },
@@ -146,7 +146,7 @@
           "errorCode": -32603,
           "note": "Internal error — zcode create failed: zcode backend reader exited (backend dead)",
           "advertised": true,
-          "latencyMs": 6
+          "latencyMs": 5
         }
       ]
     },
@@ -161,7 +161,7 @@
           "reason": "request-rejected",
           "errorCode": -32603,
           "note": "Internal error — zcode create failed: zcode backend reader exited (backend dead)",
-          "latencyMs": 36
+          "latencyMs": 34
         }
       ]
     },
@@ -238,7 +238,7 @@
           "errorCode": -32603,
           "note": "Internal error — zcode create failed: zcode backend reader exited (backend dead)",
           "advertised": true,
-          "latencyMs": 4
+          "latencyMs": 5
         }
       ]
     },
@@ -284,7 +284,7 @@
           "errorCode": -32603,
           "note": "Internal error — zcode create failed: zcode backend reader exited (backend dead)",
           "advertised": true,
-          "latencyMs": 7
+          "latencyMs": 5
         }
       ]
     },
@@ -555,12 +555,12 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · acp-extension-zcode",
-      "latencyMs": 325
+      "latencyMs": 329
     },
     "session/new": {
       "status": "pass",
       "note": "Created a session without additional MCP dependencies",
-      "latencyMs": 3
+      "latencyMs": 4
     },
     "set_mode": {
       "status": "observed",
@@ -576,14 +576,14 @@
       "errorCode": -32603,
       "note": "Internal error — zcode create failed: zcode backend reader exited (backend dead)",
       "advertised": true,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     "session/prompt": {
       "status": "observed",
       "reason": "request-rejected",
       "errorCode": -32603,
       "note": "Internal error — zcode create failed: zcode backend reader exited (backend dead)",
-      "latencyMs": 36
+      "latencyMs": 34
     },
     "cancel": {
       "status": "blocked",
@@ -597,7 +597,7 @@
       "errorCode": -32603,
       "note": "Internal error — zcode create failed: zcode backend reader exited (backend dead)",
       "advertised": true,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     "load:replay": {
       "status": "blocked",
@@ -611,7 +611,7 @@
       "errorCode": -32603,
       "note": "Internal error — zcode create failed: zcode backend reader exited (backend dead)",
       "advertised": true,
-      "latencyMs": 4
+      "latencyMs": 5
     },
     "prompt:image": {
       "status": "observed",
@@ -782,21 +782,21 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-28T13:19:37.110Z",
+      "at": "2026-12-29T12:44:15.251Z",
       "outcome": "success",
-      "latencyMs": 325
+      "latencyMs": 329
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-28T13:19:37.471Z",
+      "at": "2026-12-29T12:44:15.614Z",
       "outcome": "success",
-      "latencyMs": 3
+      "latencyMs": 4
     },
     {
       "method": "session/set_mode",
       "scenario": "set_mode",
-      "at": "2026-12-28T13:19:37.495Z",
+      "at": "2026-12-29T12:44:15.639Z",
       "outcome": "error",
       "errorCode": -32603,
       "latencyMs": 9
@@ -804,46 +804,46 @@
     {
       "method": "session/set_config_option",
       "scenario": "set_config",
-      "at": "2026-12-28T13:19:37.509Z",
+      "at": "2026-12-29T12:44:15.654Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 7
+      "latencyMs": 5
     },
     {
       "method": "session/prompt",
       "scenario": "default:exec",
-      "at": "2026-12-28T13:19:37.530Z",
+      "at": "2026-12-29T12:44:15.672Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 36
+      "latencyMs": 34
     },
     {
       "method": "session/load",
       "scenario": "load:replay:1",
-      "at": "2026-12-28T13:19:37.576Z",
+      "at": "2026-12-29T12:44:15.714Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 6
+      "latencyMs": 5
     },
     {
       "method": "session/fork",
       "scenario": "session/fork",
-      "at": "2026-12-28T13:19:37.591Z",
+      "at": "2026-12-29T12:44:15.729Z",
       "outcome": "error",
       "errorCode": -32603,
-      "latencyMs": 4
+      "latencyMs": 5
     },
     {
       "method": "session/new",
       "scenario": "prompt-content",
-      "at": "2026-12-28T13:19:37.596Z",
+      "at": "2026-12-29T12:44:15.734Z",
       "outcome": "success",
-      "latencyMs": 0
+      "latencyMs": 1
     },
     {
       "method": "session/prompt",
       "scenario": "prompt:image",
-      "at": "2026-12-28T13:19:37.597Z",
+      "at": "2026-12-29T12:44:15.735Z",
       "outcome": "error",
       "errorCode": -32603,
       "latencyMs": 4
@@ -851,7 +851,7 @@
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-28T13:19:37.606Z",
+      "at": "2026-12-29T12:44:15.744Z",
       "outcome": "error",
       "errorCode": -32603,
       "latencyMs": 4
@@ -859,14 +859,14 @@
     {
       "method": "session/new",
       "scenario": "session-mgmt",
-      "at": "2026-12-28T13:19:37.610Z",
+      "at": "2026-12-29T12:44:15.748Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/resume",
       "scenario": "session-mgmt",
-      "at": "2026-12-28T13:19:37.618Z",
+      "at": "2026-12-29T12:44:15.755Z",
       "outcome": "error",
       "errorCode": -32603,
       "latencyMs": 4
@@ -874,14 +874,14 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-28T13:19:37.623Z",
+      "at": "2026-12-29T12:44:15.760Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "_lody/subagents/list",
       "scenario": "lody",
-      "at": "2026-12-28T13:19:37.624Z",
+      "at": "2026-12-29T12:44:15.761Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -889,7 +889,7 @@
     {
       "method": "_lody/session/history/read",
       "scenario": "lody",
-      "at": "2026-12-28T13:19:37.624Z",
+      "at": "2026-12-29T12:44:15.761Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 0
@@ -899,7 +899,7 @@
     {
       "id": "default:exec",
       "profile": "default",
-      "sessionId": "919616ec-7e46-4695-9b4e-5f8d2ff6c693",
+      "sessionId": "fba97196-1cd2-476f-9f3e-bd23fe77f3bf",
       "configuration": {
         "model": "builtin:bigmodel-coding-plan\\GLM-5.3",
         "mode": "yolo",
@@ -930,7 +930,7 @@
     {
       "id": "prompt:image",
       "profile": "default",
-      "sessionId": "39eab909-f291-48df-8e64-4d517e7e50e5",
+      "sessionId": "8aa9f8be-8aeb-4ee1-b741-bbef0fba9fd3",
       "configuration": {},
       "result": {
         "status": "observed",
@@ -1010,7 +1010,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 37389,
+      "port": 33293,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 1,

@@ -29,7 +29,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-28T13:18:06.905Z",
+  "probedAt": "2026-12-29T12:42:53.617Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -55,9 +55,9 @@
     "command": "${REPO_ROOT}/.cache/agents/kiro/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "d4c3ea5ed67d02d8cba8837c3c2c5f720e6174f8792fd3c7c148bb5ad074094d",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52302645087",
-    "revision": "fe77a7d47991d8c8a9fd4b2a89b0765a9caea038",
+    "recipeSha256": "16f8ddb7f6bffaefc403e9de8924620baa33e9344190d543c28ec278a98cad9f",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52522524850",
+    "revision": "e62d982c456cee687c94cf255e8e15e7ea5929d3",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -740,14 +740,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-28T13:18:06.863Z",
+      "at": "2026-12-29T12:42:53.556Z",
       "outcome": "success",
       "latencyMs": 1
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-28T13:18:06.898Z",
+      "at": "2026-12-29T12:42:53.609Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 1
@@ -755,7 +755,7 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-28T13:18:06.901Z",
+      "at": "2026-12-29T12:42:53.613Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 3
@@ -790,7 +790,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 43915,
+      "port": 39527,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
