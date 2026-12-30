@@ -49,7 +49,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-29T12:41:55.952Z",
+  "probedAt": "2026-12-30T11:58:21.964Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -75,9 +75,9 @@
     "command": "npx -y droid@1.42.0 exec --output-format acp-daemon",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "8e94aa510c9f5a003de4474de3f0b2898cef066614cac2f2237554d3dab052d0",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52522524850",
-    "revision": "e62d982c456cee687c94cf255e8e15e7ea5929d3",
+    "recipeSha256": "5ef7f8f64165c7948394a9c973eddfb2289fbccb1c2be44e755cf8fe11ddc20f",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52744878288",
+    "revision": "c62246c6c06705577c3aaa95022fbb9a7ee01ab9",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -99,7 +99,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · @factory/cli",
-          "latencyMs": 1690
+          "latencyMs": 965
         }
       ]
     },
@@ -128,7 +128,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: Authentication failed. Please log in using /login or set a valid FACTORY_API_KEY environment variable.",
-          "latencyMs": 179
+          "latencyMs": 92
         }
       ]
     },
@@ -190,7 +190,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 649
+          "latencyMs": 428
         },
         {
           "method": "session/resume",
@@ -541,14 +541,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · @factory/cli",
-      "latencyMs": 1690
+      "latencyMs": 965
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: Authentication failed. Please log in using /login or set a valid FACTORY_API_KEY environment variable.",
-      "latencyMs": 179
+      "latencyMs": 92
     },
     "set_mode": {
       "status": "blocked",
@@ -625,7 +625,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 649
+      "latencyMs": 428
     },
     "session/resume": {
       "status": "blocked",
@@ -759,29 +759,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-29T12:41:53.356Z",
+      "at": "2026-12-30T11:58:20.433Z",
       "outcome": "success",
-      "latencyMs": 1690
+      "latencyMs": 965
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-29T12:41:55.101Z",
+      "at": "2026-12-30T11:58:21.429Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 179
+      "latencyMs": 92
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-29T12:41:55.290Z",
+      "at": "2026-12-30T11:58:21.528Z",
       "outcome": "success",
-      "latencyMs": 649
+      "latencyMs": 428
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-29T12:41:55.949Z",
+      "at": "2026-12-30T11:58:21.963Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -819,10 +819,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 42055,
+      "port": 39437,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 7,
+      "relayed": 9,
       "drops": 0
     }
   }
