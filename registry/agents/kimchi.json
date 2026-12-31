@@ -2,7 +2,7 @@
   "name": "kimchi",
   "display": "Kimchi",
   "vendor": "Kimchi",
-  "version": "1.71.0",
+  "version": "1.72.0",
   "description": "Coding agent powered by multi-model orchestration",
   "repo": "getkimchi/kimchi",
   "website": "https://kimchi.dev",
@@ -30,8 +30,8 @@
     "type": "binary",
     "per_platform": {
       "darwin-aarch64": {
-        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_darwin_arm64.tar.gz",
-        "sha256": "106cbd604a63d1ee2d19974174f7228c99d88437691fe6fa9582f8d6afc2ca28",
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.72.0/kimchi_darwin_arm64.tar.gz",
+        "sha256": "c48847fb53966961ee673a71c5947b67086b5c65f268816fae9f119e837cf103",
         "cmd": "./bin/kimchi",
         "args": [
           "--mode",
@@ -39,8 +39,8 @@
         ]
       },
       "darwin-x86_64": {
-        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_darwin_amd64.tar.gz",
-        "sha256": "93b88775f0057de1f8161181ac4aa2a58576afbbd64f4ae8c500830df4695e75",
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.72.0/kimchi_darwin_amd64.tar.gz",
+        "sha256": "ed3903416deec71482393c976b526ed595998490fa5066d511f102626f4a991e",
         "cmd": "./bin/kimchi",
         "args": [
           "--mode",
@@ -48,8 +48,8 @@
         ]
       },
       "linux-aarch64": {
-        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_linux_arm64.tar.gz",
-        "sha256": "d4d9dcbf3aae93dacab4268af758a4ca45a8912e67dc9fbd06bfdae240a36202",
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.72.0/kimchi_linux_arm64.tar.gz",
+        "sha256": "39e83227e93a68e90d1b033b15c0bd687de0f5ed829aab706374e13425ff8f61",
         "cmd": "./bin/kimchi",
         "args": [
           "--mode",
@@ -57,8 +57,8 @@
         ]
       },
       "linux-x86_64": {
-        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_linux_amd64.tar.gz",
-        "sha256": "1a8f2bf42010e1adaa7c9f0287704edcd1462e518150965093fabcde93458e31",
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.72.0/kimchi_linux_amd64.tar.gz",
+        "sha256": "b7be5e41f23a540dd1bdecd6a2264d62d35651d98f3a4d699377741776f6fc2f",
         "cmd": "./bin/kimchi",
         "args": [
           "--mode",
@@ -66,8 +66,8 @@
         ]
       },
       "windows-x86_64": {
-        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.71.0/kimchi_windows_amd64.zip",
-        "sha256": "8d8a28309d8856cd12cf843a82eede09b1a14661a9184c010717f3d778e7e775",
+        "archive": "https://github.com/getkimchi/kimchi/releases/download/v1.72.0/kimchi_windows_amd64.zip",
+        "sha256": "a38f3a3943e55df3384e32ffcc30bd4556fff785df976b5b563fb9d43cc574f6",
         "cmd": "./bin/kimchi.exe",
         "args": [
           "--mode",
@@ -79,5 +79,5 @@
   "disabled": false,
   "selftest": false,
   "notes": "kimchi resolves project .kimchi/config.json then ~/.config/kimchi/config.json — llmEndpoint is a documented OpenAI-compatible base (default llm.kimchi.dev/openai/v1) pointed at the mock; KIMCHI_API_KEY satisfies the credential path.",
-  "_synced": "acp-registry 1.0.0 · 2026-12-30"
+  "_synced": "acp-registry 1.0.0 · 2026-12-31"
 }
