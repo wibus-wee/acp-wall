@@ -39,7 +39,7 @@
     },
     "authMethods": []
   },
-  "probedAt": "2026-12-30T12:00:28.357Z",
+  "probedAt": "2026-12-31T12:28:11.168Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -65,9 +65,9 @@
     "command": "${REPO_ROOT}/.cache/agents/poolside/agent acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "eaef4e48118394fbe259ed840e9736dcb029c2864ab4bd1bec09b4f28742475f",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52744878288",
-    "revision": "c62246c6c06705577c3aaa95022fbb9a7ee01ab9",
+    "recipeSha256": "3bf5f4b72fbfbbac39175a8cda7cf8282a7d1fbe2ed46de10a497c6e46fe23e6",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52964094578",
+    "revision": "10e92f8b06dd6af6461a13390eab7ba7bbefdbad",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -747,14 +747,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-30T12:00:28.303Z",
+      "at": "2026-12-31T12:28:11.115Z",
       "outcome": "success",
       "latencyMs": 2
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-30T12:00:28.342Z",
+      "at": "2026-12-31T12:28:11.154Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 0
@@ -762,17 +762,17 @@
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-30T12:00:28.349Z",
+      "at": "2026-12-31T12:28:11.160Z",
       "outcome": "success",
       "latencyMs": 0
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-30T12:00:28.355Z",
+      "at": "2026-12-31T12:28:11.165Z",
       "outcome": "error",
       "errorCode": -32601,
-      "latencyMs": 1
+      "latencyMs": 2
     }
   ],
   "scenarios": [],
@@ -813,7 +813,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 40353,
+      "port": 39947,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,

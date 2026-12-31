@@ -4,7 +4,7 @@
   "schemaSha256": "7f77702b34e0a0558e77220e9007bf8ee161a976bb8ac5021aba1b7e7b2c5708",
   "harness": "factory-droid",
   "agentName": "@factory/cli",
-  "agentVersion": "1.42.0",
+  "agentVersion": "1.44.1",
   "specVersion": 1,
   "advertised": {
     "capabilities": {
@@ -49,7 +49,7 @@
       }
     ]
   },
-  "probedAt": "2026-12-30T11:58:21.964Z",
+  "probedAt": "2026-12-31T12:26:18.415Z",
   "state": "blocked",
   "summary": {
     "pass": 2,
@@ -72,12 +72,12 @@
     "client": "simulated",
     "platform": "linux-x64",
     "node": "v24.24.0",
-    "command": "npx -y droid@1.42.0 exec --output-format acp-daemon",
+    "command": "npx -y droid@1.44.1 exec --output-format acp-daemon",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "5ef7f8f64165c7948394a9c973eddfb2289fbccb1c2be44e755cf8fe11ddc20f",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52744878288",
-    "revision": "c62246c6c06705577c3aaa95022fbb9a7ee01ab9",
+    "recipeSha256": "f47ac7f05dd0577352e8a600af608d8f9d21ba60502f5fb3563ebc053b18a082",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/52964094578",
+    "revision": "10e92f8b06dd6af6461a13390eab7ba7bbefdbad",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -99,7 +99,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · @factory/cli",
-          "latencyMs": 965
+          "latencyMs": 1528
         }
       ]
     },
@@ -128,7 +128,7 @@
           "reason": "authentication",
           "errorCode": -32000,
           "note": "Authentication required: Authentication failed. Please log in using /login or set a valid FACTORY_API_KEY environment variable.",
-          "latencyMs": 92
+          "latencyMs": 285
         }
       ]
     },
@@ -190,7 +190,7 @@
           "method": "session/list",
           "status": "pass",
           "advertised": true,
-          "latencyMs": 428
+          "latencyMs": 745
         },
         {
           "method": "session/resume",
@@ -541,14 +541,14 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · @factory/cli",
-      "latencyMs": 965
+      "latencyMs": 1528
     },
     "session/new": {
       "status": "blocked",
       "reason": "authentication",
       "errorCode": -32000,
       "note": "Authentication required: Authentication failed. Please log in using /login or set a valid FACTORY_API_KEY environment variable.",
-      "latencyMs": 92
+      "latencyMs": 285
     },
     "set_mode": {
       "status": "blocked",
@@ -625,7 +625,7 @@
     "session/list": {
       "status": "pass",
       "advertised": true,
-      "latencyMs": 428
+      "latencyMs": 745
     },
     "session/resume": {
       "status": "blocked",
@@ -759,29 +759,29 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2026-12-30T11:58:20.433Z",
+      "at": "2026-12-31T12:26:15.773Z",
       "outcome": "success",
-      "latencyMs": 965
+      "latencyMs": 1528
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2026-12-30T11:58:21.429Z",
+      "at": "2026-12-31T12:26:17.361Z",
       "outcome": "error",
       "errorCode": -32000,
-      "latencyMs": 92
+      "latencyMs": 285
     },
     {
       "method": "session/list",
       "scenario": "session-mgmt",
-      "at": "2026-12-30T11:58:21.528Z",
+      "at": "2026-12-31T12:26:17.657Z",
       "outcome": "success",
-      "latencyMs": 428
+      "latencyMs": 745
     },
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2026-12-30T11:58:21.963Z",
+      "at": "2026-12-31T12:26:18.413Z",
       "outcome": "error",
       "errorCode": -32601,
       "latencyMs": 1
@@ -819,10 +819,10 @@
   },
   "transport": {
     "mitm": {
-      "port": 39437,
+      "port": 33901,
       "impersonated": [],
       "impersonations": 0,
-      "relayed": 9,
+      "relayed": 7,
       "drops": 0
     }
   }
