@@ -19,7 +19,7 @@
       }
     ]
   },
-  "probedAt": "2027-01-01T12:56:21.130Z",
+  "probedAt": "2027-01-02T11:36:05.783Z",
   "state": "blocked",
   "summary": {
     "pass": 1,
@@ -45,9 +45,9 @@
     "command": "uvx --with agent-client-protocol==0.8.1 minion-code@0.1.44 acp",
     "discovery": false,
     "authenticationAttempted": false,
-    "recipeSha256": "500fd28b0386a1c5bdb1b7c12d2407ba24cf7f1efa081ebc2108aa4bdd6806c1",
-    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/53141215921",
-    "revision": "2c413ec3d5d335bde42930eb12901eae3e6dfd27",
+    "recipeSha256": "381dd93764c4e35d531e92d8c09a0a9022e0bd7f6afa9709fe1511d62d97cf17",
+    "ciUrl": "https://github.com/wibus-wee/acp-wall/actions/runs/53291439830",
+    "revision": "f1a38f886c2d6585834dc646146fb56e234dbf50",
     "sourceDirty": false,
     "sourceHash": "28509102823873b6081f7547442f302ba91b187a5cdb9d650b1d531199bc2859",
     "dependencySha256": "0524d03a23fb08edfbda6631f833bfd934354d831852e17a39d32072fdae02fd",
@@ -69,7 +69,7 @@
           "method": "initialize",
           "status": "pass",
           "note": "Protocol 1 · minion-code",
-          "latencyMs": 980
+          "latencyMs": 760
         }
       ]
     },
@@ -512,7 +512,7 @@
     "initialize": {
       "status": "pass",
       "note": "Protocol 1 · minion-code",
-      "latencyMs": 980
+      "latencyMs": 760
     },
     "session/new": {
       "status": "blocked",
@@ -730,14 +730,14 @@
     {
       "method": "initialize",
       "scenario": "initialize",
-      "at": "2027-01-01T12:56:20.087Z",
+      "at": "2027-01-02T11:36:04.980Z",
       "outcome": "success",
-      "latencyMs": 980
+      "latencyMs": 760
     },
     {
       "method": "session/new",
       "scenario": "session/new",
-      "at": "2027-01-01T12:56:21.122Z",
+      "at": "2027-01-02T11:36:05.778Z",
       "outcome": "error",
       "errorCode": -32000,
       "latencyMs": 1
@@ -745,7 +745,7 @@
     {
       "method": "_lody/rate_limits/get",
       "scenario": "lody",
-      "at": "2027-01-01T12:56:21.127Z",
+      "at": "2027-01-02T11:36:05.781Z",
       "outcome": "success",
       "latencyMs": 1
     }
@@ -780,7 +780,7 @@
   },
   "transport": {
     "mitm": {
-      "port": 42613,
+      "port": 33887,
       "impersonated": [],
       "impersonations": 0,
       "relayed": 0,
