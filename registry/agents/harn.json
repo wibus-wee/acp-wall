@@ -2,7 +2,7 @@
   "name": "harn",
   "display": "Harn",
   "vendor": "Burin Labs",
-  "version": "0.10.205",
+  "version": "0.10.207",
   "description": "Harn runs .harn agent pipelines as a native ACP coding agent over stdio.",
   "repo": "burin-labs/harn",
   "website": "https://harnlang.com",
@@ -23,54 +23,54 @@
     "type": "binary",
     "per_platform": {
       "darwin-aarch64": {
-        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-aarch64-apple-darwin.tar.gz",
+        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-aarch64-apple-darwin.tar.gz",
         "cmd": "./harn",
         "args": [
           "serve",
           "acp"
         ],
-        "sha256": "2e1dd7b678d35eb2a33eb8f43fad968bbfe2aa7bc74881797ec756770b35eb25"
+        "sha256": "447b32600907e24c957314be54812b76816828e13d366fcdff59a15e90325460"
       },
       "darwin-x86_64": {
-        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-x86_64-apple-darwin.tar.gz",
+        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-x86_64-apple-darwin.tar.gz",
         "cmd": "./harn",
         "args": [
           "serve",
           "acp"
         ],
-        "sha256": "4a834bcc09d239088c9194af7ebf3263fe7420e5c74624843bf5ca78ca450fc4"
+        "sha256": "1314ff591cd066cc287d76fa06dc60a5c7c28101096c6fc78a4a8f5b47e182cd"
       },
       "linux-aarch64": {
-        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-aarch64-unknown-linux-gnu.tar.gz",
+        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-aarch64-unknown-linux-gnu.tar.gz",
         "cmd": "./harn",
         "args": [
           "serve",
           "acp"
         ],
-        "sha256": "dd6f1bb65f2ab0d5b7c28a0c5baac337a915e15c038008d7a063af35a7803d2c"
+        "sha256": "d693331180da61ba76db5efdd1d0d2d9396656370227930b0647f2855325c092"
       },
       "linux-x86_64": {
-        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-x86_64-unknown-linux-gnu.tar.gz",
+        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-x86_64-unknown-linux-gnu.tar.gz",
         "cmd": "./harn",
         "args": [
           "serve",
           "acp"
         ],
-        "sha256": "f9369a04e85cdc487261b5ed1061c42a6c2b1a03944f42172ce0c9f2872c0650"
+        "sha256": "88e735ab97e6200fab82978949694eaf0b98010f784619c4e3c74c9a0a5d5646"
       },
       "windows-x86_64": {
-        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.205/harn-x86_64-pc-windows-msvc.zip",
+        "archive": "https://github.com/burin-labs/harn/releases/download/v0.10.207/harn-x86_64-pc-windows-msvc.zip",
         "cmd": "harn.exe",
         "args": [
           "serve",
           "acp"
         ],
-        "sha256": "43cf06ba4bdb6c32d0626b189b05b417306cf538bc9840d097f97624fb79b7f2"
+        "sha256": "a82d30cd24246e6b22af84e7ffa0ba1f46ed072e06481cbfd3af861066ae4650"
       }
     }
   },
   "disabled": false,
   "selftest": false,
   "notes": "harn serve acp resolves its LLM provider via HARN_LLM_PROVIDER; 'local' + LOCAL_LLM_BASE_URL is the documented self-hosted endpoint path — routes model calls to the mock LLM. OPENAI_* covers the openai fallback.",
-  "_synced": "acp-registry 1.0.0 · 2027-01-01"
+  "_synced": "acp-registry 1.0.0 · 2027-01-02"
 }
